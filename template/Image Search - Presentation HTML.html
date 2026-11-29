@@ -1451,11 +1451,40 @@
                                     vấn, vector từng ảnh gallery)</code
                                 >
                                 <p>
-                                    Mỗi điểm Qdrant chứa tối đa năm vector ảnh
-                                    của một sản phẩm. Với từng góc nhìn truy
-                                    vấn, MaxSim lấy điểm cosine cao nhất trong
-                                    gallery.
+                                    Mỗi sản phẩm có tối đa năm vector ảnh.
+                                    MaxSim tổng quát cộng điểm khớp tốt nhất của
+                                    từng vector truy vấn. Mỗi phép so ở đây gửi
+                                    một vector (<code>query: [vector]</code>),
+                                    nên kết quả là điểm cosine cao nhất trong bộ
+                                    ảnh sản phẩm.
                                 </p>
+                                <ul class="compact small">
+                                    <li>
+                                        <strong>Tài liệu triển khai.</strong>
+                                        Giải thích cách Qdrant lưu nhiều vector
+                                        ảnh cho một sản phẩm và dùng MaxSim để
+                                        tính điểm.
+                                        <a
+                                            href="https://qdrant.tech/documentation/manage-data/vectors/#multivectors"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            >Qdrant · Multivectors</a
+                                        >
+                                    </li>
+                                    <li>
+                                        <strong>Cơ sở học thuật.</strong>
+                                        Bài báo về tìm kiếm văn bản trình bày
+                                        quy tắc lấy điểm khớp cao nhất cho từng
+                                        vector truy vấn rồi cộng lại.
+                                        <a
+                                            href="https://people.eecs.berkeley.edu/~matei/papers/2020/sigir_colbert.pdf"
+                                            target="_blank"
+                                            rel="noopener noreferrer"
+                                            >Khattab &amp; Zaharia (2020),
+                                            ColBERT, §3.3, công thức (3)</a
+                                        >
+                                    </li>
+                                </ul>
                             </section>
                             <section>
                                 <ol class="process-list">
