@@ -9,10 +9,10 @@ on:
     branches: [main]
   workflow_dispatch:
 
-# Khi push commit mới vào cùng PR, hủy run cũ để tiết kiệm runner và tránh đọc kết quả cũ.
+# Giữ cả hai đầu của các push liên tiếp để lượt sau không làm mất phạm vi phát hành của lượt trước.
 concurrency:
   group: ci-${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: true
+  queue: max
 
 # CI chỉ đọc source. Không cấp quyền push package và tuyệt đối không deploy
 # production từ Pull Request.
@@ -53,7 +53,7 @@ jobs:
         id: affected
         shell: bash
         env:
-          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha || github.event.before }}
           HEAD_SHA: ${{ github.event.pull_request.head.sha || github.sha }}
         run: |
           result="$(node .github/scripts/detect-affected-services.mjs --base "$BASE_SHA" --head "$HEAD_SHA")"
@@ -61,6 +61,27 @@ jobs:
           echo "has_service_changes=$(node -e 'console.log(JSON.parse(process.argv[1]).hasServiceChanges)' "$result")" >> "$GITHUB_OUTPUT"
           echo "has_infra_changes=$(node -e 'console.log(JSON.parse(process.argv[1]).hasInfraChanges)' "$result")" >> "$GITHUB_OUTPUT"
           echo "$result" | node -e 'let s=""; process.stdin.on("data", c => s += c).on("end", () => { const x=JSON.parse(s); console.log(`Affected services: ${x.services.join(", ") || "none"}`); console.log(`Changed files: ${x.changedFiles.length}`); })'
+
+      # Build Images nhận đúng hai đầu push sau khi toàn bộ CI đã hoàn tất thành công.
+      - name: Save production release range
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        shell: bash
+        env:
+          BASE_SHA: ${{ github.event.before }}
+          HEAD_SHA: ${{ github.sha }}
+        run: |
+          [[ "$BASE_SHA" =~ ^[0-9a-f]{40}$ && "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]
+          jq -n --arg base "$BASE_SHA" --arg head "$HEAD_SHA" \
+            '{base: $base, head: $head}' > "$RUNNER_TEMP/release-range.json"
+
+      - name: Upload production release range
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v4
+        with:
+          name: production-release-range
+          path: ${{ runner.temp }}/release-range.json
+          if-no-files-found: error
+          overwrite: true
 
   service-checks:
     name: ${{ matrix.name }} checks

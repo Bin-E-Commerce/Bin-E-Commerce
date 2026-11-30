@@ -57,11 +57,17 @@ function readArgument(name) {
 }
 
 function gitDiff(base, head) {
-  const candidates = [];
-
-  if (base && head && base !== head) {
-    candidates.push([base, head]);
+  // So cả hai đầu push đã biết. Nếu thiếu commit gốc, dừng thay vì vô tình chỉ xét commit cuối.
+  if (base) {
+    return execFileSync("git", ["diff", "--name-only", base, head, "--"], {
+      encoding: "utf8",
+    })
+      .split(/\r?\n/)
+      .map((file) => file.trim())
+      .filter(Boolean);
   }
+
+  const candidates = [];
 
   if (head) {
     candidates.push([`${head}^`, head]);

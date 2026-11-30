@@ -12,8 +12,13 @@ on:
                 description: Full commit SHA cần deploy lại
                 required: true
                 type: string
+            build_run_id:
+                description: ID của lượt Build Images thành công đã phát hành SHA này
+                required: true
+                type: string
 
 permissions:
+    actions: read
     contents: read
     packages: read
     # OIDC cho phép đổi token GitHub ngắn hạn lấy AWS STS credentials.
@@ -25,44 +30,60 @@ env:
 jobs:
     detect:
         name: Prepare production release
-        if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+        if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'workflow_run')
         runs-on: ubuntu-latest
         outputs:
             release_sha: ${{ steps.context.outputs.release_sha }}
-            deploy_services: ${{ steps.affected.outputs.deploy_services }}
+            deploy_services: ${{ steps.images.outputs.deploy_services }}
         steps:
             - name: Resolve release commit
               id: context
               shell: bash
               env:
                   WORKFLOW_RUN_SHA: ${{ github.event.workflow_run.head_sha }}
+                  WORKFLOW_RUN_ID: ${{ github.event.workflow_run.id }}
                   MANUAL_SHA: ${{ inputs.release_sha }}
+                  MANUAL_BUILD_ID: ${{ inputs.build_run_id }}
+                  GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
               run: |
                   release_sha="${MANUAL_SHA:-$WORKFLOW_RUN_SHA}"
-                  if [[ -z "$release_sha" ]]; then
-                    release_sha="${GITHUB_SHA}"
-                  fi
-                  if [[ ! "$release_sha" =~ ^[0-9a-f]{40}$ ]]; then
-                    echo 'release_sha must be a full lowercase Git SHA.'
-                    exit 1
+                  build_id="${MANUAL_BUILD_ID:-$WORKFLOW_RUN_ID}"
+                  [[ "$release_sha" =~ ^[0-9a-f]{40}$ && "$build_id" =~ ^[1-9][0-9]*$ ]]
+
+                  # Retry thủ công dùng artifact của đúng workflow build trong repo đã chạy thành công.
+                  if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]]; then
+                    workflow_id="$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/build-images.yml" --jq '.id')"
+                    gh api "repos/$GITHUB_REPOSITORY/actions/runs/$build_id" \
+                      | jq -e --argjson workflow_id "$workflow_id" '.workflow_id == $workflow_id and .conclusion == "success"' >/dev/null
                   fi
                   echo "release_sha=$release_sha" >> "$GITHUB_OUTPUT"
+                  echo "build_id=$build_id" >> "$GITHUB_OUTPUT"
 
-            - name: Checkout release commit and submodules
-              uses: actions/checkout@v4
+            - name: Download manifest of published images
+              uses: actions/download-artifact@v4
               with:
-                  ref: ${{ steps.context.outputs.release_sha }}
-                  fetch-depth: 0
-                  submodules: recursive
+                  github-token: ${{ secrets.GITHUB_TOKEN }}
+                  run-id: ${{ steps.context.outputs.build_id }}
+                  name: release-manifest-${{ steps.context.outputs.release_sha }}
+                  path: ${{ runner.temp }}/built-release
 
-            - name: Detect backend images in this release
-              id: affected
+            - name: Read backend images already built and scanned
+              id: images
               shell: bash
               env:
                   RELEASE_SHA: ${{ steps.context.outputs.release_sha }}
               run: |
-                  result="$(node .github/scripts/detect-affected-services.mjs --head "$RELEASE_SHA")"
-                  services="$(node -e 'console.log(JSON.parse(process.argv[1]).deployServices.join(","))' "$result")"
+                  # Danh sách deploy lấy từ image đã build. Từ chối manifest khác SHA hoặc có mục trùng.
+                  services="$(jq -er --arg sha "$RELEASE_SHA" --arg prefix 'ghcr.io/daongocanh25092004/bin-ecommerce-' '
+                    select(.commit == $sha and (.images | type == "array"))
+                    | .images
+                    | select(all(.[]; (.service | test("^[a-z]+(-[a-z]+)*-service$|^api-gateway$"))
+                        and (.image == ($prefix + .service + ":" + $sha))
+                        and (.digest | test("^sha256:[0-9a-f]{64}$"))))
+                    | map(.service)
+                    | select(length == (unique | length))
+                    | join(",")
+                  ' "$RUNNER_TEMP/built-release/release-manifest.json")"
                   echo "deploy_services=$services" >> "$GITHUB_OUTPUT"
                   echo "Services scheduled for production: ${services:-none}"
 
@@ -73,7 +94,7 @@ jobs:
         runs-on: ubuntu-latest
         concurrency:
             group: bin-ecommerce-production
-            cancel-in-progress: false
+            queue: max
         # Tạo Repository Variable PRODUCTION_ENVIRONMENT=production. Dùng vars
         # giúp Environment name được cấu hình ngoài workflow và tránh IntelliSense
         # của VS Code đánh dấu giá trị production tĩnh là invalid.

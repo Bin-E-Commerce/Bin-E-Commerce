@@ -389,9 +389,10 @@ rollback_forecast_cronjob() {
     -p "{\"metadata\":{\"annotations\":{\"$FORECAST_RELEASE_ANNOTATION\":$marker}}}" >/dev/null
 }
 
+# Dùng cùng nhánh khôi phục cho lỗi Bash tự bắt lẫn lỗi rollout đã thu thập chẩn đoán.
 # Khôi phục lịch trước Deployment để lượt kế tiếp tham chiếu đúng image của release cũ.
 rollback() {
-  local failure_code=$?
+  local failure_code="$1"
   trap - ERR
   set +e
   echo "Deployment failed; rolling back changed Deployments..." >&2
@@ -431,7 +432,7 @@ rollback() {
   exit "$failure_code"
 }
 
-trap rollback ERR
+trap 'rollback "$?"' ERR
 
 # Kiểm tra đúng endpoint nội bộ của model sau rollout; health chung không xác nhận artifact.
 assert_ai_ranking_ready() {
@@ -457,7 +458,7 @@ for service in "${DEPLOY_ORDER[@]}"; do
   if [[ "$service" == "ai-service" ]]; then
     [[ -f "$K3S_MANIFEST_PATH/apps/ai-service/deployment.yaml" ]] || {
       echo "AI Service manifest not found in release." >&2
-      exit 1
+      rollback 1
     }
     prepull_ai_image "$image"
     ensure_ai_worker_deployments
@@ -470,7 +471,7 @@ for service in "${DEPLOY_ORDER[@]}"; do
       -o jsonpath='{.spec.template.spec.containers[0].image}')"
     [[ -n "$previous_image" ]] || {
       echo "Cannot determine current image for $deployment." >&2
-      exit 1
+      rollback 1
     }
 
     # Ghi nhận trước khi set image để workload đang fail readiness cũng được rollback.
@@ -501,7 +502,8 @@ for service in "${DEPLOY_ORDER[@]}"; do
     if ! kubectl -n "$NAMESPACE" rollout status \
       "deployment/$deployment" --timeout="$rollout_timeout"; then
       diagnose_rollout_failure "$deployment"
-      exit 1
+      # Nhánh if tự xử lý exit code nên phải gọi rollback trước khi kết thúc script.
+      rollback 1
     fi
   done
 

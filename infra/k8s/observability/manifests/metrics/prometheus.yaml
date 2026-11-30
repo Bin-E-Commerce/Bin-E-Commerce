@@ -126,6 +126,20 @@ data:
               summary: Seller Forecast CronJob has missed its daily schedule
               description: Kubernetes has not scheduled {{ $labels.namespace }}/{{ $labels.cronjob }} for the most recent 00:15 Vietnam time slot.
 
+          # Chỉ báo Job theo lịch đã thất bại ở kỳ hiện tại. Retry thủ công dùng tên riêng.
+          - alert: SellerForecastJobFailed
+            expr: |
+              kube_job_failed{namespace="bin-ecommerce-app",job_name=~"bin-ecommerce-seller-forecast-[0-9]+",condition="true"} == 1
+              and on (namespace, job_name)
+              kube_job_owner{namespace="bin-ecommerce-app",owner_kind="CronJob",owner_name="bin-ecommerce-seller-forecast",owner_is_controller="true"} == 1
+              and on (namespace, job_name)
+              kube_job_created{namespace="bin-ecommerce-app"} >= scalar(seller_forecast_expected_schedule_timestamp_seconds)
+            labels:
+              severity: warning
+            annotations:
+              summary: Seller Forecast scheduled Job failed
+              description: Kubernetes marked {{ $labels.namespace }}/{{ $labels.job_name }} as Failed. Check the Job logs for shops that still need a retry.
+
       - name: bin-ecommerce-platform
         rules:
           - alert: PodRestarting

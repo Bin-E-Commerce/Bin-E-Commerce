@@ -30,7 +30,8 @@ rules:
     resources: ["deployments", "replicasets", "statefulsets", "daemonsets"]
     verbs: ["list", "watch"]
   - apiGroups: ["batch"]
-    resources: ["cronjobs"]
+    # CronJob cho biết lượt đã được tạo, Job cho biết lượt đó có thất bại hay không.
+    resources: ["cronjobs", "jobs"]
     verbs: ["list", "watch"]
 ---
 apiVersion: rbac.authorization.k8s.io/v1

@@ -12,10 +12,20 @@ on:
         description: Commit SHA cần build lại (dùng cho emergency/retry)
         required: true
         type: string
+      base_sha:
+        description: Commit SHA trước phạm vi cần build lại
+        required: true
+        type: string
 
 permissions:
+  actions: read
   contents: read
   packages: write
+
+# Xếp hàng các bộ image theo lượt CI để nhiều push không tranh nhau build và đưa release vào deploy.
+concurrency:
+  group: bin-ecommerce-build-images
+  queue: max
 
 env:
   REGISTRY: ghcr.io
@@ -24,25 +34,39 @@ env:
 jobs:
   detect:
     name: Detect images to build
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.event == 'push')
     runs-on: ubuntu-latest
     outputs:
       backend_matrix: ${{ steps.affected.outputs.backend_matrix }}
       has_backend_changes: ${{ steps.affected.outputs.has_backend_changes }}
       release_sha: ${{ steps.context.outputs.release_sha }}
     steps:
-      - name: Resolve release commit
+      - name: Download release range from successful CI
+        if: github.event_name == 'workflow_run'
+        uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: ${{ github.event.workflow_run.id }}
+          name: production-release-range
+          path: ${{ runner.temp }}/ci-release
+
+      - name: Resolve release range
         id: context
         shell: bash
         env:
           WORKFLOW_RUN_SHA: ${{ github.event.workflow_run.head_sha }}
           MANUAL_SHA: ${{ inputs.commit_sha }}
+          MANUAL_BASE_SHA: ${{ inputs.base_sha }}
         run: |
           release_sha="${MANUAL_SHA:-$WORKFLOW_RUN_SHA}"
-          if [[ -z "$release_sha" ]]; then
-            release_sha="${GITHUB_SHA}"
+          base_sha="$MANUAL_BASE_SHA"
+          if [[ "$GITHUB_EVENT_NAME" == workflow_run ]]; then
+            range="$RUNNER_TEMP/ci-release/release-range.json"
+            base_sha="$(jq -er --arg head "$release_sha" 'select(.head == $head) | .base' "$range")"
           fi
+          [[ "$release_sha" =~ ^[0-9a-f]{40}$ && "$base_sha" =~ ^[0-9a-f]{40}$ ]]
           echo "release_sha=$release_sha" >> "$GITHUB_OUTPUT"
+          echo "base_sha=$base_sha" >> "$GITHUB_OUTPUT"
 
       - name: Checkout release commit and submodules
         uses: actions/checkout@v4
@@ -55,9 +79,10 @@ jobs:
         id: affected
         shell: bash
         env:
+          BASE_SHA: ${{ steps.context.outputs.base_sha }}
           RELEASE_SHA: ${{ steps.context.outputs.release_sha }}
         run: |
-          result="$(node .github/scripts/detect-affected-services.mjs --head "$RELEASE_SHA")"
+          result="$(node .github/scripts/detect-affected-services.mjs --base "$BASE_SHA" --head "$RELEASE_SHA")"
           echo "backend_matrix=$(node -e 'const x=JSON.parse(process.argv[1]); console.log(JSON.stringify(x.backendMatrix))' "$result")" >> "$GITHUB_OUTPUT"
           echo "has_backend_changes=$(node -e 'console.log(JSON.parse(process.argv[1]).hasBackendChanges)' "$result")" >> "$GITHUB_OUTPUT"
           echo "$result" | node -e 'let s=""; process.stdin.on("data", c => s += c).on("end", () => { const x=JSON.parse(s); console.log(`Images: ${x.deployServices.join(", ") || "none"}`); })'
@@ -148,11 +173,12 @@ jobs:
           name: release-${{ matrix.name }}
           path: release-records/${{ matrix.name }}.json
           if-no-files-found: error
+          overwrite: true
 
   release-manifest:
     name: Publish release manifest
     needs: [detect, build]
-    if: always() && (needs.build.result == 'success' || needs.build.result == 'skipped')
+    if: always() && needs.detect.result == 'success' && (needs.build.result == 'success' || needs.build.result == 'skipped')
     runs-on: ubuntu-latest
     steps:
       - name: Download image records
@@ -167,14 +193,22 @@ jobs:
         shell: bash
         env:
           RELEASE_SHA: ${{ needs.detect.outputs.release_sha }}
+          BACKEND_MATRIX: ${{ needs.detect.outputs.backend_matrix }}
         run: |
           shopt -s nullglob
-          files=(release-records/*.json)
+          # Lượt chạy lại có thể tải cả manifest cũ theo pattern. Chỉ đọc từng bản ghi service.
+          files=(release-records/*-service.json)
+          if [[ -f release-records/api-gateway.json ]]; then
+            files+=(release-records/api-gateway.json)
+          fi
           if (( ${#files[@]} == 0 )); then
             records='[]'
           else
             records="$(jq -s '.' "${files[@]}")"
           fi
+          # Chỉ công bố khi mỗi service cần rollout có đúng một bản ghi image từ matrix đã scan.
+          expected="$(jq -c '[.[].name] | sort' <<< "$BACKEND_MATRIX")"
+          jq -e --argjson expected "$expected" '([.[].service] | sort) == $expected' <<< "$records" >/dev/null
           jq -n \
             --arg commit "$RELEASE_SHA" \
             --arg generated_at "$(date -u +%Y-%m-%dT%H:%M:%SZ)" \
@@ -189,3 +223,4 @@ jobs:
           name: release-manifest-${{ needs.detect.outputs.release_sha }}
           path: release-manifest.json
           if-no-files-found: error
+          overwrite: true
