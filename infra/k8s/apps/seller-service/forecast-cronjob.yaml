@@ -1,0 +1,55 @@
+# Lịch chạy Forecast dùng cùng image Seller. Giữ suspend khi chưa chọn image đã chứa entrypoint P1.
+apiVersion: batch/v1
+kind: CronJob
+metadata:
+    name: bin-ecommerce-seller-forecast
+    namespace: bin-ecommerce-app
+    labels:
+        app.kubernetes.io/name: bin-ecommerce-seller-forecast
+        app.kubernetes.io/part-of: bin-ecommerce
+spec:
+    schedule: '15 0 * * *'
+    timeZone: Asia/Ho_Chi_Minh
+    suspend: true
+    concurrencyPolicy: Forbid
+    # Tạo bù tới 22:15 giờ Việt Nam, chừa một giờ chạy và khoảng đệm trước cutoff tiếp theo.
+    startingDeadlineSeconds: 79200
+    successfulJobsHistoryLimit: 3
+    failedJobsHistoryLimit: 7
+    jobTemplate:
+        spec:
+            # Retry theo từng shop ở trong process. Không khởi động lại cả batch khi một shop lỗi.
+            backoffLimit: 0
+            activeDeadlineSeconds: 3600
+            template:
+                metadata:
+                    labels:
+                        app.kubernetes.io/name: bin-ecommerce-seller-forecast
+                        app.kubernetes.io/part-of: bin-ecommerce
+                spec:
+                    restartPolicy: Never
+                    automountServiceAccountToken: false
+                    imagePullSecrets:
+                        - name: ghcr-pull-secret
+                    containers:
+                        - name: seller-forecast
+                          image: ghcr.io/daongocanh25092004/bin-ecommerce-seller-service:c5aebdb5942a
+                          imagePullPolicy: IfNotPresent
+                          command:
+                              - node
+                              - dist/services/seller-service/src/scripts/run-seller-daily-forecast.js
+                          env:
+                              - name: POSTGRES_DB
+                                value: bin_ecommerce_seller
+                          envFrom:
+                              - secretRef:
+                                    name: bin-ecommerce-runtime-secrets
+                              - configMapRef:
+                                    name: bin-ecommerce-internal-services
+                          resources:
+                              requests:
+                                  cpu: 25m
+                                  memory: 96Mi
+                              limits:
+                                  cpu: 300m
+                                  memory: 256Mi

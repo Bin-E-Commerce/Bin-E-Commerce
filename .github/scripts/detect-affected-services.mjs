@@ -132,6 +132,11 @@ for (const file of changedFiles) {
     hasInfraChanges = true;
   }
 
+  // CronJob nhận image Seller của cùng release khi chỉ thay lịch hoặc tài nguyên job.
+  if (file === "infra/k8s/apps/seller-service/forecast-cronjob.yaml") {
+    services.add("seller-service");
+  }
+
   // ConfigMap chứa URL public và DNS dùng chung; thay đổi cấu hình phải rollout
   // toàn bộ backend để pod mới nhận giá trị thay vì giữ environment cũ trong memory.
   if (file === "infra/k8s/config/internal-services.yaml") {

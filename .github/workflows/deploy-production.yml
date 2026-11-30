@@ -71,6 +71,9 @@ jobs:
         needs: detect
         if: needs.detect.outputs.deploy_services != ''
         runs-on: ubuntu-latest
+        concurrency:
+            group: bin-ecommerce-production
+            cancel-in-progress: false
         # Tạo Repository Variable PRODUCTION_ENVIRONMENT=production. Dùng vars
         # giúp Environment name được cấu hình ngoài workflow và tránh IntelliSense
         # của VS Code đánh dấu giá trị production tĩnh là invalid.
@@ -163,6 +166,7 @@ jobs:
                     "s|ghcr.io/daongocanh25092004/bin-ecommerce-ai-service:[^[:space:]]*|ghcr.io/daongocanh25092004/bin-ecommerce-ai-service:$RELEASE_SHA|g" \
                     infra/k8s/apps/ai-service/deployment.yaml)"
                   ai_api_b64="$(printf '%s' "$ai_api_content" | base64 --wrap=0)"
+                  forecast_cronjob_b64="$(base64 --wrap=0 infra/k8s/apps/seller-service/forecast-cronjob.yaml)"
                   apps_kustomization_b64="$(base64 --wrap=0 infra/k8s/base/apps/kustomization.yaml)"
                   internal_services_b64="$(base64 --wrap=0 infra/k8s/config/internal-services.yaml)"
 
@@ -175,17 +179,19 @@ jobs:
                     --arg manifest "$manifest_b64" \
                     --arg ai_api "$ai_api_b64" \
                     --arg ai_workers "$ai_workers_b64" \
+                    --arg forecast_cronjob "$forecast_cronjob_b64" \
                     --arg apps_kustomization "$apps_kustomization_b64" \
                     --arg internal_services "$internal_services_b64" \
                     '{
                       commands: [
                         "set -eu",
-                        "trap \"sudo rm -f /tmp/bin-ecommerce-release.env /tmp/bin-ecommerce-deploy-production.sh /tmp/bin-ecommerce-ghcr-token /tmp/bin-ecommerce-ai-api.yaml /tmp/bin-ecommerce-ai-workers.yaml /tmp/bin-ecommerce-apps-kustomization.yaml /tmp/bin-ecommerce-internal-services.yaml\" EXIT",
+                        "trap \"sudo rm -f /tmp/bin-ecommerce-release.env /tmp/bin-ecommerce-deploy-production.sh /tmp/bin-ecommerce-ghcr-token /tmp/bin-ecommerce-ai-api.yaml /tmp/bin-ecommerce-ai-workers.yaml /tmp/bin-ecommerce-forecast-cronjob.yaml /tmp/bin-ecommerce-apps-kustomization.yaml /tmp/bin-ecommerce-internal-services.yaml\" EXIT",
                         ("printf %s " + $script + " | base64 -d | sudo tee /tmp/bin-ecommerce-deploy-production.sh >/dev/null"),
                         ("printf %s " + $release + " | base64 -d | sudo tee /tmp/bin-ecommerce-release.env >/dev/null"),
                         ("printf %s " + $ghcr_token + " | base64 -d | sudo tee /tmp/bin-ecommerce-ghcr-token >/dev/null"),
                         ("printf %s " + $ai_api + " | base64 -d | sudo tee /tmp/bin-ecommerce-ai-api.yaml >/dev/null"),
                         ("printf %s " + $ai_workers + " | base64 -d | sudo tee /tmp/bin-ecommerce-ai-workers.yaml >/dev/null"),
+                        ("printf %s " + $forecast_cronjob + " | base64 -d | sudo tee /tmp/bin-ecommerce-forecast-cronjob.yaml >/dev/null"),
                         ("printf %s " + $apps_kustomization + " | base64 -d | sudo tee /tmp/bin-ecommerce-apps-kustomization.yaml >/dev/null"),
                         ("printf %s " + $internal_services + " | base64 -d | sudo tee /tmp/bin-ecommerce-internal-services.yaml >/dev/null"),
                         "sudo chmod 0755 /tmp/bin-ecommerce-deploy-production.sh",
@@ -194,6 +200,7 @@ jobs:
                         "sudo install -m 0755 /tmp/bin-ecommerce-deploy-production.sh /opt/bin-ecommerce/deploy-production.sh",
                         ("sudo install -D -m 0644 /tmp/bin-ecommerce-ai-api.yaml \"$(printf %s " + $manifest + " | base64 -d)/apps/ai-service/deployment.yaml\""),
                         ("sudo install -D -m 0644 /tmp/bin-ecommerce-ai-workers.yaml \"$(printf %s " + $manifest + " | base64 -d)/apps/ai-service/workers.yaml\""),
+                        ("sudo install -D -m 0644 /tmp/bin-ecommerce-forecast-cronjob.yaml \"$(printf %s " + $manifest + " | base64 -d)/apps/seller-service/forecast-cronjob.yaml\""),
                         ("sudo install -D -m 0644 /tmp/bin-ecommerce-apps-kustomization.yaml \"$(printf %s " + $manifest + " | base64 -d)/base/apps/kustomization.yaml\""),
                         ("sudo install -D -m 0644 /tmp/bin-ecommerce-internal-services.yaml \"$(printf %s " + $manifest + " | base64 -d)/config/internal-services.yaml\""),
                         ("sudo kubectl -n \"$(printf %s " + $namespace + " | base64 -d)\" create secret docker-registry ghcr-pull-secret --docker-server=ghcr.io --docker-username=" + $ghcr_username + " --docker-password=\"$(sudo cat /tmp/bin-ecommerce-ghcr-token)\" --dry-run=client -o yaml | sudo kubectl apply -f -"),

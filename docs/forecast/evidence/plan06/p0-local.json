@@ -1,0 +1,611 @@
+{
+    "project": "bin-ecommerce-forecast-demo-p0-split",
+    "redisTopology": "AI dedicated Redis; Auth and Gateway shared Redis",
+    "cutoffDate": "2026-11-29",
+    "startedAt": "2026-11-29T14:29:32.927Z",
+    "limitsMs": {
+        "get": 1000,
+        "post": 5000
+    },
+    "latency": {
+        "getReady": [
+            {
+                "http": 200,
+                "ms": 28.32,
+                "requestId": "32b7e753-690b-4c18-a8ba-3e631cff4835",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 29.26,
+                "requestId": "ee21c945-b23a-4fc5-ab4f-0af9fa30d0de",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 29.03,
+                "requestId": "1e5a0f27-c84e-4d26-a754-a2edbc4c547f",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 26.51,
+                "requestId": "652d2368-fe7f-4229-94ac-7e385a1f0ecd",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 28.92,
+                "requestId": "eb668f98-3487-40ac-9509-b1f618757953",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 30.63,
+                "requestId": "79fa9615-25a6-4ca5-96da-a5d44a37148a",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 23.89,
+                "requestId": "94936617-5e08-4d73-bb68-b6e2136d2095",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 21.47,
+                "requestId": "60c35416-c6b5-4fe0-b169-95078df62059",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 23.76,
+                "requestId": "403bd575-1b92-43c9-ba1c-772f27d4c414",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 39.7,
+                "requestId": "dc22546c-b614-48bf-a21d-507f14f9f8dc",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 25.57,
+                "requestId": "798d066d-fc67-41ee-b248-57188e8bb5f9",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 27.76,
+                "requestId": "84dc5859-5231-40b9-8445-a47d19494215",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 31.4,
+                "requestId": "d686b3c6-da7b-4718-876f-591c4fecd162",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 38.34,
+                "requestId": "de890ef8-a552-4313-989b-c1b6cda11908",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 48.76,
+                "requestId": "e14ef58d-e86e-4864-858b-e1c07c85e26d",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 47.6,
+                "requestId": "da5de0b8-d4cf-46d8-baf6-d2530229e6ff",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 48.98,
+                "requestId": "b6fcdffe-5904-4596-b946-cfde0bd8f7ba",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 51.97,
+                "requestId": "05677261-27cc-4643-bd71-08c6987f9577",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 38.97,
+                "requestId": "bd3b28da-ee4e-43c1-b651-3733bc622d93",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 41.15,
+                "requestId": "850c0976-8c78-402f-88ef-1f9667a0e4e3",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 28.92,
+                "requestId": "edca528b-cb7f-4f9b-8cff-b11f30a87017",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 31.28,
+                "requestId": "b21c5bbe-a938-44f7-bd40-a7295c2bbd89",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 27.5,
+                "requestId": "17511d32-6af1-4621-95d5-38fe419a01d6",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 29.75,
+                "requestId": "cc50b2d0-86bd-413a-a007-422d59cdfabb",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 30.98,
+                "requestId": "b77fc0a2-ed4b-46a1-9072-678428467c4e",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 29.55,
+                "requestId": "bbf6ccf8-690f-4bb4-8958-5eabadecb3c1",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 34.48,
+                "requestId": "03ca091b-44db-43b5-92ce-057e4679d5dd",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 38.95,
+                "requestId": "cf8dd9e1-5b7a-4e25-81b6-0b2c68cc9461",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 29.59,
+                "requestId": "e1d1698e-9e54-47d0-a2fa-e1b2f902c743",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 31.84,
+                "requestId": "272dcf0a-0159-47f3-b8e4-58b19aec6f27",
+                "forecastStatus": "ready"
+            }
+        ],
+        "postCreate": [
+            {
+                "http": 201,
+                "ms": 288.7,
+                "requestId": "40efc3b7-91ff-4e97-ba23-6728633b1dee",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 313.84,
+                "requestId": "98e6fd5e-cd97-40e7-a9c4-ccf30b14443a",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 274.71,
+                "requestId": "1cdf3fc8-cb35-45ff-aa55-a533e11e52d1",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 254.62,
+                "requestId": "abcb0f78-ba63-4fa8-9964-e50f5c26efeb",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 345.13,
+                "requestId": "94858cc9-1599-48f9-90f9-5db39637c547",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 233.54,
+                "requestId": "99a7cb3a-5383-48fa-8ca0-bdd2850ccad3",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 284.12,
+                "requestId": "6500163d-c313-470b-bb24-c39d0cf9995f",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 264.77,
+                "requestId": "fad8a542-6d7e-499a-aef0-9c56522ed9a4",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 198.61,
+                "requestId": "1e837986-7b8b-4283-b4e5-bbbea8cb1238",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 198.24,
+                "requestId": "c61a7d3d-007f-4bd9-9aaf-650005f33667",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 213.92,
+                "requestId": "323dfeb4-a043-4db9-93ba-da595cd56aab",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 264.18,
+                "requestId": "c09ad089-a319-4329-903f-7bbb747a75a6",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 174.86,
+                "requestId": "f567d7e0-110d-44c5-b025-872603cdbb26",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 331.75,
+                "requestId": "0c02a528-c37c-45df-834d-4d6028cb1b7f",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 196.99,
+                "requestId": "44d2a76d-cba1-41fb-8517-6992a4620026",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 159.39,
+                "requestId": "d83b4db6-c989-437d-b724-720d4920a583",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 328.71,
+                "requestId": "6e588d85-04b7-44b9-a7e9-0a54652e7b98",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 187.29,
+                "requestId": "ef1a730b-707a-4bef-b125-cfc7f06bbd7a",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 274.57,
+                "requestId": "c5375f3b-3425-49cd-b426-179f62a8ca2d",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 201,
+                "ms": 174.29,
+                "requestId": "1a16c474-d6fc-40ac-b097-d0ccc308d6eb",
+                "forecastStatus": "ready"
+            }
+        ],
+        "postReuse": [
+            {
+                "http": 200,
+                "ms": 33.28,
+                "requestId": "9f004f55-c35f-479d-9407-0b0f6b86a03b",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 35.15,
+                "requestId": "2f8f9391-0ed7-4651-9878-80e7c36928bc",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 32.45,
+                "requestId": "aaad84b9-a270-41ac-a81b-b1ffe6ae402c",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 28.45,
+                "requestId": "03eebca6-bea1-42ff-95c6-d93ee4a51b1c",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 30.95,
+                "requestId": "bccacef5-49a8-497c-9cbf-b25a6063aeba",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 26,
+                "requestId": "2431d254-0a20-4f70-bd5a-eadb27a69cf1",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 25.11,
+                "requestId": "5bdea616-f614-4a5f-8e66-5bfdc80fc2e6",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 30.12,
+                "requestId": "27b1ae30-d7ff-433c-990a-e358853fb3bc",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 26.51,
+                "requestId": "0e25afd7-1693-4036-912e-f1e282657688",
+                "forecastStatus": "ready"
+            },
+            {
+                "http": 200,
+                "ms": 26.23,
+                "requestId": "9a1c388c-37e8-4f24-948a-2763648350fb",
+                "forecastStatus": "ready"
+            }
+        ]
+    },
+    "failures": {
+        "forecast-redis": {
+            "stopped": true,
+            "during": {
+                "aiInternal": {
+                    "http": 503,
+                    "code": "FORECAST_UNAVAILABLE"
+                },
+                "get": {
+                    "http": 503,
+                    "ms": 773.74,
+                    "requestId": "84253936-4655-40cc-a754-a369d3bb10f1",
+                    "error": "Service Unavailable"
+                },
+                "post": {
+                    "http": 503,
+                    "ms": 776.34,
+                    "requestId": "f77b440d-9b0c-47e6-80ed-128d2bec589b",
+                    "error": "Service Unavailable"
+                },
+                "overview": {
+                    "http": 200,
+                    "ms": 92.48,
+                    "requestId": "b6d9985d-0ceb-4c63-b5bb-a110a74d0ce2"
+                }
+            },
+            "after": {
+                "get": {
+                    "http": 200,
+                    "ms": 462.48,
+                    "requestId": "f3774dc5-4952-4a24-8d34-9f4e4593a3e8",
+                    "forecastStatus": "ready"
+                },
+                "post": {
+                    "http": 200,
+                    "ms": 30.19,
+                    "requestId": "5f4a6870-a903-4242-ac62-27836f3311a9",
+                    "forecastStatus": "ready"
+                },
+                "sameSnapshot": true,
+                "overview": {
+                    "http": 200,
+                    "ms": 96.95,
+                    "requestId": "1daa5bb8-979c-48b2-b922-3d2c44a59da6"
+                }
+            },
+            "restartToHealthyMs": 1074
+        },
+        "order-service": {
+            "stopped": true,
+            "during": {
+                "getCached": {
+                    "http": 200,
+                    "ms": 29.22,
+                    "requestId": "015e3a92-c211-476c-a13c-4948b89780ef",
+                    "forecastStatus": "ready"
+                },
+                "postCached": {
+                    "http": 200,
+                    "ms": 22.95,
+                    "requestId": "d3fe1f57-f4ed-4e92-89c6-d3741dbdd953",
+                    "forecastStatus": "ready"
+                },
+                "cachedUnchanged": true,
+                "overview": {
+                    "http": 502,
+                    "ms": 3996.69,
+                    "requestId": "6651d659-15a1-43c5-890a-050fb8556eac",
+                    "error": "Bad Gateway"
+                },
+                "postCacheMiss": {
+                    "http": 503,
+                    "ms": 2029.02,
+                    "requestId": "47afafdf-c57b-4d8c-a2e4-51bbbde87336",
+                    "error": "Service Unavailable"
+                },
+                "getCacheMiss": {
+                    "http": 200,
+                    "ms": 25.78,
+                    "requestId": "b77a6adf-3a11-4159-94b8-6c82808cd58b",
+                    "forecastStatus": "not_generated"
+                },
+                "redisKeyExists": false
+            },
+            "after": {
+                "post": {
+                    "http": 201,
+                    "ms": 140.24,
+                    "requestId": "c1c7c9e9-5e4c-4974-beeb-a8b4ec8a0d71",
+                    "forecastStatus": "ready"
+                },
+                "recomputedSameForecast": true,
+                "newGeneratedAt": true,
+                "get": {
+                    "http": 200,
+                    "ms": 52.33,
+                    "requestId": "43e3e790-c47f-4855-8944-fc048d1f9c74",
+                    "forecastStatus": "ready"
+                },
+                "sameSnapshot": true,
+                "overview": {
+                    "http": 200,
+                    "ms": 137.28,
+                    "requestId": "a6ced7ae-520e-4f29-add3-f1a0e6662f32"
+                }
+            },
+            "restartToHealthyMs": 3789
+        },
+        "ai-service": {
+            "stopped": true,
+            "during": {
+                "get": {
+                    "http": 503,
+                    "ms": 4528.58,
+                    "requestId": "e88ecc60-2329-4744-995d-f7ec21fbf595",
+                    "error": "Service Unavailable"
+                },
+                "post": {
+                    "http": 503,
+                    "ms": 3845.24,
+                    "requestId": "312f1f44-5146-4ec3-9354-a046470a8ab9",
+                    "error": "Service Unavailable"
+                },
+                "overview": {
+                    "http": 200,
+                    "ms": 53.51,
+                    "requestId": "008a753e-cc94-4335-8f96-263adec5cb41"
+                }
+            },
+            "after": {
+                "get": {
+                    "http": 200,
+                    "ms": 49.76,
+                    "requestId": "f959c8a4-597a-4b6d-8711-6abccf498bf3",
+                    "forecastStatus": "ready"
+                },
+                "post": {
+                    "http": 200,
+                    "ms": 18.81,
+                    "requestId": "f8c5496b-bc7c-4161-91ba-fab71ad88510",
+                    "forecastStatus": "ready"
+                },
+                "sameSnapshot": true,
+                "overview": {
+                    "http": 200,
+                    "ms": 36.56,
+                    "requestId": "a5472702-0eab-45f0-abf8-76d37133b7e7"
+                }
+            },
+            "restartToHealthyMs": 3597
+        }
+    },
+    "checks": [
+        {
+            "name": "Redis adapter returns 503 and does not report cache miss",
+            "passed": true
+        },
+        {
+            "name": "Gateway returns 503 for Forecast during dedicated Redis failure",
+            "passed": true
+        },
+        {
+            "name": "Overview stays available during dedicated Redis failure",
+            "passed": true
+        },
+        {
+            "name": "Redis restart restores the exact snapshot and overview",
+            "passed": true
+        },
+        {
+            "name": "Order outage keeps snapshot-only reads and repeat POST available",
+            "passed": true
+        },
+        {
+            "name": "Order outage rejects creation on cache miss without publishing",
+            "passed": true
+        },
+        {
+            "name": "Order restart recomputes and restores overview",
+            "passed": true
+        },
+        {
+            "name": "AI outage returns 503 and overview remains available",
+            "passed": true
+        },
+        {
+            "name": "AI restart reads and reuses the exact snapshot",
+            "passed": true
+        }
+    ],
+    "initial": {
+        "http": 200,
+        "ms": 227.77,
+        "requestId": "60c8bd95-f081-40c9-865b-ba46d41f9b64",
+        "forecastStatus": "not_generated"
+    },
+    "statistics": {
+        "getReady": {
+            "count": 30,
+            "success": 30,
+            "min": 21.47,
+            "p50": 29.75,
+            "p95": 48.98,
+            "max": 51.97,
+            "withinBudget": true
+        },
+        "postCreate": {
+            "count": 20,
+            "success": 20,
+            "min": 159.39,
+            "p50": 254.62,
+            "p95": 331.75,
+            "max": 345.13,
+            "withinBudget": true
+        },
+        "postReuse": {
+            "count": 10,
+            "success": 10,
+            "min": 25.11,
+            "p50": 28.45,
+            "p95": 35.15,
+            "max": 35.15,
+            "withinBudget": true
+        }
+    },
+    "fixture": {
+        "days": 180,
+        "points": 7,
+        "method": "ridge",
+        "totalGrossRevenueVnd": "47811338.51"
+    },
+    "finishedAt": "2026-11-29T14:30:33.598Z",
+    "archivedFixtureSnapshots": 20
+}

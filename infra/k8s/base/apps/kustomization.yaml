@@ -14,6 +14,7 @@ resources:
   - ../../apps/product-service/deployment.yaml
   - ../../apps/recommendation-service/deployment.yaml
   - ../../apps/seller-service/deployment.yaml
+  - ../../apps/seller-service/forecast-cronjob.yaml
   - ../../apps/shipping-service/deployment.yaml
   - ../../apps/ai-service/deployment.yaml
   - ../../apps/ai-service/workers.yaml

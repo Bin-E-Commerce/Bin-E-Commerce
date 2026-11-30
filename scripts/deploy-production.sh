@@ -5,8 +5,7 @@ set -Eeuo pipefail
 # Input là file không chứa secret gồm RELEASE_SHA, CHANGED_SERVICES và
 # IMAGE_<SERVICE>. Output là rollout tuần tự, smoke test và release record.
 # Script không apply Kafka/Keycloak, không chạm Kubernetes Secret runtime.
-# Khi rollout hoặc smoke test lỗi, các Deployment đã đổi được rollback về image
-# trước đó; database migration không bị rollback tự động.
+# Khi rollout hoặc smoke test lỗi, khôi phục image Deployment và cấu hình lịch Forecast đã đổi.
 
 NAMESPACE="${NAMESPACE:-bin-ecommerce-app}"
 RELEASE_ROOT="${RELEASE_ROOT:-/opt/bin-ecommerce/releases}"
@@ -21,6 +20,9 @@ SMOKE_RETRY_MAX_TIME="${SMOKE_RETRY_MAX_TIME:-45}"
 KAFKA_NAMESPACE="${KAFKA_NAMESPACE:-bin-ecommerce-data}"
 KAFKA_POD="${KAFKA_POD:-kafka-0}"
 KAFKA_CLI="${KAFKA_CLI:-/opt/kafka/bin/kafka-topics.sh}"
+FORECAST_CRONJOB="bin-ecommerce-seller-forecast"
+FORECAST_CRON_MANIFEST="$K3S_MANIFEST_PATH/apps/seller-service/forecast-cronjob.yaml"
+FORECAST_RELEASE_ANNOTATION="forecast.bin-ecommerce.site/release-managed"
 
 if [[ ! -f "$RELEASE_ENV_FILE" ]]; then
   echo "Release env file not found: $RELEASE_ENV_FILE" >&2
@@ -189,6 +191,11 @@ for service in "${CHANGED[@]}"; do
   validate_image "$service"
 done
 
+if [[ " ${CHANGED[*]} " == *" seller-service "* && ! -f "$FORECAST_CRON_MANIFEST" ]]; then
+  echo "Seller Forecast manifest not found: $FORECAST_CRON_MANIFEST" >&2
+  exit 1
+fi
+
 # Fail fast ở hạ tầng message broker để không rollout từng service rồi timeout dây chuyền.
 ensure_kafka_topics
 
@@ -223,6 +230,9 @@ sudo rm -f "$previous_file" "$applied_file"
 
 declare -a APPLIED=()
 PREPULL_POD=""
+FORECAST_CRON_TOUCHED=false
+FORECAST_PREVIOUS_SPEC=""
+FORECAST_PREVIOUS_MANAGED=""
 
 # AI image dùng chung một image nhưng có ba workload runtime độc lập.
 # Cập nhật đồng thời để job không bị ghi vào outbox mà thiếu relay/worker xử lý.
@@ -363,12 +373,30 @@ ensure_ai_worker_deployments() {
   fi
 }
 
+# Phục hồi đúng revision của lịch nếu apply đã bắt đầu. CronJob mới tạo trong release lỗi được dọn riêng.
+rollback_forecast_cronjob() {
+  if [[ "$FORECAST_CRON_TOUCHED" != true ]]; then return 0; fi
+  if [[ -z "$FORECAST_PREVIOUS_SPEC" ]]; then
+    kubectl -n "$NAMESPACE" delete cronjob "$FORECAST_CRONJOB" --ignore-not-found >/dev/null
+    return
+  fi
+
+  local marker=null
+  if [[ "$FORECAST_PREVIOUS_MANAGED" == true ]]; then marker='"true"'; fi
+  kubectl -n "$NAMESPACE" patch cronjob "$FORECAST_CRONJOB" --type=json \
+    -p "[{\"op\":\"replace\",\"path\":\"/spec\",\"value\":$FORECAST_PREVIOUS_SPEC}]" >/dev/null
+  kubectl -n "$NAMESPACE" patch cronjob "$FORECAST_CRONJOB" --type=merge \
+    -p "{\"metadata\":{\"annotations\":{\"$FORECAST_RELEASE_ANNOTATION\":$marker}}}" >/dev/null
+}
+
+# Khôi phục lịch trước Deployment để lượt kế tiếp tham chiếu đúng image của release cũ.
 rollback() {
   local failure_code=$?
   trap - ERR
   set +e
   echo "Deployment failed; rolling back changed Deployments..." >&2
   cleanup_prepull_pod
+  rollback_forecast_cronjob
 
   if [[ -f "$previous_file" ]]; then
     while IFS=$'\t' read -r deployment container previous_image; do
@@ -524,6 +552,47 @@ smoke_check "Keycloak" \
 # cua frontend lam backend production bi rollback oan.
 if ! smoke_check "Frontend (warning only)" "https://www.binecommerce.site"; then
   echo "Warning: frontend smoke test failed; backend deployment remains successful." >&2
+fi
+
+# Đọc CronJob hiện tại trước khi áp dụng image release để rollback đủ spec và giữ tạm dừng vận hành.
+# Kiểm tra entrypoint trong pod Seller mới đã ready. Lượt Forecast đầu tiên do Kubernetes tạo theo lịch.
+# Bật lịch lần đầu, giữ suspend của CronJob đã được quản lý, rồi đọc lại image và trạng thái trên API server.
+sync_seller_forecast_cronjob() {
+  local image state suspend=false patch installed
+  local -a previous=()
+  image="$(image_variable seller-service)"
+  kubectl -n "$NAMESPACE" exec deployment/bin-ecommerce-seller-service -- \
+    node -e 'require("node:fs").accessSync("dist/services/seller-service/src/scripts/run-seller-daily-forecast.js")'
+
+  state="$(kubectl -n "$NAMESPACE" get cronjob "$FORECAST_CRONJOB" --ignore-not-found \
+    -o 'jsonpath={.spec}{"\n"}{.spec.suspend}{"\n"}{.metadata.annotations.forecast\.bin-ecommerce\.site/release-managed}')"
+  mapfile -t previous <<< "$state"
+  FORECAST_PREVIOUS_SPEC="${previous[0]:-}"
+  FORECAST_PREVIOUS_MANAGED="${previous[2]:-}"
+  if [[ "$FORECAST_PREVIOUS_MANAGED" == true && "${previous[1]:-}" == true ]]; then
+    suspend=true
+  fi
+
+  printf -v patch '{"metadata":{"annotations":{"%s":"true"}},"spec":{"suspend":%s,"jobTemplate":{"spec":{"template":{"spec":{"containers":[{"name":"seller-forecast","image":"%s"}]}}}}}}' \
+    "$FORECAST_RELEASE_ANNOTATION" "$suspend" "$image"
+  # Render trước khi đánh dấu thay đổi để lỗi merge local không làm động tài nguyên đang chạy.
+  local manifest
+  manifest="$(kubectl -n "$NAMESPACE" patch --local -f "$FORECAST_CRON_MANIFEST" \
+    --type=strategic -p "$patch" -o yaml)"
+  FORECAST_CRON_TOUCHED=true
+  kubectl -n "$NAMESPACE" apply -f - <<< "$manifest"
+
+  installed="$(kubectl -n "$NAMESPACE" get cronjob "$FORECAST_CRONJOB" \
+    -o 'jsonpath={.spec.jobTemplate.spec.template.spec.containers[?(@.name=="seller-forecast")].image}{" "}{.spec.suspend}')"
+  if [[ "$installed" != "$image $suspend" ]]; then
+    echo "Seller Forecast CronJob does not match this release." >&2
+    return 1
+  fi
+  echo "Seller Forecast CronJob synced to $image (suspend=$suspend)."
+}
+
+if [[ " ${CHANGED[*]} " == *" seller-service "* ]]; then
+  sync_seller_forecast_cronjob
 fi
 
 printf 'RELEASE_SHA=%s\nCHANGED_SERVICES=%s\n' "$RELEASE_SHA" "$CHANGED_SERVICES" \

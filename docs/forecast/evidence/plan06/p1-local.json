@@ -1,0 +1,406 @@
+{
+    "project": "bin-ecommerce-forecast-demo-p1-release-check",
+    "cutoffDate": "2026-11-29",
+    "checks": [
+        "Daily job publishes A while retrying only B twice and reporting its failure.",
+        "Targeted retry publishes only B and keeps A byte-for-byte intact.",
+        "Daily replay reuses both exact snapshots, including generatedAt.",
+        "A targeted retry for an old cutoff is rejected before booting the job.",
+        "Both targeted and daily jobs skip a finance-locked shop.",
+        "Order sees one A request and three failed B requests plus one targeted B request, with no replay calls.",
+        "Gateway GET returns the exact generation produced by the job."
+    ],
+    "runs": {
+        "dailyWithShopBFault": {
+            "exitCode": 1,
+            "summary": {
+                "timestamp": "2026-11-29T15:37:49.715Z",
+                "level": "info",
+                "service": "seller-forecast-job",
+                "environment": "test",
+                "message": "forecast.job.completed",
+                "event": "forecast.job.completed",
+                "cutoffDate": "2026-11-29",
+                "created": "1",
+                "reused": "0",
+                "insufficientHistory": "0",
+                "skipped": "0",
+                "failed": "1",
+                "scope": "daily"
+            },
+            "events": [
+                {
+                    "timestamp": "2026-11-29T15:37:43.689Z",
+                    "level": "warn",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.shop.retry",
+                    "event": "forecast.job.shop.retry",
+                    "shopId": "50000000-0000-4000-8000-000000000002",
+                    "cutoffDate": "2026-11-29",
+                    "attempt": "1",
+                    "requestId": "972dde41-e1b8-4e91-80e1-3a96e71cfd61",
+                    "statusCode": "503",
+                    "retryWait": "2000"
+                },
+                {
+                    "timestamp": "2026-11-29T15:37:44.310Z",
+                    "level": "info",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.shop.completed",
+                    "event": "forecast.job.shop.completed",
+                    "shopId": "9fa7ac87-eb82-47aa-8299-f2525100eff5",
+                    "cutoffDate": "2026-11-29",
+                    "attempt": "1",
+                    "requestId": "6b0c59b3-88b6-4797-9aac-357fa1901ea7",
+                    "outcome": "created",
+                    "snapshotStatus": "ready",
+                    "generatedAt": "2026-11-29T15:37:44.287315Z"
+                },
+                {
+                    "timestamp": "2026-11-29T15:37:45.703Z",
+                    "level": "warn",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.shop.retry",
+                    "event": "forecast.job.shop.retry",
+                    "shopId": "50000000-0000-4000-8000-000000000002",
+                    "cutoffDate": "2026-11-29",
+                    "attempt": "2",
+                    "requestId": "c43740e5-cde1-4316-8575-c306b6835a3c",
+                    "statusCode": "503",
+                    "retryWait": "4000"
+                },
+                {
+                    "timestamp": "2026-11-29T15:37:49.714Z",
+                    "level": "error",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.shop.failed",
+                    "event": "forecast.job.shop.failed",
+                    "shopId": "50000000-0000-4000-8000-000000000002",
+                    "cutoffDate": "2026-11-29",
+                    "attempt": "3",
+                    "requestId": "88b427b0-99df-4ce6-b01c-6b7a07356b26",
+                    "statusCode": "503"
+                },
+                {
+                    "timestamp": "2026-11-29T15:37:49.715Z",
+                    "level": "info",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.completed",
+                    "event": "forecast.job.completed",
+                    "cutoffDate": "2026-11-29",
+                    "created": "1",
+                    "reused": "0",
+                    "insufficientHistory": "0",
+                    "skipped": "0",
+                    "failed": "1",
+                    "scope": "daily"
+                }
+            ]
+        },
+        "retryOnlyShopB": {
+            "exitCode": 0,
+            "summary": {
+                "timestamp": "2026-11-29T15:37:52.980Z",
+                "level": "info",
+                "service": "seller-forecast-job",
+                "environment": "test",
+                "message": "forecast.job.completed",
+                "event": "forecast.job.completed",
+                "cutoffDate": "2026-11-29",
+                "created": "1",
+                "reused": "0",
+                "insufficientHistory": "1",
+                "skipped": "0",
+                "failed": "0",
+                "scope": "single_shop",
+                "shopId": "50000000-0000-4000-8000-000000000002"
+            },
+            "events": [
+                {
+                    "timestamp": "2026-11-29T15:37:52.980Z",
+                    "level": "info",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.shop.completed",
+                    "event": "forecast.job.shop.completed",
+                    "shopId": "50000000-0000-4000-8000-000000000002",
+                    "cutoffDate": "2026-11-29",
+                    "attempt": "1",
+                    "requestId": "a61a8531-5505-408c-a3a1-a0756531c919",
+                    "outcome": "created",
+                    "snapshotStatus": "insufficient_history",
+                    "generatedAt": "2026-11-29T15:37:52.975325Z"
+                },
+                {
+                    "timestamp": "2026-11-29T15:37:52.980Z",
+                    "level": "info",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.completed",
+                    "event": "forecast.job.completed",
+                    "cutoffDate": "2026-11-29",
+                    "created": "1",
+                    "reused": "0",
+                    "insufficientHistory": "1",
+                    "skipped": "0",
+                    "failed": "0",
+                    "scope": "single_shop",
+                    "shopId": "50000000-0000-4000-8000-000000000002"
+                }
+            ]
+        },
+        "dailySameCutoffReplay": {
+            "exitCode": 0,
+            "summary": {
+                "timestamp": "2026-11-29T15:37:56.866Z",
+                "level": "info",
+                "service": "seller-forecast-job",
+                "environment": "test",
+                "message": "forecast.job.completed",
+                "event": "forecast.job.completed",
+                "cutoffDate": "2026-11-29",
+                "created": "0",
+                "reused": "2",
+                "insufficientHistory": "1",
+                "skipped": "0",
+                "failed": "0",
+                "scope": "daily"
+            },
+            "events": [
+                {
+                    "timestamp": "2026-11-29T15:37:56.861Z",
+                    "level": "info",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.shop.completed",
+                    "event": "forecast.job.shop.completed",
+                    "shopId": "50000000-0000-4000-8000-000000000002",
+                    "cutoffDate": "2026-11-29",
+                    "attempt": "1",
+                    "requestId": "ed959889-7d64-4fbf-aa7b-e9f11f6c1a87",
+                    "outcome": "reused",
+                    "snapshotStatus": "insufficient_history",
+                    "generatedAt": "2026-11-29T15:37:52.975325Z"
+                },
+                {
+                    "timestamp": "2026-11-29T15:37:56.866Z",
+                    "level": "info",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.shop.completed",
+                    "event": "forecast.job.shop.completed",
+                    "shopId": "9fa7ac87-eb82-47aa-8299-f2525100eff5",
+                    "cutoffDate": "2026-11-29",
+                    "attempt": "1",
+                    "requestId": "ce35da08-ec86-437d-acdd-0ffe7f397b25",
+                    "outcome": "reused",
+                    "snapshotStatus": "ready",
+                    "generatedAt": "2026-11-29T15:37:44.287315Z"
+                },
+                {
+                    "timestamp": "2026-11-29T15:37:56.866Z",
+                    "level": "info",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.completed",
+                    "event": "forecast.job.completed",
+                    "cutoffDate": "2026-11-29",
+                    "created": "0",
+                    "reused": "2",
+                    "insufficientHistory": "1",
+                    "skipped": "0",
+                    "failed": "0",
+                    "scope": "daily"
+                }
+            ]
+        },
+        "rejectOldCutoff": {
+            "exitCode": 2,
+            "events": [
+                {
+                    "timestamp": "2026-11-29T15:37:59.961Z",
+                    "level": "error",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.arguments_rejected",
+                    "event": "forecast.job.arguments_rejected",
+                    "cutoffDate": "2026-11-29",
+                    "expected": "--shop-id=<uuid> --cutoff=<current Vietnam date>"
+                }
+            ]
+        },
+        "rejectLockedShop": {
+            "exitCode": 1,
+            "summary": {
+                "timestamp": "2026-11-29T15:38:02.877Z",
+                "level": "info",
+                "service": "seller-forecast-job",
+                "environment": "test",
+                "message": "forecast.job.completed",
+                "event": "forecast.job.completed",
+                "cutoffDate": "2026-11-29",
+                "created": "0",
+                "reused": "0",
+                "insufficientHistory": "0",
+                "skipped": "1",
+                "failed": "0",
+                "scope": "single_shop",
+                "shopId": "50000000-0000-4000-8000-000000000002"
+            },
+            "events": [
+                {
+                    "timestamp": "2026-11-29T15:38:02.877Z",
+                    "level": "info",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.shop.skipped",
+                    "event": "forecast.job.shop.skipped",
+                    "shopId": "50000000-0000-4000-8000-000000000002",
+                    "cutoffDate": "2026-11-29",
+                    "reason": "ineligible"
+                },
+                {
+                    "timestamp": "2026-11-29T15:38:02.877Z",
+                    "level": "info",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.completed",
+                    "event": "forecast.job.completed",
+                    "cutoffDate": "2026-11-29",
+                    "created": "0",
+                    "reused": "0",
+                    "insufficientHistory": "0",
+                    "skipped": "1",
+                    "failed": "0",
+                    "scope": "single_shop",
+                    "shopId": "50000000-0000-4000-8000-000000000002"
+                }
+            ]
+        },
+        "dailyWhileShopBLocked": {
+            "exitCode": 0,
+            "summary": {
+                "timestamp": "2026-11-29T15:38:05.863Z",
+                "level": "info",
+                "service": "seller-forecast-job",
+                "environment": "test",
+                "message": "forecast.job.completed",
+                "event": "forecast.job.completed",
+                "cutoffDate": "2026-11-29",
+                "created": "0",
+                "reused": "1",
+                "insufficientHistory": "0",
+                "skipped": "0",
+                "failed": "0",
+                "scope": "daily"
+            },
+            "events": [
+                {
+                    "timestamp": "2026-11-29T15:38:05.861Z",
+                    "level": "info",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.shop.completed",
+                    "event": "forecast.job.shop.completed",
+                    "shopId": "9fa7ac87-eb82-47aa-8299-f2525100eff5",
+                    "cutoffDate": "2026-11-29",
+                    "attempt": "1",
+                    "requestId": "65ae13d5-8759-419b-a3b3-3f02a0e6bc7d",
+                    "outcome": "reused",
+                    "snapshotStatus": "ready",
+                    "generatedAt": "2026-11-29T15:37:44.287315Z"
+                },
+                {
+                    "timestamp": "2026-11-29T15:38:05.863Z",
+                    "level": "info",
+                    "service": "seller-forecast-job",
+                    "environment": "test",
+                    "message": "forecast.job.completed",
+                    "event": "forecast.job.completed",
+                    "cutoffDate": "2026-11-29",
+                    "created": "0",
+                    "reused": "1",
+                    "insufficientHistory": "0",
+                    "skipped": "0",
+                    "failed": "0",
+                    "scope": "daily"
+                }
+            ]
+        }
+    },
+    "snapshots": {
+        "firstBatch": {
+            "shopA": {
+                "status": "ready",
+                "cutoffDate": "2026-11-29",
+                "generatedAt": "2026-11-29T15:37:44.287315Z",
+                "points": 7,
+                "sha256": "213b81cf343e4760d733b917b962095046d913e8bc16789304b7246bd7878e3d"
+            },
+            "shopB": null
+        },
+        "afterRetry": {
+            "shopA": {
+                "status": "ready",
+                "cutoffDate": "2026-11-29",
+                "generatedAt": "2026-11-29T15:37:44.287315Z",
+                "points": 7,
+                "sha256": "213b81cf343e4760d733b917b962095046d913e8bc16789304b7246bd7878e3d"
+            },
+            "shopB": {
+                "status": "insufficient_history",
+                "cutoffDate": "2026-11-29",
+                "generatedAt": "2026-11-29T15:37:52.975325Z",
+                "points": 0,
+                "sha256": "732c6a49206897f833451a0d1db207b378a9afd7ad5366f583dc649565ebc624"
+            }
+        },
+        "afterReplay": {
+            "shopA": {
+                "status": "ready",
+                "cutoffDate": "2026-11-29",
+                "generatedAt": "2026-11-29T15:37:44.287315Z",
+                "points": 7,
+                "sha256": "213b81cf343e4760d733b917b962095046d913e8bc16789304b7246bd7878e3d"
+            },
+            "shopB": {
+                "status": "insufficient_history",
+                "cutoffDate": "2026-11-29",
+                "generatedAt": "2026-11-29T15:37:52.975325Z",
+                "points": 0,
+                "sha256": "732c6a49206897f833451a0d1db207b378a9afd7ad5366f583dc649565ebc624"
+            }
+        }
+    },
+    "orderRequests": [
+        {
+            "shopId": "9fa7ac87-eb82-47aa-8299-f2525100eff5",
+            "injected": false
+        },
+        {
+            "shopId": "50000000-0000-4000-8000-000000000002",
+            "injected": true
+        },
+        {
+            "shopId": "50000000-0000-4000-8000-000000000002",
+            "injected": true
+        },
+        {
+            "shopId": "50000000-0000-4000-8000-000000000002",
+            "injected": true
+        },
+        {
+            "shopId": "50000000-0000-4000-8000-000000000002",
+            "injected": false
+        }
+    ],
+    "gatewayRead": {
+        "httpStatus": 200,
+        "requestId": "8308f32e-05a6-469c-81ad-48c404fa1a0f"
+    }
+}

@@ -1,0 +1,154 @@
+# Hạ tầng kiểm thử Forecast độc lập, các cổng publish chỉ mở trên loopback.
+# Chạy postgres, redis, kafka và keycloak trước, sau đó chạy các service ứng dụng.
+name: bin-ecommerce-forecast-demo
+
+x-common: &common
+    NODE_ENV: test
+    INTERNAL_SERVICE_TOKEN: ${FORECAST_DEMO_INTERNAL_TOKEN:?Thiếu cấu hình demo}
+    FORECAST_DEMO_FIXTURE: 'true'
+    REDIS_URL: redis://redis:6379/0
+    KAFKA_BROKERS: kafka:9092
+    POSTGRES_HOST: postgres
+    POSTGRES_USER: forecast
+    POSTGRES_PASSWORD: ${FORECAST_DEMO_DB_PASSWORD:?Thiếu cấu hình demo}
+    POSTGRES_SSL: 'false'
+    KEYCLOAK_URL: http://keycloak:8080
+    KEYCLOAK_PUBLIC_URL: http://localhost:4301
+    KEYCLOAK_REALM: bin-ecommerce
+    AUTH_SERVICE_URL: http://auth-service:3001
+    SELLER_SERVICE_URL: http://seller-service:3007
+    ORDER_SERVICE_URL: http://order-service:3011
+    AI_SERVICE_URL: http://ai-service:3009
+    PRODUCT_SERVICE_URL: http://product-service:3008
+
+services:
+    # Service: PostgreSQL local | Port: 5432 -> 55435 | Vai trò: dữ liệu hai shop | Kết nối: Auth, Seller, Order, AI
+    postgres:
+        image: postgres:17-alpine
+        environment:
+            POSTGRES_USER: forecast
+            POSTGRES_PASSWORD: ${FORECAST_DEMO_DB_PASSWORD:?Thiếu cấu hình demo}
+            POSTGRES_DB: bin_ecommerce_order_forecast_demo
+        ports:
+            - '127.0.0.1:55435:5432'
+        volumes:
+            - ./init.sql:/docker-entrypoint-initdb.d/01-forecast.sql:ro
+            - postgres-data:/var/lib/postgresql/data
+    # Service: Redis | Port: 6379 nội bộ | Vai trò: giới hạn lưu lượng và cache quyền | Kết nối: Auth, Gateway
+    redis:
+        image: redis:7-alpine
+        volumes:
+            - redis-data:/data
+    # Service: Forecast Redis | Port: 6379 nội bộ | Vai trò: giữ snapshot và cache AI | Kết nối: AI
+    forecast-redis:
+        image: redis:7-alpine
+        volumes:
+            - forecast-redis-data:/data
+    # Service: Kafka | Port: 9092 nội bộ | Vai trò: khởi động consumer thật | Kết nối: Auth, Seller và Order
+    kafka:
+        image: apache/kafka:3.8.0
+        environment:
+            KAFKA_NODE_ID: 1
+            KAFKA_PROCESS_ROLES: broker,controller
+            KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+            KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+            KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+            KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT
+            KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+            KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+            KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+            KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+            KAFKA_GROUP_INITIAL_REBALANCE_DELAY_MS: 0
+    # Service: Keycloak | Port: 8080 -> 4301 | Vai trò: cấp JWT cho hai danh tính test | Kết nối: Auth và Gateway
+    keycloak:
+        image: quay.io/keycloak/keycloak:24.0
+        command: ['start-dev', '--import-realm']
+        environment:
+            KC_HOSTNAME_URL: http://localhost:4301
+            JAVA_OPTS_APPEND: -Xms128m -Xmx350m
+        ports:
+            - '127.0.0.1:4301:8080'
+        volumes:
+            - ${FORECAST_DEMO_REALM_FILE:?Thiếu tệp realm demo}:/opt/keycloak/data/import/realm.json:ro
+    # Service: Auth | Port: 3001 nội bộ | Vai trò: đăng nhập và kiểm tra quyền | Kết nối: Keycloak, PostgreSQL, Redis
+    auth-service:
+        image: bin-ecommerce/auth-service:forecast-demo
+        build:
+            context: ../..
+            dockerfile: services/auth-service/Dockerfile
+        environment:
+            <<: *common
+            PORT: 3001
+            POSTGRES_DB: forecast_auth
+            KEYCLOAK_CLIENT_ID: auth-service
+            KEYCLOAK_CLIENT_SECRET: ${FORECAST_DEMO_KEYCLOAK_SECRET:?Thiếu cấu hình demo}
+            FRONTEND_URL: http://localhost:4314
+    # Service: Seller | Port: 3007 nội bộ | Vai trò: xác định shop từ chủ sở hữu | Kết nối: Order và AI
+    seller-service:
+        image: bin-ecommerce/seller-service:forecast-demo
+        build:
+            context: ../..
+            dockerfile: services/seller-service/Dockerfile
+        environment:
+            <<: *common
+            PORT: 3007
+            POSTGRES_DB: forecast_seller
+            SELLER_FORECAST_MANUAL_ENABLED: 'true'
+        volumes:
+            - ./prepare-schema.cjs:/app/prepare-schema.cjs:ro
+    # Service: Order | Port: 3011 nội bộ | Vai trò: truy vấn lịch sử doanh thu | Kết nối: PostgreSQL và Kafka
+    order-service:
+        image: bin-ecommerce/order-service:forecast-demo
+        build:
+            context: ../..
+            dockerfile: services/order-service/Dockerfile
+        environment:
+            <<: *common
+            PORT: 3011
+            POSTGRES_DB: bin_ecommerce_order_forecast_demo
+        volumes:
+            - ./check-revenue.cjs:/app/check-revenue.cjs:ro
+    # Service: Product | Port: 3008 nội bộ | Vai trò: đọc kho cho overview | Kết nối: PostgreSQL và Kafka local
+    product-service:
+        image: bin-ecommerce/product-service:forecast-demo
+        build:
+            context: ../..
+            dockerfile: services/product-service/Dockerfile
+        environment:
+            <<: *common
+            PORT: 3008
+            POSTGRES_DB: forecast_product
+        volumes:
+            - ./prepare-schema.cjs:/app/prepare-schema.cjs:ro
+    # Service: AI | Port: 3009 nội bộ | Vai trò: fit Ridge và ghi snapshot | Kết nối: Redis và PostgreSQL local
+    ai-service:
+        image: bin-ecommerce/ai-service:forecast-demo
+        build:
+            context: ../../services/ai-service
+            dockerfile: Dockerfile
+        environment:
+            <<: *common
+            AI_RUNTIME_MODE: service
+            # Cache Forecast có vòng đời riêng để mất Redis AI không làm dừng rate limiter của Gateway.
+            REDIS_URL: redis://forecast-redis:6379/0
+            AI_IMAGE_OPTIMIZATION_ENABLED: 'false'
+            DATABASE_URL: postgresql+asyncpg://forecast:${FORECAST_DEMO_DB_PASSWORD:?Thiếu cấu hình demo}@postgres:5432/forecast_ai
+            OPENAI_API_KEY: unused-by-local-revenue-forecast
+            OPENAI_BASE_URL: http://127.0.0.1:9/v1
+    # Service: API Gateway | Port: 3000 -> 4300 | Vai trò: JWT, kiểm tra quyền và proxy | Kết nối: Auth, Seller, Order
+    api-gateway:
+        image: bin-ecommerce/api-gateway:forecast-demo
+        build:
+            context: ../..
+            dockerfile: services/api-gateway/Dockerfile
+        environment:
+            <<: *common
+            PORT: 3000
+            ALLOWED_ORIGINS: http://localhost:4314,http://127.0.0.1:4314
+        ports:
+            - '127.0.0.1:4300:3000'
+
+volumes:
+    postgres-data:
+    redis-data:
+    forecast-redis-data:

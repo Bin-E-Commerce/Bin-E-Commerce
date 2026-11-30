@@ -104,6 +104,28 @@ data:
 
   alerts.yml: |
     groups:
+      - name: seller-forecast-schedule
+        rules:
+          # Dịch epoch +07:00 rồi lùi 15 phút để lấy mốc 00:15 Việt Nam gần nhất.
+          - record: seller_forecast_expected_schedule_timestamp_seconds
+            expr: floor(vector((time() + 24300) / 86400)) * 86400 - 24300
+
+          - alert: SellerForecastScheduleMissed
+            expr: |
+              (
+                kube_cronjob_status_last_schedule_time{namespace="bin-ecommerce-app",cronjob="bin-ecommerce-seller-forecast"}
+                or on (namespace, cronjob)
+                kube_cronjob_created{namespace="bin-ecommerce-app",cronjob="bin-ecommerce-seller-forecast"}
+              ) < scalar(seller_forecast_expected_schedule_timestamp_seconds)
+              and on (namespace, cronjob)
+              kube_cronjob_spec_suspend{namespace="bin-ecommerce-app",cronjob="bin-ecommerce-seller-forecast"} == 0
+            for: 15m
+            labels:
+              severity: warning
+            annotations:
+              summary: Seller Forecast CronJob has missed its daily schedule
+              description: Kubernetes has not scheduled {{ $labels.namespace }}/{{ $labels.cronjob }} for the most recent 00:15 Vietnam time slot.
+
       - name: bin-ecommerce-platform
         rules:
           - alert: PodRestarting
