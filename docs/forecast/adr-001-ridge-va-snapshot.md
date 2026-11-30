@@ -33,4 +33,4 @@ Dashboard đã có `grossRevenue` và `revenueTrend`. Nguồn doanh thu do Order
 
 ## Điều kiện xem lại
 
-Xem xét thay đổi nếu backtest nhiều shop cho thấy Ridge thường không thắng baseline, nếu cần tái tạo chính xác lịch sử kết quả lâu hơn TTL Redis, hoặc khi cần dùng giá, khuyến mãi và tồn kho làm yếu tố dự báo. Mọi thay đổi cách tính doanh thu cần được thống nhất với chủ sở hữu dashboard. [Pipeline huấn luyện](../../services/ai-service/app/modules/revenue_forecast/application/service.py) · [Hợp đồng API](../../packages/common/types/seller-revenue-forecast-response.dto.ts)
+Xem xét thay đổi nếu backtest nhiều shop cho thấy Ridge thường không thắng baseline, nếu cần tái tạo chính xác lịch sử kết quả lâu hơn TTL Redis, hoặc khi cần dùng giá, khuyến mãi và tồn kho làm yếu tố dự báo. Mọi thay đổi cách tính doanh thu cần được thống nhất với chủ sở hữu dashboard. [Pipeline huấn luyện](../../services/ai-service/app/modules/revenue_forecast/application/service.py) · [Hợp đồng API](../../packages/common/types/seller-revenue-forecast-response.schema.ts)
