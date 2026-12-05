@@ -10,6 +10,12 @@ metadata:
 spec:
   replicas: 1
   revisionHistoryLimit: 2
+  # Mỗi worker giữ một bản model tách nền trong RAM; rollout tuần tự để tránh tải hai bản trên cùng node.
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 0
+      maxUnavailable: 1
   selector:
     matchLabels:
       app.kubernetes.io/name: bin-ecommerce-ai-image-worker
@@ -41,6 +47,9 @@ spec:
               value: /tmp/bin-ecommerce-ai-image-worker.health
             - name: WORKER_HEALTH_MAX_AGE_SECONDS
               value: "300"
+            # Xử lý từng job để các buffer ảnh và tensor không cộng dồn trong một pod.
+            - name: AI_IMAGE_WORKER_CONCURRENCY
+              value: "1"
             - name: KAFKA_BOOTSTRAP_SERVERS
               value: kafka.bin-ecommerce-data.svc.cluster.local:9092
             - name: DATABASE_URL
@@ -61,10 +70,11 @@ spec:
           resources:
             requests:
               cpu: 100m
-              memory: 256Mi
+              memory: 1Gi
             limits:
               cpu: 750m
-              memory: 1Gi
+              # Model U2Net và runtime đã dùng gần 1 GiB sau warm-up, chưa tính bộ nhớ suy luận.
+              memory: 2Gi
           startupProbe:
             exec:
               command:
