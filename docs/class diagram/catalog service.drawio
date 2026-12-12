@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+    <diagram id="catalog-uml" name="Catalog">
+        <mxGraphModel grid="0" page="0" pageScale="1" pageWidth="1330" pageHeight="648" background="#FFFFFF" guides="1" connect="1">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="category-parent" parent="1" edge="1" source="Category" target="Category" style="edgeStyle=segmentEdgeStyle;orthogonalLoop=0;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;exitX=0.26608187134502925;exitY=0.0;exitPerimeter=0;entryX=0.7339181286549707;entryY=0.0;entryPerimeter=0;" value="Danh mục cha">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="123" y="38" />
+                            <mxPoint x="283" y="38" />
+                        </Array>
+                        <mxPoint x="0" y="-13" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="category-parent--0.86" parent="category-parent" value="0..1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.86" relative="1" as="geometry">
+                        <mxPoint x="-16" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="category-parent-0.86" parent="category-parent" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.86" relative="1" as="geometry">
+                        <mxPoint x="16" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="category-attributes" parent="1" edge="1" source="Category" target="CategoryAttribute" style="edgeStyle=segmentEdgeStyle;orthogonalLoop=0;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=1.0;exitY=0.07389162561576355;exitPerimeter=0;entryX=0.0;entryY=0.05976095617529881;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="category-attributes--0.51" parent="category-attributes" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.51" relative="1" as="geometry">
+                        <mxPoint x="0" y="-12" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="category-attributes-0.6" parent="category-attributes" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.6" relative="1" as="geometry">
+                        <mxPoint x="0" y="-12" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="attribute-parent" parent="1" edge="1" source="CategoryAttribute" target="CategoryAttribute" style="edgeStyle=segmentEdgeStyle;orthogonalLoop=0;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;exitX=0.26608187134502925;exitY=0.0;exitPerimeter=0;entryX=0.7339181286549707;entryY=0.0;entryPerimeter=0;" value="Thuộc tính cha">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="585" y="38" />
+                            <mxPoint x="745" y="38" />
+                        </Array>
+                        <mxPoint x="0" y="-13" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="attribute-parent--0.86" parent="attribute-parent" value="0..1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.86" relative="1" as="geometry">
+                        <mxPoint x="-16" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="attribute-parent-0.86" parent="attribute-parent" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.86" relative="1" as="geometry">
+                        <mxPoint x="16" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="attribute-options" parent="1" edge="1" source="CategoryAttribute" target="CategoryAttributeOption" style="edgeStyle=segmentEdgeStyle;orthogonalLoop=0;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=1.0;exitY=0.05976095617529881;exitPerimeter=0;entryX=0.0;entryY=0.1079136690647482;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="attribute-options--0.51" parent="attribute-options" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.51" relative="1" as="geometry">
+                        <mxPoint x="0" y="-12" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="attribute-options-0.6" parent="attribute-options" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.6" relative="1" as="geometry">
+                        <mxPoint x="0" y="-12" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="option-trigger" parent="1" edge="1" source="CategoryAttributeOption" target="CategoryAttribute" style="edgeStyle=segmentEdgeStyle;orthogonalLoop=0;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.41007194244604317;exitPerimeter=0;entryX=1.0;entryY=0.22709163346613545;entryPerimeter=0;" value="Kích hoạt">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="option-trigger--0.51" parent="option-trigger" value="0..1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.51" relative="1" as="geometry">
+                        <mxPoint x="0" y="-12" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="option-trigger-0.6" parent="option-trigger" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.6" relative="1" as="geometry">
+                        <mxPoint x="0" y="-12" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Category" parent="1" value="Category" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="32" y="111" width="342" height="406" />
+                </mxCell>
+                <mxCell id="Category-divider" parent="Category" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="330" width="342" height="1" />
+                </mxCell>
+                <mxCell id="Category-attr-0" parent="Category" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-1" parent="Category" value="+ parentId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="54" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-2" parent="Category" value="+ parent: Category | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="70" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-3" parent="Category" value="+ children: Category[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="86" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-4" parent="Category" value="+ attributes: CategoryAttribute[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="102" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-5" parent="Category" value="+ name: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="118" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-6" parent="Category" value="+ slug: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="134" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-7" parent="Category" value="+ level: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="150" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-8" parent="Category" value="+ path: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="166" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-9" parent="Category" value="+ imageUrl: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="182" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-10" parent="Category" value="+ sortOrder: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="198" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-11" parent="Category" value="+ isLeaf: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="214" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-12" parent="Category" value="+ isActive: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="230" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-13" parent="Category" value="+ sourcePlatform: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="246" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-14" parent="Category" value="+ externalCategoryId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="262" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-15" parent="Category" value="+ metadata: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-16" parent="Category" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="294" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-attr-17" parent="Category" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="310" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-method-0" parent="Category" value="+ isRoot(): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="335" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-method-1" parent="Category" value="+ getActiveChildren(): Category[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="351" width="320" height="16" />
+                </mxCell>
+                <mxCell id="Category-method-2" parent="Category" value="+ getAttributes(includeConditional:&#10;  boolean): CategoryAttribute[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="367" width="320" height="32" />
+                </mxCell>
+                <mxCell id="CategoryAttribute" parent="1" value="CategoryAttribute" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="494" y="111" width="342" height="502" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-divider" parent="CategoryAttribute" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="410" width="342" height="1" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-0" parent="CategoryAttribute" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-1" parent="CategoryAttribute" value="+ categoryId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="54" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-2" parent="CategoryAttribute" value="+ category: Category" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="70" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-3" parent="CategoryAttribute" value="+ parentAttributeId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="86" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-4" parent="CategoryAttribute" value="+ parentAttribute: CategoryAttribute | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="102" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-5" parent="CategoryAttribute" value="+ children: CategoryAttribute[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="118" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-6" parent="CategoryAttribute" value="+ triggerOptionId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="134" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-7" parent="CategoryAttribute" value="+ triggerOption: CategoryAttributeOption |&#10;  null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="150" width="320" height="32" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-8" parent="CategoryAttribute" value="+ options: CategoryAttributeOption[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="182" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-9" parent="CategoryAttribute" value="+ externalAttributeId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="198" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-10" parent="CategoryAttribute" value="+ name: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="214" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-11" parent="CategoryAttribute" value="+ displayName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="230" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-12" parent="CategoryAttribute" value="+ slug: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="246" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-13" parent="CategoryAttribute" value="+ inputType: CategoryAttributeInputType" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="262" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-14" parent="CategoryAttribute" value="+ isRequired: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-15" parent="CategoryAttribute" value="+ isFilterable: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="294" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-16" parent="CategoryAttribute" value="+ maxSelections: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="310" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-17" parent="CategoryAttribute" value="+ sortOrder: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="326" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-18" parent="CategoryAttribute" value="+ isActive: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="342" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-19" parent="CategoryAttribute" value="+ metadata: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="358" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-20" parent="CategoryAttribute" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="374" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-attr-21" parent="CategoryAttribute" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="390" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-method-0" parent="CategoryAttribute" value="+ isConditional(): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="415" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-method-1" parent="CategoryAttribute" value="+ isApplicable(selectedOptionIds:&#10;  Set&lt;string&gt;): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="431" width="320" height="32" />
+                </mxCell>
+                <mxCell id="CategoryAttribute-method-2" parent="CategoryAttribute" value="+ getActiveOptions():&#10;  CategoryAttributeOption[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="463" width="320" height="32" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption" parent="1" value="CategoryAttributeOption" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="956" y="111" width="342" height="278" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-divider" parent="CategoryAttributeOption" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="218" width="342" height="1" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-attr-0" parent="CategoryAttributeOption" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-attr-1" parent="CategoryAttributeOption" value="+ attributeId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="54" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-attr-2" parent="CategoryAttributeOption" value="+ attribute: CategoryAttribute" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="70" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-attr-3" parent="CategoryAttributeOption" value="+ externalValueId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="86" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-attr-4" parent="CategoryAttributeOption" value="+ value: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="102" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-attr-5" parent="CategoryAttributeOption" value="+ displayValue: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="118" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-attr-6" parent="CategoryAttributeOption" value="+ sortOrder: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="134" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-attr-7" parent="CategoryAttributeOption" value="+ isActive: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="150" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-attr-8" parent="CategoryAttributeOption" value="+ metadata: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="166" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-attr-9" parent="CategoryAttributeOption" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="182" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-attr-10" parent="CategoryAttributeOption" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="198" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-method-0" parent="CategoryAttributeOption" value="+ isEnabled(): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="223" width="320" height="16" />
+                </mxCell>
+                <mxCell id="CategoryAttributeOption-method-1" parent="CategoryAttributeOption" value="+ activates(attribute: CategoryAttribute):&#10;  boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="239" width="320" height="32" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

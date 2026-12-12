@@ -1,0 +1,659 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+    <diagram id="shipping-service" name="shipping-service">
+        <mxGraphModel dx="1520" dy="720" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1520" pageHeight="720" background="#ffffff">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="fk-shipment_events-shipment_id" parent="1" edge="1" value="" source="table-shipments" target="table-shipment_events" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#475569;strokeWidth=1.4;dashed=1;dashPattern=5 4;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;exitX=1.00000;exitY=0.06984;exitPerimeter=0;entryX=0.00000;entryY=0.21769;entryPerimeter=0;fontFamily=Consolas;fontSize=12;fontColor=#475569;labelBackgroundColor=#FFFFFF;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="table-shipments" parent="1" value="shipments" style="shape=table;childLayout=tableLayout;container=1;collapsible=0;fixedRows=1;resizeLast=1;rowLines=1;columnLines=0;align=left;spacingLeft=12;verticalAlign=middle;whiteSpace=wrap;html=0;recursiveResize=0;rounded=0;fontFamily=Consolas;fontSize=15;fontStyle=1;startSize=34;fillColor=#F9D69B;swimlaneFillColor=#FFFFFF;strokeColor=#B27534;strokeWidth=1.2;fontColor=#292019;" vertex="1">
+                    <mxGeometry x="40" y="50" width="420" height="630" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-id" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="34" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-id-key" parent="shipments-id" value="PK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-id-name" parent="shipments-id" value="id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-id-type" parent="shipments-id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-order_id" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="54" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-order_id-key" parent="shipments-order_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-order_id-name" parent="shipments-order_id" value="order_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-order_id-type" parent="shipments-order_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-order_number" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="74" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-order_number-key" parent="shipments-order_number" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-order_number-name" parent="shipments-order_number" value="order_number" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-order_number-type" parent="shipments-order_number" value="varchar(64)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-shop_id" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="94" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-shop_id-key" parent="shipments-shop_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-shop_id-name" parent="shipments-shop_id" value="shop_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-shop_id-type" parent="shipments-shop_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-seller_user_id" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="114" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-seller_user_id-key" parent="shipments-seller_user_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-seller_user_id-name" parent="shipments-seller_user_id" value="seller_user_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-seller_user_id-type" parent="shipments-seller_user_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-customer_user_id" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="134" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-customer_user_id-key" parent="shipments-customer_user_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-customer_user_id-name" parent="shipments-customer_user_id" value="customer_user_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-customer_user_id-type" parent="shipments-customer_user_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="154" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider-key" parent="shipments-provider" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider-name" parent="shipments-provider" value="provider" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider-type" parent="shipments-provider" value="varchar(32)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_order_reference" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="174" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_order_reference-key" parent="shipments-provider_order_reference" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_order_reference-name" parent="shipments-provider_order_reference" value="provider_order_reference" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_order_reference-type" parent="shipments-provider_order_reference" value="varchar(250)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_tracking_id" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="194" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_tracking_id-key" parent="shipments-provider_tracking_id" value="UK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_tracking_id-name" parent="shipments-provider_tracking_id" value="provider_tracking_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_tracking_id-type" parent="shipments-provider_tracking_id" value="varchar(128)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_status_code" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="214" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_status_code-key" parent="shipments-provider_status_code" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_status_code-name" parent="shipments-provider_status_code" value="provider_status_code" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_status_code-type" parent="shipments-provider_status_code" value="int" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_status_text" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="234" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_status_text-key" parent="shipments-provider_status_text" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_status_text-name" parent="shipments-provider_status_text" value="provider_status_text" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-provider_status_text-type" parent="shipments-provider_status_text" value="varchar(255)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-last_provider_synced_at" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="254" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-last_provider_synced_at-key" parent="shipments-last_provider_synced_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-last_provider_synced_at-name" parent="shipments-last_provider_synced_at" value="last_provider_synced_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-last_provider_synced_at-type" parent="shipments-last_provider_synced_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-pickup_address_snapshot" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="274" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-pickup_address_snapshot-key" parent="shipments-pickup_address_snapshot" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-pickup_address_snapshot-name" parent="shipments-pickup_address_snapshot" value="pickup_address_snapshot" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-pickup_address_snapshot-type" parent="shipments-pickup_address_snapshot" value="jsonb" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-tracking_code" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="294" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-tracking_code-key" parent="shipments-tracking_code" value="UK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-tracking_code-name" parent="shipments-tracking_code" value="tracking_code" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-tracking_code-type" parent="shipments-tracking_code" value="varchar(128)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-status" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="314" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-status-key" parent="shipments-status" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-status-name" parent="shipments-status" value="status" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-status-type" parent="shipments-status" value="enum" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-current_latitude" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="334" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-current_latitude-key" parent="shipments-current_latitude" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-current_latitude-name" parent="shipments-current_latitude" value="current_latitude" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-current_latitude-type" parent="shipments-current_latitude" value="numeric(10,7)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-current_longitude" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="354" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-current_longitude-key" parent="shipments-current_longitude" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-current_longitude-name" parent="shipments-current_longitude" value="current_longitude" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-current_longitude-type" parent="shipments-current_longitude" value="numeric(10,7)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-current_location_label" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="374" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-current_location_label-key" parent="shipments-current_location_label" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-current_location_label-name" parent="shipments-current_location_label" value="current_location_label" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-current_location_label-type" parent="shipments-current_location_label" value="varchar(180)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-route_points" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="394" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-route_points-key" parent="shipments-route_points" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-route_points-name" parent="shipments-route_points" value="route_points" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-route_points-type" parent="shipments-route_points" value="jsonb" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-estimated_delivery_at" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="414" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-estimated_delivery_at-key" parent="shipments-estimated_delivery_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-estimated_delivery_at-name" parent="shipments-estimated_delivery_at" value="estimated_delivery_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-estimated_delivery_at-type" parent="shipments-estimated_delivery_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-version" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="434" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-version-key" parent="shipments-version" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-version-name" parent="shipments-version" value="version" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-version-type" parent="shipments-version" value="int" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-created_at" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="454" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-created_at-key" parent="shipments-created_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-created_at-name" parent="shipments-created_at" value="created_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-created_at-type" parent="shipments-created_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-updated_at" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="474" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-updated_at-key" parent="shipments-updated_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-updated_at-name" parent="shipments-updated_at" value="updated_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-updated_at-type" parent="shipments-updated_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-shipment_kind" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="494" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-shipment_kind-key" parent="shipments-shipment_kind" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-shipment_kind-name" parent="shipments-shipment_kind" value="shipment_kind" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-shipment_kind-type" parent="shipments-shipment_kind" value="varchar(16)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-return_request_id" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="514" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-return_request_id-key" parent="shipments-return_request_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-return_request_id-name" parent="shipments-return_request_id" value="return_request_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-return_request_id-type" parent="shipments-return_request_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-shipping_fee" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="534" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-shipping_fee-key" parent="shipments-shipping_fee" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-shipping_fee-name" parent="shipments-shipping_fee" value="shipping_fee" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-shipping_fee-type" parent="shipments-shipping_fee" value="numeric(14,2)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-constraint-0" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;top=0;left=0;right=0;bottom=0;fillColor=#FFF2D9;strokeColor=none;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="554" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-constraint-0-key" parent="shipments-constraint-0" value="UK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=center;fontStyle=1;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-constraint-0-definition" parent="shipments-constraint-0" value="provider, tracking_code" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="364" height="20" as="geometry" colspan="2" />
+                </mxCell>
+                <mxCell id="shipments-constraint-1" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;top=0;left=0;right=0;bottom=0;fillColor=#FFF2D9;strokeColor=none;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="574" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-constraint-1-key" parent="shipments-constraint-1" value="UK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=center;fontStyle=1;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-constraint-1-definition" parent="shipments-constraint-1" value="order_id, shop_id, shipment_kind" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="364" height="20" as="geometry" colspan="2" />
+                </mxCell>
+                <mxCell id="shipments-constraint-2" parent="table-shipments" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;top=0;left=0;right=0;bottom=0;fillColor=#FFF2D9;strokeColor=none;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="594" width="420" height="36" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-constraint-2-key" parent="shipments-constraint-2" value="UK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=center;fontStyle=1;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="36" as="geometry" />
+                </mxCell>
+                <mxCell id="shipments-constraint-2-definition" parent="shipments-constraint-2" value="return_request_id WHERE return_request_id IS NOT&#10;NULL" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="364" height="36" as="geometry" colspan="2" />
+                </mxCell>
+                <mxCell id="table-shipment_events" parent="1" value="shipment_events" style="shape=table;childLayout=tableLayout;container=1;collapsible=0;fixedRows=1;resizeLast=1;rowLines=1;columnLines=0;align=left;spacingLeft=12;verticalAlign=middle;whiteSpace=wrap;html=0;recursiveResize=0;rounded=0;fontFamily=Consolas;fontSize=15;fontStyle=1;startSize=34;fillColor=#FFE8C1;swimlaneFillColor=#FFFFFF;strokeColor=#D1A66A;strokeWidth=1.2;fontColor=#292019;" vertex="1">
+                    <mxGeometry x="550" y="50" width="420" height="294" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-id" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="34" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-id-key" parent="shipment_events-id" value="PK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-id-name" parent="shipment_events-id" value="id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-id-type" parent="shipment_events-id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-shipment_id" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="54" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-shipment_id-key" parent="shipment_events-shipment_id" value="FK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#1D5387;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-shipment_id-name" parent="shipment_events-shipment_id" value="shipment_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-shipment_id-type" parent="shipment_events-shipment_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-provider_event_key" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="74" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-provider_event_key-key" parent="shipment_events-provider_event_key" value="UK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-provider_event_key-name" parent="shipment_events-provider_event_key" value="provider_event_key" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-provider_event_key-type" parent="shipment_events-provider_event_key" value="varchar(250)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-from_status" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="94" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-from_status-key" parent="shipment_events-from_status" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-from_status-name" parent="shipment_events-from_status" value="from_status" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-from_status-type" parent="shipment_events-from_status" value="enum" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-to_status" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="114" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-to_status-key" parent="shipment_events-to_status" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-to_status-name" parent="shipment_events-to_status" value="to_status" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-to_status-type" parent="shipment_events-to_status" value="enum" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-reason" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="134" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-reason-key" parent="shipment_events-reason" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-reason-name" parent="shipment_events-reason" value="reason" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-reason-type" parent="shipment_events-reason" value="varchar(500)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-latitude" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="154" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-latitude-key" parent="shipment_events-latitude" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-latitude-name" parent="shipment_events-latitude" value="latitude" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-latitude-type" parent="shipment_events-latitude" value="numeric(10,7)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-longitude" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="174" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-longitude-key" parent="shipment_events-longitude" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-longitude-name" parent="shipment_events-longitude" value="longitude" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-longitude-type" parent="shipment_events-longitude" value="numeric(10,7)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-location_label" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="194" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-location_label-key" parent="shipment_events-location_label" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-location_label-name" parent="shipment_events-location_label" value="location_label" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-location_label-type" parent="shipment_events-location_label" value="varchar(180)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-occurred_at" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="214" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-occurred_at-key" parent="shipment_events-occurred_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-occurred_at-name" parent="shipment_events-occurred_at" value="occurred_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-occurred_at-type" parent="shipment_events-occurred_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-provider_status_code" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="234" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-provider_status_code-key" parent="shipment_events-provider_status_code" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-provider_status_code-name" parent="shipment_events-provider_status_code" value="provider_status_code" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-provider_status_code-type" parent="shipment_events-provider_status_code" value="int" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-event_source" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="254" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-event_source-key" parent="shipment_events-event_source" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-event_source-name" parent="shipment_events-event_source" value="event_source" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-event_source-type" parent="shipment_events-event_source" value="varchar(16)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-created_at" parent="table-shipment_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="274" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-created_at-key" parent="shipment_events-created_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-created_at-name" parent="shipment_events-created_at" value="created_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_events-created_at-type" parent="shipment_events-created_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="table-shipment_status_event_outbox" parent="1" value="shipment_status_event_outbox" style="shape=table;childLayout=tableLayout;container=1;collapsible=0;fixedRows=1;resizeLast=1;rowLines=1;columnLines=0;align=left;spacingLeft=12;verticalAlign=middle;whiteSpace=wrap;html=0;recursiveResize=0;rounded=0;fontFamily=Consolas;fontSize=15;fontStyle=1;startSize=34;fillColor=#FFE8C1;swimlaneFillColor=#FFFFFF;strokeColor=#D1A66A;strokeWidth=1.2;fontColor=#292019;" vertex="1">
+                    <mxGeometry x="1060" y="50" width="420" height="274" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-event_id" parent="table-shipment_status_event_outbox" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="34" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-event_id-key" parent="shipment_status_event_outbox-event_id" value="PK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-event_id-name" parent="shipment_status_event_outbox-event_id" value="event_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-event_id-type" parent="shipment_status_event_outbox-event_id" value="varchar(250)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-topic" parent="table-shipment_status_event_outbox" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="54" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-topic-key" parent="shipment_status_event_outbox-topic" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-topic-name" parent="shipment_status_event_outbox-topic" value="topic" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-topic-type" parent="shipment_status_event_outbox-topic" value="varchar(128)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-aggregate_id" parent="table-shipment_status_event_outbox" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="74" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-aggregate_id-key" parent="shipment_status_event_outbox-aggregate_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-aggregate_id-name" parent="shipment_status_event_outbox-aggregate_id" value="aggregate_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-aggregate_id-type" parent="shipment_status_event_outbox-aggregate_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-payload" parent="table-shipment_status_event_outbox" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="94" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-payload-key" parent="shipment_status_event_outbox-payload" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-payload-name" parent="shipment_status_event_outbox-payload" value="payload" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-payload-type" parent="shipment_status_event_outbox-payload" value="jsonb" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-status" parent="table-shipment_status_event_outbox" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="114" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-status-key" parent="shipment_status_event_outbox-status" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-status-name" parent="shipment_status_event_outbox-status" value="status" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-status-type" parent="shipment_status_event_outbox-status" value="varchar(16)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-attempt_count" parent="table-shipment_status_event_outbox" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="134" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-attempt_count-key" parent="shipment_status_event_outbox-attempt_count" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-attempt_count-name" parent="shipment_status_event_outbox-attempt_count" value="attempt_count" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-attempt_count-type" parent="shipment_status_event_outbox-attempt_count" value="int" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-available_at" parent="table-shipment_status_event_outbox" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="154" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-available_at-key" parent="shipment_status_event_outbox-available_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-available_at-name" parent="shipment_status_event_outbox-available_at" value="available_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-available_at-type" parent="shipment_status_event_outbox-available_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-published_at" parent="table-shipment_status_event_outbox" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="174" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-published_at-key" parent="shipment_status_event_outbox-published_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-published_at-name" parent="shipment_status_event_outbox-published_at" value="published_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-published_at-type" parent="shipment_status_event_outbox-published_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-last_error" parent="table-shipment_status_event_outbox" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="194" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-last_error-key" parent="shipment_status_event_outbox-last_error" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-last_error-name" parent="shipment_status_event_outbox-last_error" value="last_error" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-last_error-type" parent="shipment_status_event_outbox-last_error" value="text" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-created_at" parent="table-shipment_status_event_outbox" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="214" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-created_at-key" parent="shipment_status_event_outbox-created_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-created_at-name" parent="shipment_status_event_outbox-created_at" value="created_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-created_at-type" parent="shipment_status_event_outbox-created_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-updated_at" parent="table-shipment_status_event_outbox" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="234" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-updated_at-key" parent="shipment_status_event_outbox-updated_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-updated_at-name" parent="shipment_status_event_outbox-updated_at" value="updated_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="212" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-updated_at-type" parent="shipment_status_event_outbox-updated_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="268" y="0" width="152" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-constraint-0" parent="table-shipment_status_event_outbox" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;top=0;left=0;right=0;bottom=0;fillColor=#FFF2D9;strokeColor=none;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="254" width="420" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-constraint-0-key" parent="shipment_status_event_outbox-constraint-0" value="CK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=center;fontStyle=1;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="56" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="shipment_status_event_outbox-constraint-0-definition" parent="shipment_status_event_outbox-constraint-0" value="status IN ('PENDING', 'PROCESSING', 'PUBLISHED')" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;" vertex="1" connectable="0">
+                    <mxGeometry x="56" y="0" width="364" height="20" as="geometry" colspan="2" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

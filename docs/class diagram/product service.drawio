@@ -1,0 +1,852 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+    <diagram id="product-uml" name="Product">
+        <mxGraphModel grid="0" page="0" pageScale="1" pageWidth="1600" pageHeight="1459" background="#FFFFFF" guides="1" connect="1">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="brand-products" parent="1" edge="1" source="Brand" target="Product" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;exitX=0.38922155688622756;exitY=1.0;exitPerimeter=0;entryX=0.38922155688622756;entryY=0.0;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="brand-products--0.4025974" parent="brand-products" value="0..1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.4025974" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="brand-products-0.4025974" parent="brand-products" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.4025974" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="product-images" parent="1" edge="1" source="Product" target="ProductImage" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=0.7754491017964071;exitY=0.0;exitPerimeter=0;entryX=0.31736526946107785;entryY=1.0;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="697" y="396" />
+                            <mxPoint x="932" y="396" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="product-images--0.9032258" parent="product-images" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.9032258" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="product-images-0.8763441" parent="product-images" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.8763441" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="variant-images" parent="1" edge="1" source="ProductVariant" target="ProductImage" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;exitX=0.20958083832335328;exitY=0.0;exitPerimeter=0;entryX=0.7305389221556886;entryY=1.0;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1284" y="376" />
+                            <mxPoint x="1070" y="376" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="variant-images--0.8689459" parent="variant-images" value="0..1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8689459" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="variant-images-0.8689459" parent="variant-images" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.8689459" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="product-variants" parent="1" edge="1" source="Product" target="ProductVariant" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=1.0;exitY=0.03571428571428571;exitPerimeter=0;entryX=0.0;entryY=0.06788511749347259;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="product-variants--0.8959276" parent="product-variants" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8959276" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="product-variants-0.8959276" parent="product-variants" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.8959276" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="variant-inventory" parent="1" edge="1" source="ProductVariant" target="Inventory" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=0.5718562874251497;exitY=0.0;exitPerimeter=0;entryX=0.5718562874251497;entryY=1.0;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="variant-inventory--0.7472527" parent="variant-inventory" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.7472527" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="variant-inventory-0.7472527" parent="variant-inventory" value="0..1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.7472527" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="product-options" parent="1" edge="1" source="Product" target="ProductOption" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=0.0;exitY=0.034340659340659344;exitPerimeter=0;entryX=1.0;entryY=0.14450867052023122;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="product-options--0.4074074" parent="product-options" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.4074074" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="product-options-0.4074074" parent="product-options" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.4074074" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="option-values" parent="1" edge="1" source="ProductOption" target="ProductOptionValue" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="option-values--0.4712644" parent="option-values" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.4712644" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="option-values-0.4712644" parent="option-values" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.4712644" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="variant-choices" parent="1" edge="1" source="ProductVariant" target="ProductVariantOptionValue" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="variant-choices--0.369863" parent="variant-choices" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.369863" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="variant-choices-0.369863" parent="variant-choices" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.369863" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="value-choices" parent="1" edge="1" source="ProductOptionValue" target="ProductVariantOptionValue" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.15606936416184972;exitPerimeter=0;entryX=1.0;entryY=0.21875;entryPerimeter=0;" value="Giá trị đã chọn">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="19" y="719" />
+                            <mxPoint x="19" y="1417" />
+                            <mxPoint x="1571" y="1417" />
+                            <mxPoint x="1571" y="916" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="value-choices--0.9889483" parent="value-choices" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.9889483" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="value-choices-0.9918004" parent="value-choices" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.9918004" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="product-values" parent="1" edge="1" source="Product" target="ProductAttributeValue" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=0.0;exitY=0.7912087912087912;exitPerimeter=0;entryX=1.0;entryY=0.1625615763546798;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="product-values--0.4074074" parent="product-values" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.4074074" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="product-values-0.4074074" parent="product-values" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.4074074" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="product-reviews" parent="1" edge="1" source="Product" target="ProductReview" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=1.0;exitY=0.23214285714285715;exitPerimeter=0;entryX=0.3023952095808383;entryY=0.0;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="927" y="601" />
+                            <mxPoint x="927" y="684" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="product-reviews--0.8244275" parent="product-reviews" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8244275" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="product-reviews-0.9083969" parent="product-reviews" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.9083969" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="variant-reviews" parent="1" edge="1" source="ProductVariant" target="ProductReview" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;exitX=0.0;exitY=0.4412532637075718;exitPerimeter=0;entryX=0.7215568862275449;entryY=0.0;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="1067" y="601" />
+                            <mxPoint x="1067" y="684" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="variant-reviews--0.8188976" parent="variant-reviews" value="0..1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.8188976" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="variant-reviews-0.9055118" parent="variant-reviews" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.9055118" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="review-likes" parent="1" edge="1" source="ProductReview" target="ProductReviewLike" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=12;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontColor=#415971;fontStyle=2;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="review-likes--0.5076923" parent="review-likes" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.5076923" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="review-likes-0.5076923" parent="review-likes" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.5076923" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="CheckoutReservation" parent="1" value="CheckoutReservation" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="50" y="32" width="334" height="173" />
+                </mxCell>
+                <mxCell id="CheckoutReservation-divider" parent="CheckoutReservation" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="131" width="334" height="1" />
+                </mxCell>
+                <mxCell id="CheckoutReservation-attr-0" parent="CheckoutReservation" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CheckoutReservation-attr-1" parent="CheckoutReservation" value="+ reservationKey: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CheckoutReservation-attr-2" parent="CheckoutReservation" value="+ status: CheckoutReservationStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CheckoutReservation-attr-3" parent="CheckoutReservation" value="+ response: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CheckoutReservation-attr-4" parent="CheckoutReservation" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CheckoutReservation-attr-5" parent="CheckoutReservation" value="+ releasedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CheckoutReservation-method-0" parent="CheckoutReservation" value="+ isReleased(): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="136" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CheckoutReservation-method-1" parent="CheckoutReservation" value="+ markReleased(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="151" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand" parent="1" value="Brand" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="438" y="32" width="334" height="323" />
+                </mxCell>
+                <mxCell id="Brand-divider" parent="Brand" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="296" width="334" height="1" />
+                </mxCell>
+                <mxCell id="Brand-attr-0" parent="Brand" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-1" parent="Brand" value="+ sourcePlatform: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-2" parent="Brand" value="+ externalBrandId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-3" parent="Brand" value="+ name: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-4" parent="Brand" value="+ normalizedName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-5" parent="Brand" value="+ slug: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-6" parent="Brand" value="+ countryCode: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-7" parent="Brand" value="+ countryName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-8" parent="Brand" value="+ aliases: string[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-9" parent="Brand" value="+ logoUrl: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-10" parent="Brand" value="+ description: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-11" parent="Brand" value="+ sourceMetadata: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-12" parent="Brand" value="+ lastCrawledAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-13" parent="Brand" value="+ isActive: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-14" parent="Brand" value="+ products: Product[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-15" parent="Brand" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-attr-16" parent="Brand" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Brand-method-0" parent="Brand" value="+ isAvailable(): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="301" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage" parent="1" value="ProductImage" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="826" y="32" width="334" height="263" />
+                </mxCell>
+                <mxCell id="ProductImage-divider" parent="ProductImage" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="221" width="334" height="1" />
+                </mxCell>
+                <mxCell id="ProductImage-attr-0" parent="ProductImage" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-attr-1" parent="ProductImage" value="+ productId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-attr-2" parent="ProductImage" value="+ product: Product" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-attr-3" parent="ProductImage" value="+ variantId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-attr-4" parent="ProductImage" value="+ variant: ProductVariant | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-attr-5" parent="ProductImage" value="+ imageUrl: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-attr-6" parent="ProductImage" value="+ altText: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-attr-7" parent="ProductImage" value="+ sortOrder: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-attr-8" parent="ProductImage" value="+ isThumbnail: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-attr-9" parent="ProductImage" value="+ sourceAssetId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-attr-10" parent="ProductImage" value="+ aiAssetId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-attr-11" parent="ProductImage" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-method-0" parent="ProductImage" value="+ setThumbnail(value: boolean): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="226" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductImage-method-1" parent="ProductImage" value="+ changeSortOrder(sortOrder: number): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="241" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Inventory" parent="1" value="Inventory" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1214" y="32" width="334" height="218" />
+                </mxCell>
+                <mxCell id="Inventory-divider" parent="Inventory" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="161" width="334" height="1" />
+                </mxCell>
+                <mxCell id="Inventory-attr-0" parent="Inventory" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Inventory-attr-1" parent="Inventory" value="+ variantId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Inventory-attr-2" parent="Inventory" value="+ variant: ProductVariant" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Inventory-attr-3" parent="Inventory" value="+ quantityAvailable: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Inventory-attr-4" parent="Inventory" value="+ quantityReserved: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Inventory-attr-5" parent="Inventory" value="+ quantitySold: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Inventory-attr-6" parent="Inventory" value="+ lowStockThreshold: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Inventory-attr-7" parent="Inventory" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Inventory-method-0" parent="Inventory" value="+ canReserve(quantity: number): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="166" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Inventory-method-1" parent="Inventory" value="+ reserve(quantity: number): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="181" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Inventory-method-2" parent="Inventory" value="+ release(quantity: number): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="196" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOption" parent="1" value="ProductOption" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="50" y="432" width="334" height="173" />
+                </mxCell>
+                <mxCell id="ProductOption-divider" parent="ProductOption" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="131" width="334" height="1" />
+                </mxCell>
+                <mxCell id="ProductOption-attr-0" parent="ProductOption" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOption-attr-1" parent="ProductOption" value="+ productId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOption-attr-2" parent="ProductOption" value="+ product: Product" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOption-attr-3" parent="ProductOption" value="+ name: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOption-attr-4" parent="ProductOption" value="+ position: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOption-attr-5" parent="ProductOption" value="+ values: ProductOptionValue[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOption-method-0" parent="ProductOption" value="+ changePosition(position: number): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="136" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOption-method-1" parent="ProductOption" value="+ getValues(): ProductOptionValue[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="151" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product" parent="1" value="Product" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="438" y="432" width="334" height="728" />
+                </mxCell>
+                <mxCell id="Product-divider" parent="Product" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="671" width="334" height="1" />
+                </mxCell>
+                <mxCell id="Product-attr-0" parent="Product" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-1" parent="Product" value="+ sellerShopId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-2" parent="Product" value="+ sellerOwnerId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-3" parent="Product" value="+ categoryId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-4" parent="Product" value="+ brandId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-5" parent="Product" value="+ brand: Brand | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-6" parent="Product" value="+ name: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-7" parent="Product" value="+ slug: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-8" parent="Product" value="+ description: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-9" parent="Product" value="+ shortDescription: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-10" parent="Product" value="+ videoAssetId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-11" parent="Product" value="+ videoUrl: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-12" parent="Product" value="+ videoDurationSeconds: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-13" parent="Product" value="+ gtin: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-14" parent="Product" value="+ sellerSku: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-15" parent="Product" value="+ condition: ProductCondition" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-16" parent="Product" value="+ countryOfOrigin: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-17" parent="Product" value="+ packageWeightGrams: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-18" parent="Product" value="+ packageLengthCm: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-19" parent="Product" value="+ packageWidthCm: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="323" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-20" parent="Product" value="+ packageHeightCm: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="338" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-21" parent="Product" value="+ status: ProductStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="353" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-22" parent="Product" value="+ deletedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="368" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-23" parent="Product" value="+ deletedBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="383" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-24" parent="Product" value="+ minPrice: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="398" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-25" parent="Product" value="+ maxPrice: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="413" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-26" parent="Product" value="+ totalSold: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="428" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-27" parent="Product" value="+ catalogRevision: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="443" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-28" parent="Product" value="+ ratingAvg: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="458" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-29" parent="Product" value="+ reviewCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="473" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-30" parent="Product" value="+ viewCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="488" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-31" parent="Product" value="+ aiOptimizationJobId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="503" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-32" parent="Product" value="+ aiOptimizationStatus: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="518" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-33" parent="Product" value="+ aiOptimizedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="533" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-34" parent="Product" value="+ metadata: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="548" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-35" parent="Product" value="+ images: ProductImage[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="563" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-36" parent="Product" value="+ variants: ProductVariant[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="578" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-37" parent="Product" value="+ options: ProductOption[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="593" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-38" parent="Product" value="+ attributeValues: ProductAttributeValue[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="608" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-39" parent="Product" value="+ reviews: ProductReview[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="623" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-40" parent="Product" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="638" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-attr-41" parent="Product" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="653" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-method-0" parent="Product" value="+ changeStatus(status: ProductStatus): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="676" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-method-1" parent="Product" value="+ softDelete(actorId: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="691" width="312" height="15" />
+                </mxCell>
+                <mxCell id="Product-method-2" parent="Product" value="+ restore(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="706" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant" parent="1" value="ProductVariant" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="1214" y="432" width="334" height="383" />
+                </mxCell>
+                <mxCell id="ProductVariant-divider" parent="ProductVariant" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="341" width="334" height="1" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-0" parent="ProductVariant" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-1" parent="ProductVariant" value="+ productId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-2" parent="ProductVariant" value="+ product: Product" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-3" parent="ProductVariant" value="+ sku: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-4" parent="ProductVariant" value="+ sellerSku: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-5" parent="ProductVariant" value="+ name: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-6" parent="ProductVariant" value="+ price: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-7" parent="ProductVariant" value="+ originalPrice: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-8" parent="ProductVariant" value="+ gtin: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-9" parent="ProductVariant" value="+ withoutGtin: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-10" parent="ProductVariant" value="+ stockQuantity: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-11" parent="ProductVariant" value="+ weight: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-12" parent="ProductVariant" value="+ status: ProductVariantStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-13" parent="ProductVariant" value="+ imageUrl: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-14" parent="ProductVariant" value="+ images: ProductImage[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-15" parent="ProductVariant" value="+ inventory: Inventory | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-16" parent="ProductVariant" value="+ optionChoices:&#10;  ProductVariantOptionValue[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="312" height="30" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-17" parent="ProductVariant" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-attr-18" parent="ProductVariant" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="323" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-method-0" parent="ProductVariant" value="+ isActive(): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="346" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariant-method-1" parent="ProductVariant" value="+ updateStock(quantity: number): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="361" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOptionValue" parent="1" value="ProductOptionValue" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="50" y="692" width="334" height="173" />
+                </mxCell>
+                <mxCell id="ProductOptionValue-divider" parent="ProductOptionValue" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="146" width="334" height="1" />
+                </mxCell>
+                <mxCell id="ProductOptionValue-attr-0" parent="ProductOptionValue" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOptionValue-attr-1" parent="ProductOptionValue" value="+ optionId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOptionValue-attr-2" parent="ProductOptionValue" value="+ option: ProductOption" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOptionValue-attr-3" parent="ProductOptionValue" value="+ value: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOptionValue-attr-4" parent="ProductOptionValue" value="+ position: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductOptionValue-attr-5" parent="ProductOptionValue" value="+ variantChoices:&#10;  ProductVariantOptionValue[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="312" height="30" />
+                </mxCell>
+                <mxCell id="ProductOptionValue-method-0" parent="ProductOptionValue" value="+ changePosition(position: number): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="151" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview" parent="1" value="ProductReview" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="826" y="708" width="334" height="413" />
+                </mxCell>
+                <mxCell id="ProductReview-divider" parent="ProductReview" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="371" width="334" height="1" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-0" parent="ProductReview" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-1" parent="ProductReview" value="+ userId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-2" parent="ProductReview" value="+ reviewerName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-3" parent="ProductReview" value="+ reviewerAvatarUrl: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-4" parent="ProductReview" value="+ isAnonymous: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-5" parent="ProductReview" value="+ orderId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-6" parent="ProductReview" value="+ orderItemId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-7" parent="ProductReview" value="+ productId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-8" parent="ProductReview" value="+ product: Product" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-9" parent="ProductReview" value="+ variantId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-10" parent="ProductReview" value="+ variant: ProductVariant | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-11" parent="ProductReview" value="+ likes: ProductReviewLike[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-12" parent="ProductReview" value="+ likeCount?: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-13" parent="ProductReview" value="+ likedByCurrentUser?: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-14" parent="ProductReview" value="+ rating: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-15" parent="ProductReview" value="+ content: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-16" parent="ProductReview" value="+ title: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-17" parent="ProductReview" value="+ images: string[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-18" parent="ProductReview" value="+ videos: string[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-19" parent="ProductReview" value="+ status: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="323" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-20" parent="ProductReview" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="338" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-attr-21" parent="ProductReview" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="353" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-method-0" parent="ProductReview" value="+ isApproved(): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="376" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReview-method-1" parent="ProductReview" value="+ getLikeCount(): number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="391" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariantOptionValue" parent="1" value="ProductVariantOptionValue" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1214" y="888" width="334" height="128" />
+                </mxCell>
+                <mxCell id="ProductVariantOptionValue-divider" parent="ProductVariantOptionValue" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="101" width="334" height="1" />
+                </mxCell>
+                <mxCell id="ProductVariantOptionValue-attr-0" parent="ProductVariantOptionValue" value="+ variantId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariantOptionValue-attr-1" parent="ProductVariantOptionValue" value="+ variant: ProductVariant" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariantOptionValue-attr-2" parent="ProductVariantOptionValue" value="+ optionValueId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariantOptionValue-attr-3" parent="ProductVariantOptionValue" value="+ optionValue: ProductOptionValue" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductVariantOptionValue-method-0" parent="ProductVariantOptionValue" value="+ getSelectedValue(): string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="106" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductAttributeValue" parent="1" value="ProductAttributeValue" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="50" y="975" width="334" height="203" />
+                </mxCell>
+                <mxCell id="ProductAttributeValue-divider" parent="ProductAttributeValue" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="176" width="334" height="1" />
+                </mxCell>
+                <mxCell id="ProductAttributeValue-attr-0" parent="ProductAttributeValue" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductAttributeValue-attr-1" parent="ProductAttributeValue" value="+ productId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductAttributeValue-attr-2" parent="ProductAttributeValue" value="+ product: Product" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductAttributeValue-attr-3" parent="ProductAttributeValue" value="+ categoryAttributeId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductAttributeValue-attr-4" parent="ProductAttributeValue" value="+ valueText: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductAttributeValue-attr-5" parent="ProductAttributeValue" value="+ valueNumber: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductAttributeValue-attr-6" parent="ProductAttributeValue" value="+ valueBoolean: boolean | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductAttributeValue-attr-7" parent="ProductAttributeValue" value="+ metadata: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductAttributeValue-attr-8" parent="ProductAttributeValue" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductAttributeValue-method-0" parent="ProductAttributeValue" value="+ getSelectedOptionIds(): string[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="181" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReviewLike" parent="1" value="ProductReviewLike" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="826" y="1186" width="334" height="143" />
+                </mxCell>
+                <mxCell id="ProductReviewLike-divider" parent="ProductReviewLike" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="116" width="334" height="1" />
+                </mxCell>
+                <mxCell id="ProductReviewLike-attr-0" parent="ProductReviewLike" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReviewLike-attr-1" parent="ProductReviewLike" value="+ reviewId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReviewLike-attr-2" parent="ProductReviewLike" value="+ review: ProductReview" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReviewLike-attr-3" parent="ProductReviewLike" value="+ userId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReviewLike-attr-4" parent="ProductReviewLike" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="312" height="15" />
+                </mxCell>
+                <mxCell id="ProductReviewLike-method-0" parent="ProductReviewLike" value="+ belongsTo(userId: string): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="121" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity" parent="1" value="CatalogEventOutboxEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1214" y="1108" width="334" height="248" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-divider" parent="CatalogEventOutboxEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="206" width="334" height="1" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-attr-0" parent="CatalogEventOutboxEntity" value="+ eventId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-attr-1" parent="CatalogEventOutboxEntity" value="+ topic: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-attr-2" parent="CatalogEventOutboxEntity" value="+ aggregateId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-attr-3" parent="CatalogEventOutboxEntity" value="+ payload: RecommendationCatalogEvent" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-attr-4" parent="CatalogEventOutboxEntity" value="+ status: 'PENDING' | 'PROCESSING' |&#10;  'PUBLISHED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="312" height="30" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-attr-5" parent="CatalogEventOutboxEntity" value="+ attemptCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-attr-6" parent="CatalogEventOutboxEntity" value="+ availableAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-attr-7" parent="CatalogEventOutboxEntity" value="+ publishedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-attr-8" parent="CatalogEventOutboxEntity" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-attr-9" parent="CatalogEventOutboxEntity" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-method-0" parent="CatalogEventOutboxEntity" value="+ markPublished(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="211" width="312" height="15" />
+                </mxCell>
+                <mxCell id="CatalogEventOutboxEntity-method-1" parent="CatalogEventOutboxEntity" value="+ scheduleRetry(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="226" width="312" height="15" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

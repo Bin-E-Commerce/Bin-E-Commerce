@@ -1,0 +1,759 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+    <diagram id="recommendation-uml" name="Recommendation">
+        <mxGraphModel grid="0" page="0" pageScale="1" pageWidth="1786" pageHeight="1403" background="#FFFFFF" guides="1" connect="1">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="replay-job-events" parent="1" edge="1" source="RecommendationReplayJobEntity" target="RecommendationReplayJobEventEntity" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;endArrow=none;startArrow=diamond;startFill=1;startSize=12;exitX=0.5;exitY=1;exitPerimeter=0;entryX=0.5;entryY=0;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="replay-job-events--0.36" parent="replay-job-events" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.36" relative="1" as="geometry">
+                        <mxPoint x="14" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="replay-job-events-0.54" parent="replay-job-events" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.54" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity" parent="1" value="RecommendationCatalogProductEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="30" y="34" width="388" height="518" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-divider" parent="RecommendationCatalogProductEntity" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="461" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-0" parent="RecommendationCatalogProductEntity" value="+ productId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-1" parent="RecommendationCatalogProductEntity" value="+ name: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-2" parent="RecommendationCatalogProductEntity" value="+ slug: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-3" parent="RecommendationCatalogProductEntity" value="+ imageUrl: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-4" parent="RecommendationCatalogProductEntity" value="+ categoryId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-5" parent="RecommendationCatalogProductEntity" value="+ brandId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-6" parent="RecommendationCatalogProductEntity" value="+ sellerShopId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-7" parent="RecommendationCatalogProductEntity" value="+ minPrice: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-8" parent="RecommendationCatalogProductEntity" value="+ maxPrice: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-9" parent="RecommendationCatalogProductEntity" value="+ ratingAvg: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-10" parent="RecommendationCatalogProductEntity" value="+ reviewCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-11" parent="RecommendationCatalogProductEntity" value="+ totalSold: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-12" parent="RecommendationCatalogProductEntity" value="+ status: 'ACTIVE' | 'INACTIVE' | 'DELETED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-13" parent="RecommendationCatalogProductEntity" value="+ isInStock: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-14" parent="RecommendationCatalogProductEntity" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-15" parent="RecommendationCatalogProductEntity" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-16" parent="RecommendationCatalogProductEntity" value="+ catalogVersion: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-17" parent="RecommendationCatalogProductEntity" value="+ shortDescription: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-18" parent="RecommendationCatalogProductEntity" value="+ description: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-19" parent="RecommendationCatalogProductEntity" value="+ brandName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="323" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-20" parent="RecommendationCatalogProductEntity" value="+ categoryPath: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="338" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-21" parent="RecommendationCatalogProductEntity" value="+ semanticAttributes: Array&lt;{ key: string;&#10;  value: string }&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="353" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-22" parent="RecommendationCatalogProductEntity" value="+ contentHash: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="383" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-23" parent="RecommendationCatalogProductEntity" value="+ embeddingStatus: | 'NOT_REQUIRED' | 'PENDING'&#10;  | 'PROCESSING' | 'READY' | 'STALE' | 'FAILED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="398" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-24" parent="RecommendationCatalogProductEntity" value="+ embeddingModelVersion: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="428" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-attr-25" parent="RecommendationCatalogProductEntity" value="+ embeddingDimensions: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="443" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-method-0" parent="RecommendationCatalogProductEntity" value="+ isAvailable(): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="466" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-method-1" parent="RecommendationCatalogProductEntity" value="+ deactivate(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="481" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogProductEntity-method-2" parent="RecommendationCatalogProductEntity" value="+ markEmbeddingStale(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="496" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity" parent="1" value="RecommendationEmbeddingJobEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="30" y="587" width="388" height="383" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-divider" parent="RecommendationEmbeddingJobEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="296" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-0" parent="RecommendationEmbeddingJobEntity" value="+ jobId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-1" parent="RecommendationEmbeddingJobEntity" value="+ productId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-2" parent="RecommendationEmbeddingJobEntity" value="+ contentHash: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-3" parent="RecommendationEmbeddingJobEntity" value="+ embeddingProfile: 'product-content-v1'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-4" parent="RecommendationEmbeddingJobEntity" value="+ modelVersion: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-5" parent="RecommendationEmbeddingJobEntity" value="+ textContent: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-6" parent="RecommendationEmbeddingJobEntity" value="+ status: | 'PENDING' | 'PROCESSING' |&#10;  'DISPATCHED' | 'COMPLETED' | 'SUPERSEDED' |&#10;  'FAILED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="45" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-7" parent="RecommendationEmbeddingJobEntity" value="+ attemptCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-8" parent="RecommendationEmbeddingJobEntity" value="+ leasedUntil: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-9" parent="RecommendationEmbeddingJobEntity" value="+ availableAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-10" parent="RecommendationEmbeddingJobEntity" value="+ lastErrorCode: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-11" parent="RecommendationEmbeddingJobEntity" value="+ lastErrorAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-12" parent="RecommendationEmbeddingJobEntity" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-13" parent="RecommendationEmbeddingJobEntity" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-attr-14" parent="RecommendationEmbeddingJobEntity" value="+ completedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-method-0" parent="RecommendationEmbeddingJobEntity" value="+ markDispatched(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="301" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-method-1" parent="RecommendationEmbeddingJobEntity" value="+ scheduleRetry(at: Date, errorCode: string):&#10;  void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="316" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-method-2" parent="RecommendationEmbeddingJobEntity" value="+ markFailed(errorCode: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="346" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationEmbeddingJobEntity-method-3" parent="RecommendationEmbeddingJobEntity" value="+ markCompleted(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="361" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogSyncCheckpointEntity" parent="1" value="RecommendationCatalogSyncCheckpointEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=15;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="30" y="1005" width="388" height="113" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogSyncCheckpointEntity-divider" parent="RecommendationCatalogSyncCheckpointEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="86" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogSyncCheckpointEntity-attr-0" parent="RecommendationCatalogSyncCheckpointEntity" value="+ syncName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogSyncCheckpointEntity-attr-1" parent="RecommendationCatalogSyncCheckpointEntity" value="+ nextPage: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogSyncCheckpointEntity-attr-2" parent="RecommendationCatalogSyncCheckpointEntity" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationCatalogSyncCheckpointEntity-method-0" parent="RecommendationCatalogSyncCheckpointEntity" value="+ saveNextPage(nextPage: number): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="91" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity" parent="1" value="RecommendationInteractionEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="476" y="34" width="388" height="533" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-divider" parent="RecommendationInteractionEntity" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="506" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-0" parent="RecommendationInteractionEntity" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-1" parent="RecommendationInteractionEntity" value="+ eventId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-2" parent="RecommendationInteractionEntity" value="+ eventName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-3" parent="RecommendationInteractionEntity" value="+ eventVersion: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-4" parent="RecommendationInteractionEntity" value="+ source: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-5" parent="RecommendationInteractionEntity" value="+ occurredAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-6" parent="RecommendationInteractionEntity" value="+ userId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-7" parent="RecommendationInteractionEntity" value="+ sessionId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-8" parent="RecommendationInteractionEntity" value="+ interactionType: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-9" parent="RecommendationInteractionEntity" value="+ productId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-10" parent="RecommendationInteractionEntity" value="+ variantId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-11" parent="RecommendationInteractionEntity" value="+ categoryId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-12" parent="RecommendationInteractionEntity" value="+ query: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-13" parent="RecommendationInteractionEntity" value="+ page: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-14" parent="RecommendationInteractionEntity" value="+ position: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-15" parent="RecommendationInteractionEntity" value="+ quantity: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-16" parent="RecommendationInteractionEntity" value="+ requestId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-17" parent="RecommendationInteractionEntity" value="+ recommendationRequestId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-18" parent="RecommendationInteractionEntity" value="+ recommendationItemId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-19" parent="RecommendationInteractionEntity" value="+ recommendationSource: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="323" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-20" parent="RecommendationInteractionEntity" value="+ recommendationRank: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="338" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-21" parent="RecommendationInteractionEntity" value="+ surface: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="353" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-22" parent="RecommendationInteractionEntity" value="+ recommendationPolicyVersion: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="368" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-23" parent="RecommendationInteractionEntity" value="+ recommendationExperimentId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="383" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-24" parent="RecommendationInteractionEntity" value="+ recommendationExperimentVariant: 'CONTROL' |&#10;  'AI_MODEL' | 'HYBRID' | 'ML_HYBRID' | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="398" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-25" parent="RecommendationInteractionEntity" value="+ metadata: Record&lt;string, string&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="428" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-26" parent="RecommendationInteractionEntity" value="+ processingStatus: 'PROCESSED' | 'FAILED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="443" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-27" parent="RecommendationInteractionEntity" value="+ processingError: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="458" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-28" parent="RecommendationInteractionEntity" value="+ receivedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="473" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-attr-29" parent="RecommendationInteractionEntity" value="+ processedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="488" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationInteractionEntity-method-0" parent="RecommendationInteractionEntity" value="+ markProcessed(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="511" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity" parent="1" value="RecommendationActorProfileEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="476" y="602" width="388" height="218" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity-divider" parent="RecommendationActorProfileEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="176" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity-attr-0" parent="RecommendationActorProfileEntity" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity-attr-1" parent="RecommendationActorProfileEntity" value="+ actorType: RecommendationActorType" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity-attr-2" parent="RecommendationActorProfileEntity" value="+ actorId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity-attr-3" parent="RecommendationActorProfileEntity" value="+ lastInteractionAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity-attr-4" parent="RecommendationActorProfileEntity" value="+ profileVersion: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity-attr-5" parent="RecommendationActorProfileEntity" value="+ mergedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity-attr-6" parent="RecommendationActorProfileEntity" value="+ mergedUserId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity-attr-7" parent="RecommendationActorProfileEntity" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity-attr-8" parent="RecommendationActorProfileEntity" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity-method-0" parent="RecommendationActorProfileEntity" value="+ recordInteraction(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="181" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorProfileEntity-method-1" parent="RecommendationActorProfileEntity" value="+ getMergedUserId(): string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="196" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity" parent="1" value="RecommendationActorPreferenceEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="476" y="855" width="388" height="248" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-divider" parent="RecommendationActorPreferenceEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="206" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-attr-0" parent="RecommendationActorPreferenceEntity" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-attr-1" parent="RecommendationActorPreferenceEntity" value="+ actorType: RecommendationActorType" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-attr-2" parent="RecommendationActorPreferenceEntity" value="+ actorId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-attr-3" parent="RecommendationActorPreferenceEntity" value="+ dimension: RecommendationPreferenceDimension" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-attr-4" parent="RecommendationActorPreferenceEntity" value="+ dimensionKey: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-attr-5" parent="RecommendationActorPreferenceEntity" value="+ score: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-attr-6" parent="RecommendationActorPreferenceEntity" value="+ positiveScore: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-attr-7" parent="RecommendationActorPreferenceEntity" value="+ negativeScore: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-attr-8" parent="RecommendationActorPreferenceEntity" value="+ interactionCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-attr-9" parent="RecommendationActorPreferenceEntity" value="+ lastSignalAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-attr-10" parent="RecommendationActorPreferenceEntity" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationActorPreferenceEntity-method-0" parent="RecommendationActorPreferenceEntity" value="+ applySignal(score: number, occurredAt: Date,&#10;  halfLifeDays: number): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="211" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationProjectionEventEntity" parent="1" value="RecommendationProjectionEventEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="476" y="1138" width="388" height="98" />
+                </mxCell>
+                <mxCell id="RecommendationProjectionEventEntity-divider" parent="RecommendationProjectionEventEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="71" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationProjectionEventEntity-attr-0" parent="RecommendationProjectionEventEntity" value="+ eventId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProjectionEventEntity-attr-1" parent="RecommendationProjectionEventEntity" value="+ processedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProjectionEventEntity-method-0" parent="RecommendationProjectionEventEntity" value="+ markProcessed(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="76" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity" parent="1" value="RecommendationProductRelationEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="922" y="34" width="388" height="278" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-divider" parent="RecommendationProductRelationEntity" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="221" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-attr-0" parent="RecommendationProductRelationEntity" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-attr-1" parent="RecommendationProductRelationEntity" value="+ sourceProductId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-attr-2" parent="RecommendationProductRelationEntity" value="+ targetProductId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-attr-3" parent="RecommendationProductRelationEntity" value="+ relationType: 'CO_VIEW' | 'CO_CART' |&#10;  'CO_PURCHASE'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-attr-4" parent="RecommendationProductRelationEntity" value="+ positiveCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-attr-5" parent="RecommendationProductRelationEntity" value="+ negativeCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-attr-6" parent="RecommendationProductRelationEntity" value="+ relationScore: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-attr-7" parent="RecommendationProductRelationEntity" value="+ lastSignalAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-attr-8" parent="RecommendationProductRelationEntity" value="+ windowStart: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-attr-9" parent="RecommendationProductRelationEntity" value="+ windowEnd: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-attr-10" parent="RecommendationProductRelationEntity" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationProductRelationEntity-method-0" parent="RecommendationProductRelationEntity" value="+ addSignal(positiveDelta: number,&#10;  negativeDelta: number, scoreDelta: number, at:&#10;  Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="226" width="366" height="45" />
+                </mxCell>
+                <mxCell id="RecommendationRelationSignalEntity" parent="1" value="RecommendationRelationSignalEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="922" y="347" width="388" height="188" />
+                </mxCell>
+                <mxCell id="RecommendationRelationSignalEntity-divider" parent="RecommendationRelationSignalEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="146" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationRelationSignalEntity-attr-0" parent="RecommendationRelationSignalEntity" value="+ eventId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationSignalEntity-attr-1" parent="RecommendationRelationSignalEntity" value="+ userId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationSignalEntity-attr-2" parent="RecommendationRelationSignalEntity" value="+ sessionId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationSignalEntity-attr-3" parent="RecommendationRelationSignalEntity" value="+ interactionType: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationSignalEntity-attr-4" parent="RecommendationRelationSignalEntity" value="+ productId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationSignalEntity-attr-5" parent="RecommendationRelationSignalEntity" value="+ occurredAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationSignalEntity-attr-6" parent="RecommendationRelationSignalEntity" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationSignalEntity-method-0" parent="RecommendationRelationSignalEntity" value="+ record(productId: string, occurredAt: Date):&#10;  void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="151" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationRelationPairEventEntity" parent="1" value="RecommendationRelationPairEventEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="922" y="570" width="388" height="158" />
+                </mxCell>
+                <mxCell id="RecommendationRelationPairEventEntity-divider" parent="RecommendationRelationPairEventEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="116" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationRelationPairEventEntity-attr-0" parent="RecommendationRelationPairEventEntity" value="+ firstEventId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationPairEventEntity-attr-1" parent="RecommendationRelationPairEventEntity" value="+ secondEventId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationPairEventEntity-attr-2" parent="RecommendationRelationPairEventEntity" value="+ relationType: 'CO_VIEW' | 'CO_CART' |&#10;  'CO_PURCHASE'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationRelationPairEventEntity-attr-3" parent="RecommendationRelationPairEventEntity" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationPairEventEntity-method-0" parent="RecommendationRelationPairEventEntity" value="+ registerPair(firstEventId: string,&#10;  secondEventId: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="121" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationRelationProjectionEventEntity" parent="1" value="RecommendationRelationProjectionEventEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=15;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="922" y="763" width="388" height="113" />
+                </mxCell>
+                <mxCell id="RecommendationRelationProjectionEventEntity-divider" parent="RecommendationRelationProjectionEventEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="86" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationRelationProjectionEventEntity-attr-0" parent="RecommendationRelationProjectionEventEntity" value="+ eventId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationProjectionEventEntity-attr-1" parent="RecommendationRelationProjectionEventEntity" value="+ projectionType: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationProjectionEventEntity-attr-2" parent="RecommendationRelationProjectionEventEntity" value="+ processedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationRelationProjectionEventEntity-method-0" parent="RecommendationRelationProjectionEventEntity" value="+ markProcessed(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="91" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityEntity" parent="1" value="RecommendationPopularityEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="922" y="911" width="388" height="188" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityEntity-divider" parent="RecommendationPopularityEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="161" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityEntity-attr-0" parent="RecommendationPopularityEntity" value="+ productId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityEntity-attr-1" parent="RecommendationPopularityEntity" value="+ views1d: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityEntity-attr-2" parent="RecommendationPopularityEntity" value="+ views7d: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityEntity-attr-3" parent="RecommendationPopularityEntity" value="+ clicks1d: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityEntity-attr-4" parent="RecommendationPopularityEntity" value="+ cartAdds7d: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityEntity-attr-5" parent="RecommendationPopularityEntity" value="+ purchases30d: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityEntity-attr-6" parent="RecommendationPopularityEntity" value="+ popularityScore: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityEntity-attr-7" parent="RecommendationPopularityEntity" value="+ calculatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityEntity-method-0" parent="RecommendationPopularityEntity" value="+ addToScore(delta: number): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="166" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityDailyEntity" parent="1" value="RecommendationPopularityDailyEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="922" y="1134" width="388" height="233" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityDailyEntity-divider" parent="RecommendationPopularityDailyEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="161" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityDailyEntity-attr-0" parent="RecommendationPopularityDailyEntity" value="+ productId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityDailyEntity-attr-1" parent="RecommendationPopularityDailyEntity" value="+ bucketDate: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityDailyEntity-attr-2" parent="RecommendationPopularityDailyEntity" value="+ views: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityDailyEntity-attr-3" parent="RecommendationPopularityDailyEntity" value="+ clicks: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityDailyEntity-attr-4" parent="RecommendationPopularityDailyEntity" value="+ cartAdds: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityDailyEntity-attr-5" parent="RecommendationPopularityDailyEntity" value="+ purchases: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityDailyEntity-attr-6" parent="RecommendationPopularityDailyEntity" value="+ purchaseCompleted: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityDailyEntity-attr-7" parent="RecommendationPopularityDailyEntity" value="+ purchaseReturned: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityDailyEntity-method-0" parent="RecommendationPopularityDailyEntity" value="+ addInteractions(views: number, clicks: number,&#10;  cartAdds: number): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="166" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationPopularityDailyEntity-method-1" parent="RecommendationPopularityDailyEntity" value="+ addPurchase(quantity: number, isReturn:&#10;  boolean): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="196" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity" parent="1" value="RecommendationTrainingSnapshotEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1368" y="34" width="388" height="368" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-divider" parent="RecommendationTrainingSnapshotEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="311" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-0" parent="RecommendationTrainingSnapshotEntity" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-1" parent="RecommendationTrainingSnapshotEntity" value="+ requestId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-2" parent="RecommendationTrainingSnapshotEntity" value="+ servedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-3" parent="RecommendationTrainingSnapshotEntity" value="+ featuresComputedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-4" parent="RecommendationTrainingSnapshotEntity" value="+ environment: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-5" parent="RecommendationTrainingSnapshotEntity" value="+ surface: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-6" parent="RecommendationTrainingSnapshotEntity" value="+ page: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-7" parent="RecommendationTrainingSnapshotEntity" value="+ strategy: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-8" parent="RecommendationTrainingSnapshotEntity" value="+ rankingMode: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-9" parent="RecommendationTrainingSnapshotEntity" value="+ rankingModelVersion: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-10" parent="RecommendationTrainingSnapshotEntity" value="+ rankingPolicyVersion: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-11" parent="RecommendationTrainingSnapshotEntity" value="+ featureSchemaVersion: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-12" parent="RecommendationTrainingSnapshotEntity" value="+ candidateBudget: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-13" parent="RecommendationTrainingSnapshotEntity" value="+ candidateCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-14" parent="RecommendationTrainingSnapshotEntity" value="+ selectedCandidateCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-15" parent="RecommendationTrainingSnapshotEntity" value="+ sourceCandidates: unknown[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-16" parent="RecommendationTrainingSnapshotEntity" value="+ candidates: unknown[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-attr-17" parent="RecommendationTrainingSnapshotEntity" value="+ capturedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-method-0" parent="RecommendationTrainingSnapshotEntity" value="+ capture(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="316" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationTrainingSnapshotEntity-method-1" parent="RecommendationTrainingSnapshotEntity" value="+ copyForRequest(requestId: string, servedAt:&#10;  Date): RecommendationTrainingSnapshotEntity" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="331" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationPolicyEntity" parent="1" value="RecommendationPolicyEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1368" y="437" width="388" height="173" />
+                </mxCell>
+                <mxCell id="RecommendationPolicyEntity-divider" parent="RecommendationPolicyEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="146" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationPolicyEntity-attr-0" parent="RecommendationPolicyEntity" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPolicyEntity-attr-1" parent="RecommendationPolicyEntity" value="+ version: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPolicyEntity-attr-2" parent="RecommendationPolicyEntity" value="+ status: 'ACTIVE' | 'ARCHIVED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPolicyEntity-attr-3" parent="RecommendationPolicyEntity" value="+ config: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPolicyEntity-attr-4" parent="RecommendationPolicyEntity" value="+ createdBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPolicyEntity-attr-5" parent="RecommendationPolicyEntity" value="+ reason: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPolicyEntity-attr-6" parent="RecommendationPolicyEntity" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationPolicyEntity-method-0" parent="RecommendationPolicyEntity" value="+ isActive(): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="151" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity" parent="1" value="RecommendationReplayJobEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="1368" y="645" width="388" height="308" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-divider" parent="RecommendationReplayJobEntity" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="236" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-attr-0" parent="RecommendationReplayJobEntity" value="+ jobId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-attr-1" parent="RecommendationReplayJobEntity" value="+ sourceTopic: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-attr-2" parent="RecommendationReplayJobEntity" value="+ status: 'PENDING' | 'PROCESSING' | 'COMPLETED'&#10;  | 'FAILED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-attr-3" parent="RecommendationReplayJobEntity" value="+ totalCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-attr-4" parent="RecommendationReplayJobEntity" value="+ publishedCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-attr-5" parent="RecommendationReplayJobEntity" value="+ failedCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-attr-6" parent="RecommendationReplayJobEntity" value="+ lastError: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-attr-7" parent="RecommendationReplayJobEntity" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-attr-8" parent="RecommendationReplayJobEntity" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-attr-9" parent="RecommendationReplayJobEntity" value="+ availableAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-attr-10" parent="RecommendationReplayJobEntity" value="+ leaseUntil: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-attr-11" parent="RecommendationReplayJobEntity" value="+ completedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-method-0" parent="RecommendationReplayJobEntity" value="+ claim(leaseUntil: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="241" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-method-1" parent="RecommendationReplayJobEntity" value="+ scheduleRetry(at: Date, errorCode: string):&#10;  void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="256" width="366" height="30" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEntity-method-2" parent="RecommendationReplayJobEntity" value="+ markCompleted(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="286" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity" parent="1" value="RecommendationReplayJobEventEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1368" y="988" width="388" height="233" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity-divider" parent="RecommendationReplayJobEventEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="176" width="388" height="1" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity-attr-0" parent="RecommendationReplayJobEventEntity" value="+ eventRowId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity-attr-1" parent="RecommendationReplayJobEventEntity" value="+ jobId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity-attr-2" parent="RecommendationReplayJobEventEntity" value="+ sequence: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity-attr-3" parent="RecommendationReplayJobEventEntity" value="+ eventId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity-attr-4" parent="RecommendationReplayJobEventEntity" value="+ payload: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity-attr-5" parent="RecommendationReplayJobEventEntity" value="+ status: 'PENDING' | 'PUBLISHED' | 'FAILED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity-attr-6" parent="RecommendationReplayJobEventEntity" value="+ attemptCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity-attr-7" parent="RecommendationReplayJobEventEntity" value="+ lastError: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity-attr-8" parent="RecommendationReplayJobEventEntity" value="+ publishedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity-method-0" parent="RecommendationReplayJobEventEntity" value="+ markPublished(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="181" width="366" height="15" />
+                </mxCell>
+                <mxCell id="RecommendationReplayJobEventEntity-method-1" parent="RecommendationReplayJobEventEntity" value="+ markFailed(attemptCount: number, errorCode:&#10;  string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="196" width="366" height="30" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

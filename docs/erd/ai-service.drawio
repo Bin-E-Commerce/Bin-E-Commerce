@@ -1,0 +1,719 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+    <diagram id="ai-service" name="ai-service">
+        <mxGraphModel dx="1615" dy="750" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1615" pageHeight="750" background="#ffffff">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="fk-image_optimization_jobs-batch_id" parent="1" edge="1" value="" source="table-image_optimization_batches" target="table-image_optimization_jobs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#475569;strokeWidth=1.4;dashed=1;dashPattern=5 4;startArrow=ERzeroToOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;exitX=1.00000;exitY=0.28571;exitPerimeter=0;entryX=0.00000;entryY=0.09786;entryPerimeter=0;fontFamily=Consolas;fontSize=12;fontColor=#475569;labelBackgroundColor=#FFFFFF;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="fk-image_optimization_outputs-job_id" parent="1" edge="1" value="" source="table-image_optimization_jobs" target="table-image_optimization_outputs" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#475569;strokeWidth=1.4;dashed=1;dashPattern=5 4;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;exitX=1.00000;exitY=0.06728;exitPerimeter=0;entryX=0.00000;entryY=0.27350;entryPerimeter=0;fontFamily=Consolas;fontSize=12;fontColor=#475569;labelBackgroundColor=#FFFFFF;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="table-image_optimization_batches" parent="1" value="image_optimization_batches" style="shape=table;childLayout=tableLayout;container=1;collapsible=0;fixedRows=1;resizeLast=1;rowLines=1;columnLines=0;align=left;spacingLeft=12;verticalAlign=middle;whiteSpace=wrap;html=0;recursiveResize=0;rounded=0;fontFamily=Consolas;fontSize=15;fontStyle=1;startSize=34;fillColor=#FFE8C1;swimlaneFillColor=#FFFFFF;strokeColor=#D1A66A;strokeWidth=1.2;fontColor=#292019;" vertex="1">
+                    <mxGeometry x="45" y="50" width="458" height="154" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-batch_id" parent="table-image_optimization_batches" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="34" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-batch_id-key" parent="image_optimization_batches-batch_id" value="PK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-batch_id-name" parent="image_optimization_batches-batch_id" value="batch_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-batch_id-type" parent="image_optimization_batches-batch_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-seller_owner_id" parent="table-image_optimization_batches" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="54" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-seller_owner_id-key" parent="image_optimization_batches-seller_owner_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-seller_owner_id-name" parent="image_optimization_batches-seller_owner_id" value="seller_owner_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-seller_owner_id-type" parent="image_optimization_batches-seller_owner_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-idempotency_key" parent="table-image_optimization_batches" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="74" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-idempotency_key-key" parent="image_optimization_batches-idempotency_key" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-idempotency_key-name" parent="image_optimization_batches-idempotency_key" value="idempotency_key" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-idempotency_key-type" parent="image_optimization_batches-idempotency_key" value="varchar(160)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-request_hash" parent="table-image_optimization_batches" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="94" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-request_hash-key" parent="image_optimization_batches-request_hash" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-request_hash-name" parent="image_optimization_batches-request_hash" value="request_hash" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-request_hash-type" parent="image_optimization_batches-request_hash" value="varchar(64)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-created_at" parent="table-image_optimization_batches" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="114" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-created_at-key" parent="image_optimization_batches-created_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-created_at-name" parent="image_optimization_batches-created_at" value="created_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-created_at-type" parent="image_optimization_batches-created_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-constraint-0" parent="table-image_optimization_batches" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;top=0;left=0;right=0;bottom=0;fillColor=#FFF2D9;strokeColor=none;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="134" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-constraint-0-key" parent="image_optimization_batches-constraint-0" value="UK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=center;fontStyle=1;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_batches-constraint-0-definition" parent="image_optimization_batches-constraint-0" value="seller_owner_id, idempotency_key" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="410" height="20" as="geometry" colspan="2" />
+                </mxCell>
+                <mxCell id="table-image_optimization_jobs" parent="1" value="image_optimization_jobs" style="shape=table;childLayout=tableLayout;container=1;collapsible=0;fixedRows=1;resizeLast=1;rowLines=1;columnLines=0;align=left;spacingLeft=12;verticalAlign=middle;whiteSpace=wrap;html=0;recursiveResize=0;rounded=0;fontFamily=Consolas;fontSize=15;fontStyle=1;startSize=34;fillColor=#F9D69B;swimlaneFillColor=#FFFFFF;strokeColor=#B27534;strokeWidth=1.2;fontColor=#292019;" vertex="1">
+                    <mxGeometry x="580" y="50" width="458" height="654" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-job_id" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="34" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-job_id-key" parent="image_optimization_jobs-job_id" value="PK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-job_id-name" parent="image_optimization_jobs-job_id" value="job_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-job_id-type" parent="image_optimization_jobs-job_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-batch_id" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="54" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-batch_id-key" parent="image_optimization_jobs-batch_id" value="FK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#1D5387;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-batch_id-name" parent="image_optimization_jobs-batch_id" value="batch_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-batch_id-type" parent="image_optimization_jobs-batch_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-seller_owner_id" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="74" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-seller_owner_id-key" parent="image_optimization_jobs-seller_owner_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-seller_owner_id-name" parent="image_optimization_jobs-seller_owner_id" value="seller_owner_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-seller_owner_id-type" parent="image_optimization_jobs-seller_owner_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-product_id" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="94" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-product_id-key" parent="image_optimization_jobs-product_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-product_id-name" parent="image_optimization_jobs-product_id" value="product_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-product_id-type" parent="image_optimization_jobs-product_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-source_asset_ids" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="114" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-source_asset_ids-key" parent="image_optimization_jobs-source_asset_ids" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-source_asset_ids-name" parent="image_optimization_jobs-source_asset_ids" value="source_asset_ids" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-source_asset_ids-type" parent="image_optimization_jobs-source_asset_ids" value="jsonb" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-requested_modes" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="134" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-requested_modes-key" parent="image_optimization_jobs-requested_modes" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-requested_modes-name" parent="image_optimization_jobs-requested_modes" value="requested_modes" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-requested_modes-type" parent="image_optimization_jobs-requested_modes" value="jsonb" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-generation_profile" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="154" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-generation_profile-key" parent="image_optimization_jobs-generation_profile" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-generation_profile-name" parent="image_optimization_jobs-generation_profile" value="generation_profile" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-generation_profile-type" parent="image_optimization_jobs-generation_profile" value="varchar(16)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-starts_impact_session" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="174" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-starts_impact_session-key" parent="image_optimization_jobs-starts_impact_session" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-starts_impact_session-name" parent="image_optimization_jobs-starts_impact_session" value="starts_impact_session" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-starts_impact_session-type" parent="image_optimization_jobs-starts_impact_session" value="boolean" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-selected_output_asset_ids" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="194" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-selected_output_asset_ids-key" parent="image_optimization_jobs-selected_output_asset_ids" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-selected_output_asset_ids-name" parent="image_optimization_jobs-selected_output_asset_ids" value="selected_output_asset_ids" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-selected_output_asset_ids-type" parent="image_optimization_jobs-selected_output_asset_ids" value="jsonb" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-generated_asset_ids" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="214" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-generated_asset_ids-key" parent="image_optimization_jobs-generated_asset_ids" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-generated_asset_ids-name" parent="image_optimization_jobs-generated_asset_ids" value="generated_asset_ids" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-generated_asset_ids-type" parent="image_optimization_jobs-generated_asset_ids" value="jsonb" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-generated_assets" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="234" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-generated_assets-key" parent="image_optimization_jobs-generated_assets" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-generated_assets-name" parent="image_optimization_jobs-generated_assets" value="generated_assets" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-generated_assets-type" parent="image_optimization_jobs-generated_assets" value="jsonb" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-status" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="254" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-status-key" parent="image_optimization_jobs-status" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-status-name" parent="image_optimization_jobs-status" value="status" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-status-type" parent="image_optimization_jobs-status" value="varchar(32)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-idempotency_key" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="274" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-idempotency_key-key" parent="image_optimization_jobs-idempotency_key" value="UK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-idempotency_key-name" parent="image_optimization_jobs-idempotency_key" value="idempotency_key" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-idempotency_key-type" parent="image_optimization_jobs-idempotency_key" value="varchar(180)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-request_hash" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="294" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-request_hash-key" parent="image_optimization_jobs-request_hash" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-request_hash-name" parent="image_optimization_jobs-request_hash" value="request_hash" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-request_hash-type" parent="image_optimization_jobs-request_hash" value="varchar(64)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-provider" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="314" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-provider-key" parent="image_optimization_jobs-provider" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-provider-name" parent="image_optimization_jobs-provider" value="provider" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-provider-type" parent="image_optimization_jobs-provider" value="varchar(80)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-model" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="334" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-model-key" parent="image_optimization_jobs-model" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-model-name" parent="image_optimization_jobs-model" value="model" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-model-type" parent="image_optimization_jobs-model" value="varchar(120)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-prompt_version" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="354" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-prompt_version-key" parent="image_optimization_jobs-prompt_version" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-prompt_version-name" parent="image_optimization_jobs-prompt_version" value="prompt_version" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-prompt_version-type" parent="image_optimization_jobs-prompt_version" value="varchar(40)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-attempt" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="374" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-attempt-key" parent="image_optimization_jobs-attempt" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-attempt-name" parent="image_optimization_jobs-attempt" value="attempt" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-attempt-type" parent="image_optimization_jobs-attempt" value="int" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-version" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="394" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-version-key" parent="image_optimization_jobs-version" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-version-name" parent="image_optimization_jobs-version" value="version" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-version-type" parent="image_optimization_jobs-version" value="int" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-lease_owner" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="414" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-lease_owner-key" parent="image_optimization_jobs-lease_owner" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-lease_owner-name" parent="image_optimization_jobs-lease_owner" value="lease_owner" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-lease_owner-type" parent="image_optimization_jobs-lease_owner" value="varchar(128)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-lease_expires_at" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="434" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-lease_expires_at-key" parent="image_optimization_jobs-lease_expires_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-lease_expires_at-name" parent="image_optimization_jobs-lease_expires_at" value="lease_expires_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-lease_expires_at-type" parent="image_optimization_jobs-lease_expires_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-failure_code" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="454" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-failure_code-key" parent="image_optimization_jobs-failure_code" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-failure_code-name" parent="image_optimization_jobs-failure_code" value="failure_code" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-failure_code-type" parent="image_optimization_jobs-failure_code" value="varchar(80)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-expected_product_updated_at" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="474" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-expected_product_updated_at-key" parent="image_optimization_jobs-expected_product_updated_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-expected_product_updated_at-name" parent="image_optimization_jobs-expected_product_updated_at" value="expected_product_updated_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-expected_product_updated_at-type" parent="image_optimization_jobs-expected_product_updated_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-background_preset" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="494" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-background_preset-key" parent="image_optimization_jobs-background_preset" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-background_preset-name" parent="image_optimization_jobs-background_preset" value="background_preset" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-background_preset-type" parent="image_optimization_jobs-background_preset" value="varchar(48)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-background_description_ciphertext" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="514" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-background_description_ciphertext-key" parent="image_optimization_jobs-background_description_ciphertext" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-background_description_ciphertext-name" parent="image_optimization_jobs-background_description_ciphertext" value="background_description_ciphertext" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-background_description_ciphertext-type" parent="image_optimization_jobs-background_description_ciphertext" value="text" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-background_description_hash" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="534" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-background_description_hash-key" parent="image_optimization_jobs-background_description_hash" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-background_description_hash-name" parent="image_optimization_jobs-background_description_hash" value="background_description_hash" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-background_description_hash-type" parent="image_optimization_jobs-background_description_hash" value="varchar(64)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-processing_stage" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="554" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-processing_stage-key" parent="image_optimization_jobs-processing_stage" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-processing_stage-name" parent="image_optimization_jobs-processing_stage" value="processing_stage" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-processing_stage-type" parent="image_optimization_jobs-processing_stage" value="varchar(32)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-created_at" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="574" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-created_at-key" parent="image_optimization_jobs-created_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-created_at-name" parent="image_optimization_jobs-created_at" value="created_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-created_at-type" parent="image_optimization_jobs-created_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-started_at" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="594" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-started_at-key" parent="image_optimization_jobs-started_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-started_at-name" parent="image_optimization_jobs-started_at" value="started_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-started_at-type" parent="image_optimization_jobs-started_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-completed_at" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="614" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-completed_at-key" parent="image_optimization_jobs-completed_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-completed_at-name" parent="image_optimization_jobs-completed_at" value="completed_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-completed_at-type" parent="image_optimization_jobs-completed_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-retention_expires_at" parent="table-image_optimization_jobs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="634" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-retention_expires_at-key" parent="image_optimization_jobs-retention_expires_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-retention_expires_at-name" parent="image_optimization_jobs-retention_expires_at" value="retention_expires_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_jobs-retention_expires_at-type" parent="image_optimization_jobs-retention_expires_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="table-image_optimization_outputs" parent="1" value="image_optimization_outputs" style="shape=table;childLayout=tableLayout;container=1;collapsible=0;fixedRows=1;resizeLast=1;rowLines=1;columnLines=0;align=left;spacingLeft=12;verticalAlign=middle;whiteSpace=wrap;html=0;recursiveResize=0;rounded=0;fontFamily=Consolas;fontSize=15;fontStyle=1;startSize=34;fillColor=#FFE8C1;swimlaneFillColor=#FFFFFF;strokeColor=#D1A66A;strokeWidth=1.2;fontColor=#292019;" vertex="1">
+                    <mxGeometry x="1115" y="50" width="458" height="234" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-output_id" parent="table-image_optimization_outputs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="34" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-output_id-key" parent="image_optimization_outputs-output_id" value="PK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-output_id-name" parent="image_optimization_outputs-output_id" value="output_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-output_id-type" parent="image_optimization_outputs-output_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-job_id" parent="table-image_optimization_outputs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="54" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-job_id-key" parent="image_optimization_outputs-job_id" value="FK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#1D5387;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-job_id-name" parent="image_optimization_outputs-job_id" value="job_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-job_id-type" parent="image_optimization_outputs-job_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-source_asset_id" parent="table-image_optimization_outputs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="74" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-source_asset_id-key" parent="image_optimization_outputs-source_asset_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-source_asset_id-name" parent="image_optimization_outputs-source_asset_id" value="source_asset_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-source_asset_id-type" parent="image_optimization_outputs-source_asset_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-asset_id" parent="table-image_optimization_outputs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="94" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-asset_id-key" parent="image_optimization_outputs-asset_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-asset_id-name" parent="image_optimization_outputs-asset_id" value="asset_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-asset_id-type" parent="image_optimization_outputs-asset_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-mode" parent="table-image_optimization_outputs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="114" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-mode-key" parent="image_optimization_outputs-mode" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-mode-name" parent="image_optimization_outputs-mode" value="mode" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-mode-type" parent="image_optimization_outputs-mode" value="varchar(48)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-provider" parent="table-image_optimization_outputs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="134" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-provider-key" parent="image_optimization_outputs-provider" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-provider-name" parent="image_optimization_outputs-provider" value="provider" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-provider-type" parent="image_optimization_outputs-provider" value="varchar(80)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-model" parent="table-image_optimization_outputs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="154" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-model-key" parent="image_optimization_outputs-model" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-model-name" parent="image_optimization_outputs-model" value="model" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-model-type" parent="image_optimization_outputs-model" value="varchar(120)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-prompt_version" parent="table-image_optimization_outputs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="174" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-prompt_version-key" parent="image_optimization_outputs-prompt_version" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-prompt_version-name" parent="image_optimization_outputs-prompt_version" value="prompt_version" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-prompt_version-type" parent="image_optimization_outputs-prompt_version" value="varchar(40)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-created_at" parent="table-image_optimization_outputs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="194" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-created_at-key" parent="image_optimization_outputs-created_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-created_at-name" parent="image_optimization_outputs-created_at" value="created_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-created_at-type" parent="image_optimization_outputs-created_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-constraint-0" parent="table-image_optimization_outputs" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;top=0;left=0;right=0;bottom=0;fillColor=#FFF2D9;strokeColor=none;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="214" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-constraint-0-key" parent="image_optimization_outputs-constraint-0" value="UK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=center;fontStyle=1;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outputs-constraint-0-definition" parent="image_optimization_outputs-constraint-0" value="job_id, asset_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="410" height="20" as="geometry" colspan="2" />
+                </mxCell>
+                <mxCell id="table-image_optimization_outbox_events" parent="1" value="image_optimization_outbox_events" style="shape=table;childLayout=tableLayout;container=1;collapsible=0;fixedRows=1;resizeLast=1;rowLines=1;columnLines=0;align=left;spacingLeft=12;verticalAlign=middle;whiteSpace=wrap;html=0;recursiveResize=0;rounded=0;fontFamily=Consolas;fontSize=15;fontStyle=1;startSize=34;fillColor=#FFE8C1;swimlaneFillColor=#FFFFFF;strokeColor=#D1A66A;strokeWidth=1.2;fontColor=#292019;" vertex="1">
+                    <mxGeometry x="1115" y="335" width="458" height="254" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-event_id" parent="table-image_optimization_outbox_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="34" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-event_id-key" parent="image_optimization_outbox_events-event_id" value="PK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-event_id-name" parent="image_optimization_outbox_events-event_id" value="event_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-event_id-type" parent="image_optimization_outbox_events-event_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-aggregate_id" parent="table-image_optimization_outbox_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="54" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-aggregate_id-key" parent="image_optimization_outbox_events-aggregate_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-aggregate_id-name" parent="image_optimization_outbox_events-aggregate_id" value="aggregate_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-aggregate_id-type" parent="image_optimization_outbox_events-aggregate_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-event_type" parent="table-image_optimization_outbox_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="74" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-event_type-key" parent="image_optimization_outbox_events-event_type" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-event_type-name" parent="image_optimization_outbox_events-event_type" value="event_type" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-event_type-type" parent="image_optimization_outbox_events-event_type" value="varchar(120)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-payload" parent="table-image_optimization_outbox_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="94" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-payload-key" parent="image_optimization_outbox_events-payload" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-payload-name" parent="image_optimization_outbox_events-payload" value="payload" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-payload-type" parent="image_optimization_outbox_events-payload" value="jsonb" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-published_at" parent="table-image_optimization_outbox_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="114" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-published_at-key" parent="image_optimization_outbox_events-published_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-published_at-name" parent="image_optimization_outbox_events-published_at" value="published_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-published_at-type" parent="image_optimization_outbox_events-published_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-next_attempt_at" parent="table-image_optimization_outbox_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="134" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-next_attempt_at-key" parent="image_optimization_outbox_events-next_attempt_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-next_attempt_at-name" parent="image_optimization_outbox_events-next_attempt_at" value="next_attempt_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-next_attempt_at-type" parent="image_optimization_outbox_events-next_attempt_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-locked_by" parent="table-image_optimization_outbox_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="154" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-locked_by-key" parent="image_optimization_outbox_events-locked_by" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-locked_by-name" parent="image_optimization_outbox_events-locked_by" value="locked_by" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-locked_by-type" parent="image_optimization_outbox_events-locked_by" value="varchar(128)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-locked_at" parent="table-image_optimization_outbox_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="174" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-locked_at-key" parent="image_optimization_outbox_events-locked_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-locked_at-name" parent="image_optimization_outbox_events-locked_at" value="locked_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-locked_at-type" parent="image_optimization_outbox_events-locked_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-dead_lettered_at" parent="table-image_optimization_outbox_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="194" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-dead_lettered_at-key" parent="image_optimization_outbox_events-dead_lettered_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-dead_lettered_at-name" parent="image_optimization_outbox_events-dead_lettered_at" value="dead_lettered_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-dead_lettered_at-type" parent="image_optimization_outbox_events-dead_lettered_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-attempts" parent="table-image_optimization_outbox_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="214" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-attempts-key" parent="image_optimization_outbox_events-attempts" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-attempts-name" parent="image_optimization_outbox_events-attempts" value="attempts" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-attempts-type" parent="image_optimization_outbox_events-attempts" value="int" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-last_error" parent="table-image_optimization_outbox_events" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="234" width="458" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-last_error-key" parent="image_optimization_outbox_events-last_error" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#7153A3;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="48" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-last_error-name" parent="image_optimization_outbox_events-last_error" value="last_error" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="48" y="0" width="260" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="image_optimization_outbox_events-last_error-type" parent="image_optimization_outbox_events-last_error" value="varchar(80)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="308" y="0" width="150" height="20" as="geometry" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

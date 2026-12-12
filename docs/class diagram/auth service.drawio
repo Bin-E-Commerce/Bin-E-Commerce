@@ -1,0 +1,695 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+    <diagram id="auth-uml" name="Auth Service">
+        <mxGraphModel grid="0" page="0" pageScale="1" pageWidth="1432" pageHeight="1323" background="#FFFFFF" connect="1" guides="1">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="composition-User-RefreshToken" parent="1" edge="1" source="User" target="RefreshToken" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.4;startSize=12;endSize=9;endArrow=none;strokeColor=#3C546E;startArrow=diamond;startFill=1;exitX=0.0;exitY=0.05325443786982249;exitPerimeter=0;entryX=1.0;entryY=0.04891304347826087;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="composition-User-RefreshToken-mult--0.41" parent="composition-User-RefreshToken" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.41" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="composition-User-RefreshToken-mult-0.41" parent="composition-User-RefreshToken" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.41" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="composition-User-UserAddress" parent="1" edge="1" source="User" target="UserAddress" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.4;startSize=12;endSize=9;endArrow=none;strokeColor=#3C546E;startArrow=diamond;startFill=1;exitX=0.2040133779264214;exitY=1.0;exitPerimeter=0;entryX=0.5016722408026756;entryY=0.0;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="450" y="495" />
+                            <mxPoint x="184" y="495" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="composition-User-UserAddress-mult--0.89" parent="composition-User-UserAddress" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.89" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="composition-User-UserAddress-mult-0.91" parent="composition-User-UserAddress" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.91" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="composition-User-UserRefundBankAccount" parent="1" edge="1" source="User" target="UserRefundBankAccount" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.4;startSize=12;endSize=9;endArrow=none;strokeColor=#3C546E;startArrow=diamond;startFill=1;exitX=0.5451505016722408;exitY=1.0;exitPerimeter=0;entryX=0.5451505016722408;entryY=0.0;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="composition-User-UserRefundBankAccount-mult--0.48" parent="composition-User-UserRefundBankAccount" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.48" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="composition-User-UserRefundBankAccount-mult-0.59" parent="composition-User-UserRefundBankAccount" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.59" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="association-User-UserRoleAssignment" parent="1" edge="1" source="User" target="UserRoleAssignment" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.4;startSize=12;endSize=9;endArrow=none;strokeColor=#3C546E;exitX=1.0;exitY=0.05325443786982249;exitPerimeter=0;entryX=0.0;entryY=0.07725321888412018;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="association-User-UserRoleAssignment-mult--0.41" parent="association-User-UserRoleAssignment" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.41" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="association-User-UserRoleAssignment-mult-0.41" parent="association-User-UserRoleAssignment" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.41" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="association-AccessRole-UserRoleAssignment" parent="1" edge="1" source="AccessRole" target="UserRoleAssignment" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.4;startSize=12;endSize=9;endArrow=none;strokeColor=#3C546E;exitX=0.0;exitY=0.07258064516129033;exitPerimeter=0;entryX=1.0;entryY=0.07725321888412018;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="association-AccessRole-UserRoleAssignment-mult--0.41" parent="association-AccessRole-UserRoleAssignment" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.41" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="association-AccessRole-UserRoleAssignment-mult-0.41" parent="association-AccessRole-UserRoleAssignment" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.41" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="association-AccessRole-RolePermission" parent="1" edge="1" source="AccessRole" target="RolePermission" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.4;startSize=12;endSize=9;endArrow=none;strokeColor=#3C546E;exitX=0.4983277591973244;exitY=1.0;exitPerimeter=0;entryX=0.4983277591973244;entryY=0.0;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="association-AccessRole-RolePermission-mult--0.48" parent="association-AccessRole-RolePermission" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.48" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="association-AccessRole-RolePermission-mult-0.59" parent="association-AccessRole-RolePermission" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.59" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="association-AccessPermission-RolePermission" parent="1" edge="1" source="AccessPermission" target="RolePermission" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.4;startSize=12;endSize=9;endArrow=none;strokeColor=#3C546E;exitX=1.0;exitY=0.07725321888412018;exitPerimeter=0;entryX=0.0;entryY=0.08866995073891626;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="association-AccessPermission-RolePermission-mult--0.41" parent="association-AccessPermission-RolePermission" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.41" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="association-AccessPermission-RolePermission-mult-0.41" parent="association-AccessPermission-RolePermission" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=12;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.41" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="RefreshToken" parent="1" value="RefreshToken" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=33;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="34" y="94" width="299" height="368" />
+                </mxCell>
+                <mxCell id="RefreshToken-divider" parent="RefreshToken" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="311" width="299" height="1" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-0" parent="RefreshToken" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="36" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-1" parent="RefreshToken" value="+ userId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="51" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-2" parent="RefreshToken" value="+ user: User" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="66" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-3" parent="RefreshToken" value="+ tokenHash: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="81" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-4" parent="RefreshToken" value="+ deviceName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="96" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-5" parent="RefreshToken" value="+ deviceType: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="111" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-6" parent="RefreshToken" value="+ browser: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="126" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-7" parent="RefreshToken" value="+ os: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="141" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-8" parent="RefreshToken" value="+ location: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="156" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-9" parent="RefreshToken" value="+ loginMethod: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="171" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-10" parent="RefreshToken" value="+ issuedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="186" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-11" parent="RefreshToken" value="+ lastActiveAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="201" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-12" parent="RefreshToken" value="+ expiresAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="216" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-13" parent="RefreshToken" value="+ revokedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="231" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-14" parent="RefreshToken" value="+ revokedReason: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="246" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-15" parent="RefreshToken" value="+ ipAddress: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="261" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-16" parent="RefreshToken" value="+ userAgent: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="276" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-attr-17" parent="RefreshToken" value="+ clientId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="291" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-method-0" parent="RefreshToken" value="+ isActive(at: Date): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="316" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-method-1" parent="RefreshToken" value="+ revoke(at: Date, reason: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="331" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RefreshToken-method-2" parent="RefreshToken" value="+ markActive(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="346" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User" parent="1" value="User" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=33;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="389" y="94" width="299" height="338" />
+                </mxCell>
+                <mxCell id="User-divider" parent="User" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="266" width="299" height="1" />
+                </mxCell>
+                <mxCell id="User-attr-0" parent="User" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="36" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-attr-1" parent="User" value="+ email: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="51" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-attr-2" parent="User" value="+ name: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="66" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-attr-3" parent="User" value="+ phone: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="81" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-attr-4" parent="User" value="+ keycloakId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="96" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-attr-5" parent="User" value="+ role: UserRole" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="111" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-attr-6" parent="User" value="+ status: UserStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="126" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-attr-7" parent="User" value="+ avatarUrl: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="141" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-attr-8" parent="User" value="+ lastLoginAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="156" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-attr-9" parent="User" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="171" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-attr-10" parent="User" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="186" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-attr-11" parent="User" value="+ addresses: UserAddress[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="201" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-attr-12" parent="User" value="+ refundBankAccounts:&#10;  UserRefundBankAccount[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="216" width="279" height="30" />
+                </mxCell>
+                <mxCell id="User-attr-13" parent="User" value="+ refreshTokens: RefreshToken[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="246" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-method-0" parent="User" value="+ updateProfile(dto: UpdateProfileDto):&#10;  void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="271" width="279" height="30" />
+                </mxCell>
+                <mxCell id="User-method-1" parent="User" value="+ updateRole(role: UserRole): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="301" width="279" height="15" />
+                </mxCell>
+                <mxCell id="User-method-2" parent="User" value="+ updateStatus(status: UserStatus): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="316" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment" parent="1" value="UserRoleAssignment" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=33;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="744" y="94" width="299" height="233" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-divider" parent="UserRoleAssignment" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="191" width="299" height="1" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-attr-0" parent="UserRoleAssignment" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="36" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-attr-1" parent="UserRoleAssignment" value="+ userId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="51" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-attr-2" parent="UserRoleAssignment" value="+ roleId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="66" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-attr-3" parent="UserRoleAssignment" value="+ assignedBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="81" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-attr-4" parent="UserRoleAssignment" value="+ expiresAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="96" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-attr-5" parent="UserRoleAssignment" value="+ isActive: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="111" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-attr-6" parent="UserRoleAssignment" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="126" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-attr-7" parent="UserRoleAssignment" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="141" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-attr-8" parent="UserRoleAssignment" value="+ user: User" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="156" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-attr-9" parent="UserRoleAssignment" value="+ role: AccessRole" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="171" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-method-0" parent="UserRoleAssignment" value="+ isEffective(at: Date): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="196" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRoleAssignment-method-1" parent="UserRoleAssignment" value="+ deactivate(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="211" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessRole" parent="1" value="AccessRole" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=33;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1099" y="94" width="299" height="248" />
+                </mxCell>
+                <mxCell id="AccessRole-divider" parent="AccessRole" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="191" width="299" height="1" />
+                </mxCell>
+                <mxCell id="AccessRole-attr-0" parent="AccessRole" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="36" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessRole-attr-1" parent="AccessRole" value="+ code: UserRole" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="51" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessRole-attr-2" parent="AccessRole" value="+ name: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="66" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessRole-attr-3" parent="AccessRole" value="+ description: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="81" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessRole-attr-4" parent="AccessRole" value="+ isSystem: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="96" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessRole-attr-5" parent="AccessRole" value="+ isActive: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="111" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessRole-attr-6" parent="AccessRole" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="126" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessRole-attr-7" parent="AccessRole" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="141" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessRole-attr-8" parent="AccessRole" value="+ rolePermissions: RolePermission[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="156" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessRole-attr-9" parent="AccessRole" value="+ userAssignments: UserRoleAssignment[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="171" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessRole-method-0" parent="AccessRole" value="+ isEnabled(): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="196" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessRole-method-1" parent="AccessRole" value="+ getActivePermissions():&#10;  RolePermission[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="211" width="279" height="30" />
+                </mxCell>
+                <mxCell id="UserAddress" parent="1" value="UserAddress" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=33;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="34" y="530" width="299" height="353" />
+                </mxCell>
+                <mxCell id="UserAddress-divider" parent="UserAddress" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="311" width="299" height="1" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-0" parent="UserAddress" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="36" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-1" parent="UserAddress" value="+ userId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="51" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-2" parent="UserAddress" value="+ user: User" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="66" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-3" parent="UserAddress" value="+ label: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="81" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-4" parent="UserAddress" value="+ fullName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="96" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-5" parent="UserAddress" value="+ phone: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="111" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-6" parent="UserAddress" value="+ province: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="126" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-7" parent="UserAddress" value="+ ghnProvinceId: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="141" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-8" parent="UserAddress" value="+ ghnProvinceName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="156" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-9" parent="UserAddress" value="+ district: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="171" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-10" parent="UserAddress" value="+ ghnDistrictId: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="186" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-11" parent="UserAddress" value="+ ghnDistrictName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="201" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-12" parent="UserAddress" value="+ ward: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="216" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-13" parent="UserAddress" value="+ ghnWardCode: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="231" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-14" parent="UserAddress" value="+ ghnWardName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="246" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-15" parent="UserAddress" value="+ street: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="261" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-16" parent="UserAddress" value="+ isDefault: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="276" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-attr-17" parent="UserAddress" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="291" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-method-0" parent="UserAddress" value="+ update(dto: UpdateAddressDto): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="316" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAddress-method-1" parent="UserAddress" value="+ setDefault(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="331" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount" parent="1" value="UserRefundBankAccount" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=33;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="389" y="530" width="299" height="248" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-divider" parent="UserRefundBankAccount" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="191" width="299" height="1" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-attr-0" parent="UserRefundBankAccount" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="36" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-attr-1" parent="UserRefundBankAccount" value="+ userId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="51" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-attr-2" parent="UserRefundBankAccount" value="+ user: User" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="66" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-attr-3" parent="UserRefundBankAccount" value="+ bankCode: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="81" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-attr-4" parent="UserRefundBankAccount" value="+ bankName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="96" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-attr-5" parent="UserRefundBankAccount" value="+ accountHolder: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="111" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-attr-6" parent="UserRefundBankAccount" value="+ accountNumber: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="126" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-attr-7" parent="UserRefundBankAccount" value="+ isDefault: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="141" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-attr-8" parent="UserRefundBankAccount" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="156" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-attr-9" parent="UserRefundBankAccount" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="171" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-method-0" parent="UserRefundBankAccount" value="+ update(value: RefundBankAccountInput):&#10;  void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="196" width="279" height="30" />
+                </mxCell>
+                <mxCell id="UserRefundBankAccount-method-1" parent="UserRefundBankAccount" value="+ setDefault(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="226" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessPermission" parent="1" value="AccessPermission" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=33;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="744" y="530" width="299" height="233" />
+                </mxCell>
+                <mxCell id="AccessPermission-divider" parent="AccessPermission" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="206" width="299" height="1" />
+                </mxCell>
+                <mxCell id="AccessPermission-attr-0" parent="AccessPermission" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="36" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessPermission-attr-1" parent="AccessPermission" value="+ code: Permission" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="51" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessPermission-attr-2" parent="AccessPermission" value="+ name: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="66" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessPermission-attr-3" parent="AccessPermission" value="+ description: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="81" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessPermission-attr-4" parent="AccessPermission" value="+ resource: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="96" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessPermission-attr-5" parent="AccessPermission" value="+ action: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="111" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessPermission-attr-6" parent="AccessPermission" value="+ permissionVersion: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="126" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessPermission-attr-7" parent="AccessPermission" value="+ isActive: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="141" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessPermission-attr-8" parent="AccessPermission" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="156" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessPermission-attr-9" parent="AccessPermission" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="171" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessPermission-attr-10" parent="AccessPermission" value="+ rolePermissions: RolePermission[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="186" width="279" height="15" />
+                </mxCell>
+                <mxCell id="AccessPermission-method-0" parent="AccessPermission" value="+ isEnabled(): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="211" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RolePermission" parent="1" value="RolePermission" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=33;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1099" y="530" width="299" height="203" />
+                </mxCell>
+                <mxCell id="RolePermission-divider" parent="RolePermission" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="176" width="299" height="1" />
+                </mxCell>
+                <mxCell id="RolePermission-attr-0" parent="RolePermission" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="36" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RolePermission-attr-1" parent="RolePermission" value="+ roleId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="51" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RolePermission-attr-2" parent="RolePermission" value="+ permissionId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="66" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RolePermission-attr-3" parent="RolePermission" value="+ scope: PermissionScope" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="81" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RolePermission-attr-4" parent="RolePermission" value="+ isActive: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="96" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RolePermission-attr-5" parent="RolePermission" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="111" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RolePermission-attr-6" parent="RolePermission" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="126" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RolePermission-attr-7" parent="RolePermission" value="+ role: AccessRole" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="141" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RolePermission-attr-8" parent="RolePermission" value="+ permission: AccessPermission" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="156" width="279" height="15" />
+                </mxCell>
+                <mxCell id="RolePermission-method-0" parent="RolePermission" value="+ setEnabled(enabled: boolean): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="181" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge" parent="1" value="OtpChallenge" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=33;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="34" y="951" width="299" height="248" />
+                </mxCell>
+                <mxCell id="OtpChallenge-divider" parent="OtpChallenge" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="191" width="299" height="1" />
+                </mxCell>
+                <mxCell id="OtpChallenge-attr-0" parent="OtpChallenge" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="36" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge-attr-1" parent="OtpChallenge" value="+ identifier: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="51" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge-attr-2" parent="OtpChallenge" value="+ otpHash: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="66" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge-attr-3" parent="OtpChallenge" value="+ purpose: OtpPurpose" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="81" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge-attr-4" parent="OtpChallenge" value="+ expiresAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="96" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge-attr-5" parent="OtpChallenge" value="+ attempts: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="111" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge-attr-6" parent="OtpChallenge" value="+ maxAttempts: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="126" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge-attr-7" parent="OtpChallenge" value="+ resendAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="141" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge-attr-8" parent="OtpChallenge" value="+ extraData: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="156" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge-attr-9" parent="OtpChallenge" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="171" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge-method-0" parent="OtpChallenge" value="+ canResend(at: Date): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="196" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge-method-1" parent="OtpChallenge" value="+ registerAttempt(): number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="211" width="279" height="15" />
+                </mxCell>
+                <mxCell id="OtpChallenge-method-2" parent="OtpChallenge" value="+ verify(input: string): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="226" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog" parent="1" value="UserAdminAuditLog" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=33;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="389" y="951" width="299" height="263" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-divider" parent="UserAdminAuditLog" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="221" width="299" height="1" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-attr-0" parent="UserAdminAuditLog" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="36" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-attr-1" parent="UserAdminAuditLog" value="+ actorUserId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="51" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-attr-2" parent="UserAdminAuditLog" value="+ targetUserId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="66" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-attr-3" parent="UserAdminAuditLog" value="+ action: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="81" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-attr-4" parent="UserAdminAuditLog" value="+ before: Record&lt;string, unknown&gt; | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="96" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-attr-5" parent="UserAdminAuditLog" value="+ after: Record&lt;string, unknown&gt; | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="111" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-attr-6" parent="UserAdminAuditLog" value="+ reason: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="126" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-attr-7" parent="UserAdminAuditLog" value="+ syncStatus: 'PENDING' | 'SUCCESS' |&#10;  'FAILED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="141" width="279" height="30" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-attr-8" parent="UserAdminAuditLog" value="+ ipAddress: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="171" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-attr-9" parent="UserAdminAuditLog" value="+ userAgent: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="186" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-attr-10" parent="UserAdminAuditLog" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="201" width="279" height="15" />
+                </mxCell>
+                <mxCell id="UserAdminAuditLog-method-0" parent="UserAdminAuditLog" value="+ finish(status: 'SUCCESS' | 'FAILED'):&#10;  void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="226" width="279" height="30" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog" parent="1" value="PermissionAuditLog" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=33;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="744" y="951" width="299" height="278" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-divider" parent="PermissionAuditLog" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="221" width="299" height="1" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-attr-0" parent="PermissionAuditLog" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="36" width="279" height="15" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-attr-1" parent="PermissionAuditLog" value="+ actorUserId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="51" width="279" height="15" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-attr-2" parent="PermissionAuditLog" value="+ targetUserId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="66" width="279" height="15" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-attr-3" parent="PermissionAuditLog" value="+ roleId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="81" width="279" height="15" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-attr-4" parent="PermissionAuditLog" value="+ permissionId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="96" width="279" height="15" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-attr-5" parent="PermissionAuditLog" value="+ action: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="111" width="279" height="15" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-attr-6" parent="PermissionAuditLog" value="+ before: Record&lt;string, unknown&gt; | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="126" width="279" height="15" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-attr-7" parent="PermissionAuditLog" value="+ after: Record&lt;string, unknown&gt; | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="141" width="279" height="15" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-attr-8" parent="PermissionAuditLog" value="+ reason: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="156" width="279" height="15" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-attr-9" parent="PermissionAuditLog" value="+ ipAddress: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="171" width="279" height="15" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-attr-10" parent="PermissionAuditLog" value="+ userAgent: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="186" width="279" height="15" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-attr-11" parent="PermissionAuditLog" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="201" width="279" height="15" />
+                </mxCell>
+                <mxCell id="PermissionAuditLog-method-0" parent="PermissionAuditLog" value="+ recordChange(action: string, before:&#10;  Record&lt;string, unknown&gt; | null, after:&#10;  Record&lt;string, unknown&gt; | null): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="226" width="279" height="45" />
+                </mxCell>
+                <mxCell id="NavigationItem" parent="1" value="NavigationItem" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=33;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=16;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1099" y="951" width="299" height="338" />
+                </mxCell>
+                <mxCell id="NavigationItem-divider" parent="NavigationItem" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="296" width="299" height="1" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-0" parent="NavigationItem" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="36" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-1" parent="NavigationItem" value="+ parentId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="51" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-2" parent="NavigationItem" value="+ area: 'admin' | 'seller'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="66" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-3" parent="NavigationItem" value="+ groupCode: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="81" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-4" parent="NavigationItem" value="+ groupLabel: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="96" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-5" parent="NavigationItem" value="+ groupOrder: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="111" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-6" parent="NavigationItem" value="+ code: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="126" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-7" parent="NavigationItem" value="+ label: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="141" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-8" parent="NavigationItem" value="+ description: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="156" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-9" parent="NavigationItem" value="+ href: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="171" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-10" parent="NavigationItem" value="+ icon: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="186" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-11" parent="NavigationItem" value="+ sortOrder: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="201" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-12" parent="NavigationItem" value="+ requiredPermissionCode: Permission" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="216" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-13" parent="NavigationItem" value="+ requiredScope: PermissionScope | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="231" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-14" parent="NavigationItem" value="+ isActive: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="246" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-15" parent="NavigationItem" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="261" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-attr-16" parent="NavigationItem" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="276" width="279" height="15" />
+                </mxCell>
+                <mxCell id="NavigationItem-method-0" parent="NavigationItem" value="+ canDisplay(grants:&#10;  PermissionGrantDto[]): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="10" y="301" width="279" height="30" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

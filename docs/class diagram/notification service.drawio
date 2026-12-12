@@ -1,0 +1,452 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+    <diagram id="notification-documents" name="Notification · MongoDB">
+        <mxGraphModel grid="0" page="0" pageScale="1" pageWidth="1135" pageHeight="772" background="#FFFFFF" guides="1" connect="1">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="receipt-reference" parent="1" edge="1" source="notification_receipts" target="notifications" value="Tham chiếu ID" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;dashed=1;dashPattern=6 4;strokeWidth=1.5;strokeColor=#466485;endArrow=open;endFill=0;endSize=9;fontFamily=Segoe UI;fontSize=13;fontColor=#2C506F;labelBackgroundColor=#FFFFFF;exitX=0;exitY=0.329136690647482;exitPerimeter=0;entryX=1;entryY=0.11482084690553745;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="596" y="125.5" />
+                            <mxPoint x="596" y="104.5" />
+                        </Array>
+                        <mxPoint x="0" y="-38" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="notifications" value="notifications" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=37;fillColor=#29455F;swimlaneFillColor=#FFFFFF;strokeColor=#496781;strokeWidth=1.2;align=left;spacingLeft=13;verticalAlign=middle;fontFamily=Segoe UI;fontSize=18;fontStyle=1;fontColor=#FFFFFF;" parent="1" vertex="1">
+                    <mxGeometry as="geometry" x="30" y="34" width="492" height="614" />
+                </mxCell>
+                <mxCell id="notifications-column-strip" value="" style="rounded=0;strokeColor=none;fillColor=#F3F7FB;html=0;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="1" y="38" width="490" height="22" />
+                </mxCell>
+                <mxCell id="notifications-column-field" value="Trường" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;fontStyle=1;fontColor=#2B4D69;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="37" width="470" height="23" />
+                </mxCell>
+                <mxCell id="notifications-column-type" value="Kiểu dữ liệu" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;fontStyle=1;fontColor=#2B4D69;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="37" width="314" height="23" />
+                </mxCell>
+                <mxCell id="notifications-column-info" value="Ràng buộc / ghi chú" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;fontStyle=1;fontColor=#2B4D69;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="37" width="179" height="23" />
+                </mxCell>
+                <mxCell id="notifications-field-_id" value="_id" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="60" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-_id" value="ObjectId" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="60" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-_id" value="Định danh tài liệu" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="60" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-eventId" value="eventId" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="81" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-eventId" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="81" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-eventId" value="Duy nhất" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="81" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-eventName" value="eventName" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="102" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-eventName" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="102" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-eventName" value="Chỉ mục" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="102" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-eventVersion" value="eventVersion" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="123" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-eventVersion" value="Number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="123" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-eventVersion" value="≥ 1" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="123" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-source" value="source" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="144" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-source" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="144" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-category" value="category" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="165" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-category" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="165" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-category" value="Chỉ mục · NotificationCategory" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="165" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-type" value="type" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="186" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-type" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="186" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-type" value="Chỉ mục" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="186" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-embedded" value="" style="rounded=1;arcSize=9;strokeColor=#CEE0EE;fillColor=#F0F7FC;html=0;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="5" y="208" width="482" height="82" />
+                </mxCell>
+                <mxCell id="notifications-field-audiences" value="audiences" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="207" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-audiences" value="Array&lt;Object&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="207" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-audiences" value="Tài liệu nhúng · _id: false" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="207" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-embedded-field-type" value="type" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="33" y="228" width="137" height="21" />
+                </mxCell>
+                <mxCell id="notifications-embedded-type-type" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="228" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-embedded-info-type" value="broadcast · shop · role · permission · user" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="245" y="228" width="241" height="21" />
+                </mxCell>
+                <mxCell id="notifications-embedded-field-value" value="value" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="33" y="249" width="137" height="21" />
+                </mxCell>
+                <mxCell id="notifications-embedded-type-value" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="249" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-embedded-info-value" value="Tùy chọn" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="249" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-embedded-field-scope" value="scope" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="33" y="270" width="137" height="21" />
+                </mxCell>
+                <mxCell id="notifications-embedded-type-scope" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="270" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-embedded-info-scope" value="Tùy chọn" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="270" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-title" value="title" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="291" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-title" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="291" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-title" value="≤ 180 ký tự" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="291" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-message" value="message" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="312" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-message" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="312" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-message" value="≤ 500 ký tự" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="312" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-actionUrl" value="actionUrl" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="333" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-actionUrl" value="String | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="333" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-badgeKey" value="badgeKey" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="354" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-badgeKey" value="String | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="354" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-badgeKey" value="Chỉ mục" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="354" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-priority" value="priority" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="375" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-priority" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="375" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-priority" value="low · normal · high · critical" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="375" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-entityType" value="entityType" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="396" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-entityType" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="396" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-entityId" value="entityId" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="417" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-entityId" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="417" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-entityId" value="Chỉ mục" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="417" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-metadata" value="metadata" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="438" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-metadata" value="Mixed" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="438" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-occurredAt" value="occurredAt" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="459" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-occurredAt" value="Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="459" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-occurredAt" value="Chỉ mục" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="459" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-expiresAt" value="expiresAt" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="480" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-expiresAt" value="Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="480" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-expiresAt" value="TTL · 0 giây" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="480" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-createdAt" value="createdAt" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="501" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-createdAt" value="Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="501" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-updatedAt" value="updatedAt" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="522" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-updatedAt" value="Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="522" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-field-__v" value="__v" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="543" width="156" height="21" />
+                </mxCell>
+                <mxCell id="notifications-type-__v" value="Number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="170" y="543" width="135" height="21" />
+                </mxCell>
+                <mxCell id="notifications-info-__v" value="Phiên bản Mongoose" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="305" y="543" width="181" height="21" />
+                </mxCell>
+                <mxCell id="notifications-index-strip" value="" style="rounded=0;strokeColor=none;fillColor=#F3F7FB;html=0;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="1" y="564" width="490" height="49" />
+                </mxCell>
+                <mxCell id="notifications-index-caption-0" value="Chỉ mục ghép" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;fontStyle=1;fontColor=#2B4D69;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="566" width="468" height="20" />
+                </mxCell>
+                <mxCell id="notifications-index-keys-0" value="audiences.type ↑, audiences.value ↑, createdAt ↓" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notifications" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="587" width="468" height="20" />
+                </mxCell>
+                <mxCell id="notification_receipts" value="notification_receipts" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=37;fillColor=#E9F0F7;swimlaneFillColor=#FFFFFF;strokeColor=#8098AC;strokeWidth=1.2;align=left;spacingLeft=13;verticalAlign=middle;fontFamily=Segoe UI;fontSize=18;fontStyle=1;fontColor=#233F5B;" parent="1" vertex="1">
+                    <mxGeometry as="geometry" x="671" y="34" width="434" height="278" />
+                </mxCell>
+                <mxCell id="notification_receipts-column-strip" value="" style="rounded=0;strokeColor=none;fillColor=#F3F7FB;html=0;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="1" y="38" width="432" height="22" />
+                </mxCell>
+                <mxCell id="notification_receipts-column-field" value="Trường" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;fontStyle=1;fontColor=#2B4D69;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="37" width="412" height="23" />
+                </mxCell>
+                <mxCell id="notification_receipts-column-type" value="Kiểu dữ liệu" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;fontStyle=1;fontColor=#2B4D69;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="37" width="283" height="23" />
+                </mxCell>
+                <mxCell id="notification_receipts-column-info" value="Ràng buộc / ghi chú" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;fontStyle=1;fontColor=#2B4D69;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="273" y="37" width="153" height="23" />
+                </mxCell>
+                <mxCell id="notification_receipts-field-_id" value="_id" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="60" width="129" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-type-_id" value="ObjectId" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="60" width="130" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-info-_id" value="Định danh tài liệu" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="273" y="60" width="155" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-field-notificationId" value="notificationId" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="81" width="129" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-type-notificationId" value="Mixed" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="81" width="130" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-info-notificationId" value="Chỉ mục · Ghi ObjectId" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="273" y="81" width="155" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-field-userId" value="userId" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="102" width="129" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-type-userId" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="102" width="130" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-info-userId" value="Chỉ mục · Auth Service" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="273" y="102" width="155" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-field-seenAt" value="seenAt" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="123" width="129" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-type-seenAt" value="Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="123" width="130" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-field-readAt" value="readAt" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="144" width="129" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-type-readAt" value="Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="144" width="130" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-field-createdAt" value="createdAt" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="165" width="129" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-type-createdAt" value="Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="165" width="130" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-field-updatedAt" value="updatedAt" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="186" width="129" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-type-updatedAt" value="Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="186" width="130" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-field-__v" value="__v" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="207" width="129" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-type-__v" value="Number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="207" width="130" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-info-__v" value="Phiên bản Mongoose" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="273" y="207" width="155" height="21" />
+                </mxCell>
+                <mxCell id="notification_receipts-index-strip" value="" style="rounded=0;strokeColor=none;fillColor=#F3F7FB;html=0;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="1" y="228" width="432" height="49" />
+                </mxCell>
+                <mxCell id="notification_receipts-index-caption-0" value="Duy nhất" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;fontStyle=1;fontColor=#2B4D69;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="230" width="410" height="20" />
+                </mxCell>
+                <mxCell id="notification_receipts-index-keys-0" value="notificationId ↑, userId ↑" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="notification_receipts" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="251" width="410" height="20" />
+                </mxCell>
+                <mxCell id="email_deliveries" value="email_deliveries" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=37;fillColor=#E9F0F7;swimlaneFillColor=#FFFFFF;strokeColor=#8098AC;strokeWidth=1.2;align=left;spacingLeft=13;verticalAlign=middle;fontFamily=Segoe UI;fontSize=18;fontStyle=1;fontColor=#233F5B;" parent="1" vertex="1">
+                    <mxGeometry as="geometry" x="671" y="353" width="434" height="383" />
+                </mxCell>
+                <mxCell id="email_deliveries-column-strip" value="" style="rounded=0;strokeColor=none;fillColor=#F3F7FB;html=0;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="1" y="38" width="432" height="22" />
+                </mxCell>
+                <mxCell id="email_deliveries-column-field" value="Trường" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;fontStyle=1;fontColor=#2B4D69;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="37" width="412" height="23" />
+                </mxCell>
+                <mxCell id="email_deliveries-column-type" value="Kiểu dữ liệu" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;fontStyle=1;fontColor=#2B4D69;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="37" width="283" height="23" />
+                </mxCell>
+                <mxCell id="email_deliveries-column-info" value="Ràng buộc / ghi chú" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;fontStyle=1;fontColor=#2B4D69;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="252" y="37" width="174" height="23" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-_id" value="_id" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="60" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-_id" value="ObjectId" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="60" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-info-_id" value="Định danh tài liệu" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="252" y="60" width="176" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-dedupeKey" value="dedupeKey" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="81" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-dedupeKey" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="81" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-info-dedupeKey" value="Duy nhất" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="252" y="81" width="176" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-kind" value="kind" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="102" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-kind" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="102" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-info-kind" value="Theo loại sự kiện" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="252" y="102" width="176" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-to" value="to" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="123" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-to" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="123" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-payload" value="payload" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="144" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-payload" value="Mixed" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="144" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-status" value="status" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="165" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-status" value="String" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="165" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-info-status" value="PENDING · PROCESSING · SENT" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="252" y="165" width="176" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-attemptCount" value="attemptCount" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="186" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-attemptCount" value="Number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="186" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-info-attemptCount" value="Mặc định 0" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="252" y="186" width="176" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-availableAt" value="availableAt" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="207" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-availableAt" value="Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="207" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-info-availableAt" value="Chỉ mục" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="252" y="207" width="176" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-sentAt" value="sentAt" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="228" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-sentAt" value="Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="228" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-lastError" value="lastError" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="249" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-lastError" value="String | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="249" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-createdAt" value="createdAt" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="270" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-createdAt" value="Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="270" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-updatedAt" value="updatedAt" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="291" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-updatedAt" value="Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="291" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-field-__v" value="__v" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=13;fontColor=#192F47;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="312" width="129" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-type-__v" value="Number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="143" y="312" width="109" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-info-__v" value="Phiên bản Mongoose" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="252" y="312" width="176" height="21" />
+                </mxCell>
+                <mxCell id="email_deliveries-index-strip" value="" style="rounded=0;strokeColor=none;fillColor=#F3F7FB;html=0;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="1" y="333" width="432" height="49" />
+                </mxCell>
+                <mxCell id="email_deliveries-index-caption-0" value="Chỉ mục ghép" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Segoe UI;fontSize=12;fontColor=#45617D;fontStyle=1;fontColor=#2B4D69;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="335" width="410" height="20" />
+                </mxCell>
+                <mxCell id="email_deliveries-index-keys-0" value="status ↑, availableAt ↑, createdAt ↑" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;align=left;verticalAlign=middle;fontFamily=Consolas;fontSize=12;fontColor=#34536E;" parent="email_deliveries" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="14" y="356" width="410" height="20" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
