@@ -1,0 +1,123 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+    <diagram id="cart-uml" name="Cart">
+        <mxGraphModel grid="0" page="0" pageScale="1" pageWidth="834" pageHeight="406" background="#FFFFFF" guides="1" connect="1">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="cart-owns-items" parent="1" edge="1" source="Cart" target="CartItem" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;endArrow=none;startArrow=diamond;startFill=1;startSize=13;exitX=1;exitY=0.1;exitPerimeter=0;entryX=0;entryY=0.06725146198830409;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="cart-owns-items--0.52" parent="cart-owns-items" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.52" relative="1" as="geometry">
+                        <mxPoint x="0" y="-12" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="cart-owns-items-0.57" parent="cart-owns-items" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.57" relative="1" as="geometry">
+                        <mxPoint x="0" y="-12" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="Cart" parent="1" value="Cart" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="36" y="32" width="326" height="230" />
+                </mxCell>
+                <mxCell id="Cart-divider" parent="Cart" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="138" width="326" height="1" />
+                </mxCell>
+                <mxCell id="Cart-attr-0" parent="Cart" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="304" height="16" />
+                </mxCell>
+                <mxCell id="Cart-attr-1" parent="Cart" value="+ ownerType: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="54" width="304" height="16" />
+                </mxCell>
+                <mxCell id="Cart-attr-2" parent="Cart" value="+ ownerId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="70" width="304" height="16" />
+                </mxCell>
+                <mxCell id="Cart-attr-3" parent="Cart" value="+ status: CartStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="86" width="304" height="16" />
+                </mxCell>
+                <mxCell id="Cart-attr-4" parent="Cart" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="102" width="304" height="16" />
+                </mxCell>
+                <mxCell id="Cart-attr-5" parent="Cart" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="118" width="304" height="16" />
+                </mxCell>
+                <mxCell id="Cart-method-0" parent="Cart" value="+ isActive(): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="304" height="16" />
+                </mxCell>
+                <mxCell id="Cart-method-1" parent="Cart" value="+ addItem(item: CartItem): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="159" width="304" height="16" />
+                </mxCell>
+                <mxCell id="Cart-method-2" parent="Cart" value="+ removeItem(itemId: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="175" width="304" height="16" />
+                </mxCell>
+                <mxCell id="Cart-method-3" parent="Cart" value="+ markCheckedOut(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="191" width="304" height="16" />
+                </mxCell>
+                <mxCell id="Cart-method-4" parent="Cart" value="+ calculateSubtotal(): string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="207" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem" parent="1" value="CartItem" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="472" y="32" width="326" height="342" />
+                </mxCell>
+                <mxCell id="CartItem-divider" parent="CartItem" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="282" width="326" height="1" />
+                </mxCell>
+                <mxCell id="CartItem-attr-0" parent="CartItem" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-1" parent="CartItem" value="+ cartId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="54" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-2" parent="CartItem" value="+ cart: Cart" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="70" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-3" parent="CartItem" value="+ productId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="86" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-4" parent="CartItem" value="+ variantId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="102" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-5" parent="CartItem" value="+ sellerShopId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="118" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-6" parent="CartItem" value="+ sku: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="134" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-7" parent="CartItem" value="+ productName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="150" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-8" parent="CartItem" value="+ variantName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="166" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-9" parent="CartItem" value="+ imageUrl: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="182" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-10" parent="CartItem" value="+ unitPrice: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="198" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-11" parent="CartItem" value="+ originalPrice: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="214" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-12" parent="CartItem" value="+ quantity: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="230" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-13" parent="CartItem" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="246" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-attr-14" parent="CartItem" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="262" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-method-0" parent="CartItem" value="+ increaseQuantity(amount: number): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="287" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-method-1" parent="CartItem" value="+ changeQuantity(quantity: number): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="303" width="304" height="16" />
+                </mxCell>
+                <mxCell id="CartItem-method-2" parent="CartItem" value="+ calculateLineTotal(): string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=13;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="319" width="304" height="16" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

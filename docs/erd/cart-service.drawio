@@ -1,0 +1,344 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+    <diagram id="cart-service" name="cart-service">
+        <mxGraphModel dx="1024" dy="466" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="1024" pageHeight="466" background="#ffffff">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="fk-cart_items-cart" parent="1" edge="1" value="" source="table-carts" target="table-cart_items" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=0;strokeColor=#475569;strokeWidth=1.4;dashed=1;dashPattern=5 4;startArrow=ERmandOne;endArrow=ERzeroToMany;startFill=0;endFill=0;startSize=10;endSize=10;exitX=1;exitY=0.22680;exitPerimeter=0;entryX=0;entryY=0.17112;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="table-carts" parent="1" value="carts" style="shape=table;childLayout=tableLayout;container=1;collapsible=0;fixedRows=1;resizeLast=1;rowLines=1;columnLines=0;align=left;spacingLeft=12;verticalAlign=middle;whiteSpace=wrap;html=0;recursiveResize=0;rounded=0;fontFamily=Consolas;fontSize=15;fontStyle=1;startSize=34;fillColor=#F9D69B;swimlaneFillColor=#FFFFFF;strokeColor=#B27534;strokeWidth=1.2;fontColor=#292019;" vertex="1">
+                    <mxGeometry x="35" y="34" width="410" height="194" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-id" parent="table-carts" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="34" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-id-key" parent="carts-id" value="PK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-id-name" parent="carts-id" value="id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-id-type" parent="carts-id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-owner_type" parent="table-carts" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="54" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-owner_type-key" parent="carts-owner_type" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-owner_type-name" parent="carts-owner_type" value="owner_type" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-owner_type-type" parent="carts-owner_type" value="varchar(20)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-owner_id" parent="table-carts" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="74" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-owner_id-key" parent="carts-owner_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-owner_id-name" parent="carts-owner_id" value="owner_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-owner_id-type" parent="carts-owner_id" value="varchar(255)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-status" parent="table-carts" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="94" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-status-key" parent="carts-status" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-status-name" parent="carts-status" value="status" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-status-type" parent="carts-status" value="varchar(20)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-created_at" parent="table-carts" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="114" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-created_at-key" parent="carts-created_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-created_at-name" parent="carts-created_at" value="created_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-created_at-type" parent="carts-created_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-updated_at" parent="table-carts" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="134" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-updated_at-key" parent="carts-updated_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-updated_at-name" parent="carts-updated_at" value="updated_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-updated_at-type" parent="carts-updated_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-constraint-0" parent="table-carts" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;top=0;left=0;right=0;bottom=0;fillColor=#FFF2D9;strokeColor=none;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="154" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-constraint-0-key" parent="carts-constraint-0" value="UK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=center;fontStyle=1;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-constraint-0-definition" parent="carts-constraint-0" value="owner_type, owner_id WHERE status = 'ACTIVE'" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="368" height="20" as="geometry" colspan="2" />
+                </mxCell>
+                <mxCell id="carts-constraint-1" parent="table-carts" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;top=0;left=0;right=0;bottom=0;fillColor=#FFF2D9;strokeColor=none;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="174" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-constraint-1-key" parent="carts-constraint-1" value="CK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=center;fontStyle=1;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="carts-constraint-1-definition" parent="carts-constraint-1" value="status IN ('ACTIVE', 'CHECKED_OUT', 'ABANDONED')" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="368" height="20" as="geometry" colspan="2" />
+                </mxCell>
+                <mxCell id="table-cart_items" parent="1" value="cart_items" style="shape=table;childLayout=tableLayout;container=1;collapsible=0;fixedRows=1;resizeLast=1;rowLines=1;columnLines=0;align=left;spacingLeft=12;verticalAlign=middle;whiteSpace=wrap;html=0;recursiveResize=0;rounded=0;fontFamily=Consolas;fontSize=15;fontStyle=1;startSize=34;fillColor=#FFE8C1;swimlaneFillColor=#FFFFFF;strokeColor=#D1A66A;strokeWidth=1.2;fontColor=#292019;" vertex="1">
+                    <mxGeometry x="557" y="34" width="410" height="374" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-id" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="34" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-id-key" parent="cart_items-id" value="PK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-id-name" parent="cart_items-id" value="id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-id-type" parent="cart_items-id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-cart_id" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="54" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-cart_id-key" parent="cart_items-cart_id" value="FK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#1D5387;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-cart_id-name" parent="cart_items-cart_id" value="cart_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-cart_id-type" parent="cart_items-cart_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-product_id" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="74" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-product_id-key" parent="cart_items-product_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-product_id-name" parent="cart_items-product_id" value="product_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-product_id-type" parent="cart_items-product_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-variant_id" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="94" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-variant_id-key" parent="cart_items-variant_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-variant_id-name" parent="cart_items-variant_id" value="variant_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-variant_id-type" parent="cart_items-variant_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-seller_shop_id" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="114" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-seller_shop_id-key" parent="cart_items-seller_shop_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-seller_shop_id-name" parent="cart_items-seller_shop_id" value="seller_shop_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-seller_shop_id-type" parent="cart_items-seller_shop_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-sku" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="134" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-sku-key" parent="cart_items-sku" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-sku-name" parent="cart_items-sku" value="sku" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-sku-type" parent="cart_items-sku" value="varchar(160)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-product_name" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="154" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-product_name-key" parent="cart_items-product_name" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-product_name-name" parent="cart_items-product_name" value="product_name" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-product_name-type" parent="cart_items-product_name" value="varchar(500)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-variant_name" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="174" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-variant_name-key" parent="cart_items-variant_name" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-variant_name-name" parent="cart_items-variant_name" value="variant_name" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-variant_name-type" parent="cart_items-variant_name" value="varchar(500)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-image_url" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="194" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-image_url-key" parent="cart_items-image_url" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-image_url-name" parent="cart_items-image_url" value="image_url" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-image_url-type" parent="cart_items-image_url" value="text" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-unit_price" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="214" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-unit_price-key" parent="cart_items-unit_price" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-unit_price-name" parent="cart_items-unit_price" value="unit_price" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-unit_price-type" parent="cart_items-unit_price" value="numeric(14,2)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-original_price" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="234" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-original_price-key" parent="cart_items-original_price" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-original_price-name" parent="cart_items-original_price" value="original_price" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-original_price-type" parent="cart_items-original_price" value="numeric(14,2)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-quantity" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="254" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-quantity-key" parent="cart_items-quantity" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-quantity-name" parent="cart_items-quantity" value="quantity" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-quantity-type" parent="cart_items-quantity" value="int" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-created_at" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="274" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-created_at-key" parent="cart_items-created_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-created_at-name" parent="cart_items-created_at" value="created_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-created_at-type" parent="cart_items-created_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-updated_at" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="294" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-updated_at-key" parent="cart_items-updated_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-updated_at-name" parent="cart_items-updated_at" value="updated_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-updated_at-type" parent="cart_items-updated_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-constraint-0" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;top=0;left=0;right=0;bottom=0;fillColor=#FFF2D9;strokeColor=none;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="314" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-constraint-0-key" parent="cart_items-constraint-0" value="UK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=center;fontStyle=1;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-constraint-0-definition" parent="cart_items-constraint-0" value="cart_id, variant_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="368" height="20" as="geometry" colspan="2" />
+                </mxCell>
+                <mxCell id="cart_items-constraint-1" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;top=0;left=0;right=0;bottom=0;fillColor=#FFF2D9;strokeColor=none;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="334" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-constraint-1-key" parent="cart_items-constraint-1" value="CK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=center;fontStyle=1;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-constraint-1-definition" parent="cart_items-constraint-1" value="unit_price &gt;= 0" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="368" height="20" as="geometry" colspan="2" />
+                </mxCell>
+                <mxCell id="cart_items-constraint-2" parent="table-cart_items" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;top=0;left=0;right=0;bottom=0;fillColor=#FFF2D9;strokeColor=none;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="354" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-constraint-2-key" parent="cart_items-constraint-2" value="CK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=center;fontStyle=1;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_items-constraint-2-definition" parent="cart_items-constraint-2" value="quantity &gt;= 1" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF2D9;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=12;fontColor=#714612;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="368" height="20" as="geometry" colspan="2" />
+                </mxCell>
+                <mxCell id="table-cart_checkout_cleanups" parent="1" value="cart_checkout_cleanups" style="shape=table;childLayout=tableLayout;container=1;collapsible=0;fixedRows=1;resizeLast=1;rowLines=1;columnLines=0;align=left;spacingLeft=12;verticalAlign=middle;whiteSpace=wrap;html=0;recursiveResize=0;rounded=0;fontFamily=Consolas;fontSize=15;fontStyle=1;startSize=34;fillColor=#FFE8C1;swimlaneFillColor=#FFFFFF;strokeColor=#D1A66A;strokeWidth=1.2;fontColor=#292019;" vertex="1">
+                    <mxGeometry x="35" y="283" width="410" height="94" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_checkout_cleanups-order_id" parent="table-cart_checkout_cleanups" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="34" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_checkout_cleanups-order_id-key" parent="cart_checkout_cleanups-order_id" value="PK" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_checkout_cleanups-order_id-name" parent="cart_checkout_cleanups-order_id" value="order_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_checkout_cleanups-order_id-type" parent="cart_checkout_cleanups-order_id" value="uuid" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_checkout_cleanups-owner_id" parent="table-cart_checkout_cleanups" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFFFFF;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="54" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_checkout_cleanups-owner_id-key" parent="cart_checkout_cleanups-owner_id" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_checkout_cleanups-owner_id-name" parent="cart_checkout_cleanups-owner_id" value="owner_id" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_checkout_cleanups-owner_id-type" parent="cart_checkout_cleanups-owner_id" value="varchar(255)" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFFFFF;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_checkout_cleanups-created_at" parent="table-cart_checkout_cleanups" value="" style="shape=tableRow;horizontal=0;startSize=0;swimlaneHead=0;swimlaneBody=0;collapsible=0;dropTarget=0;portConstraint=eastwest;top=0;left=0;right=0;bottom=0;fillColor=#FFF9EE;strokeColor=none;" vertex="1">
+                    <mxGeometry x="0" y="74" width="410" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_checkout_cleanups-created_at-key" parent="cart_checkout_cleanups-created_at" value="" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=center;fontStyle=1;fontColor=#80500E;" vertex="1" connectable="0">
+                    <mxGeometry x="0" y="0" width="42" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_checkout_cleanups-created_at-name" parent="cart_checkout_cleanups-created_at" value="created_at" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=4;fontColor=#202B3C;" vertex="1" connectable="0">
+                    <mxGeometry x="42" y="0" width="202" height="20" as="geometry" />
+                </mxCell>
+                <mxCell id="cart_checkout_cleanups-created_at-type" parent="cart_checkout_cleanups-created_at" value="timestamptz" style="shape=partialRectangle;top=0;left=0;right=0;bottom=0;strokeColor=none;fillColor=#FFF9EE;html=0;overflow=hidden;whiteSpace=none;fontFamily=Consolas;fontSize=13;verticalAlign=middle;spacing=0;align=left;spacingLeft=6;fontColor=#4B596A;" vertex="1" connectable="0">
+                    <mxGeometry x="244" y="0" width="166" height="20" as="geometry" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

@@ -1,0 +1,983 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+    <diagram id="seller-uml" name="Seller">
+        <mxGraphModel grid="0" page="0" pageScale="1" pageWidth="2086" pageHeight="1496" background="#FFFFFF" guides="1" connect="1">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="application-shop" parent="1" edge="1" source="SellerApplication" target="Shop" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontStyle=2;fontColor=#415971;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.02689486552567237;exitPerimeter=0;entryX=0.0;entryY=0.05527638190954774;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="application-shop--0.47" parent="application-shop" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.47" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="application-shop-0.53" parent="application-shop" value="0..1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.53" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="shop-compliance" parent="1" edge="1" source="Shop" target="ShopComplianceProfile" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontStyle=2;fontColor=#415971;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=1.0;exitY=0.05527638190954774;exitPerimeter=0;entryX=0.0;entryY=0.0514018691588785;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="shop-compliance--0.47" parent="shop-compliance" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.47" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="shop-compliance-0.53" parent="shop-compliance" value="0..1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.53" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="shop-change-request" parent="1" edge="1" source="Shop" target="ShopProfileChangeRequest" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontStyle=2;fontColor=#415971;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=1.0;exitY=0.5477386934673367;exitPerimeter=0;entryX=0.0;entryY=0.07430340557275542;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="821" y="250" />
+                            <mxPoint x="821" y="549" />
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="shop-change-request--0.91" parent="shop-change-request" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.91" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="shop-change-request-0.9" parent="shop-change-request" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.9" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="shop-follows" parent="1" edge="1" source="Shop" target="ShopFollow" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontStyle=2;fontColor=#415971;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="shop-follows--0.38" parent="shop-follows" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.38" relative="1" as="geometry">
+                        <mxPoint x="14" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="shop-follows-0.58" parent="shop-follows" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.58" relative="1" as="geometry">
+                        <mxPoint x="14" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="conversation-messages" parent="1" edge="1" source="SellerCopilotConversation" target="SellerCopilotMessage" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontStyle=2;fontColor=#415971;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=1.0;exitY=0.11330049261083744;exitPerimeter=0;entryX=0.0;entryY=0.04085257548845471;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="conversation-messages--0.47" parent="conversation-messages" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.47" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="conversation-messages-0.53" parent="conversation-messages" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.53" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="conversation-proposals" parent="1" edge="1" source="SellerCopilotConversation" target="SellerCopilotActionProposal" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontStyle=2;fontColor=#415971;labelBackgroundColor=#FFFFFF;startArrow=diamond;startFill=1;exitX=0.5;exitY=1.0;exitPerimeter=0;entryX=0.5;entryY=0.0;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="conversation-proposals--0.38" parent="conversation-proposals" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.38" relative="1" as="geometry">
+                        <mxPoint x="14" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="conversation-proposals-0.58" parent="conversation-proposals" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.58" relative="1" as="geometry">
+                        <mxPoint x="14" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="domain-documents" parent="1" edge="1" source="SellerKnowledgeDomain" target="SellerKnowledgeDocument" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontStyle=2;fontColor=#415971;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.09274193548387097;exitPerimeter=0;entryX=0.0;entryY=0.07849829351535836;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="domain-documents--0.47" parent="domain-documents" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.47" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="domain-documents-0.53" parent="domain-documents" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.53" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="document-revisions" parent="1" edge="1" source="SellerKnowledgeDocument" target="SellerKnowledgeRevision" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontStyle=2;fontColor=#415971;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.07849829351535836;exitPerimeter=0;entryX=0.0;entryY=0.07120743034055728;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="document-revisions--0.47" parent="document-revisions" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.47" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="document-revisions-0.53" parent="document-revisions" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.53" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="published-revision" parent="1" edge="1" source="SellerKnowledgeRevision" target="SellerKnowledgeDocument" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontStyle=2;fontColor=#415971;labelBackgroundColor=#FFFFFF;exitX=0.2914285714285714;exitY=0.0;exitPerimeter=0;entryX=0.7257142857142858;entryY=0.0;entryPerimeter=0;" value="Bản đã xuất bản">
+                    <mxGeometry relative="1" as="geometry">
+                        <Array as="points">
+                            <mxPoint x="970" y="901" />
+                            <mxPoint x="704" y="901" />
+                        </Array>
+                        <mxPoint x="0" y="-12" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="published-revision--0.9" parent="published-revision" value="0..1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.9" relative="1" as="geometry">
+                        <mxPoint x="15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="published-revision-0.9" parent="published-revision" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.9" relative="1" as="geometry">
+                        <mxPoint x="-15" y="0" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="revision-publish-jobs" parent="1" edge="1" source="SellerKnowledgeRevision" target="SellerKnowledgePublishJob" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;startSize=13;endArrow=none;fontFamily=Segoe UI;fontSize=13;fontStyle=2;fontColor=#415971;labelBackgroundColor=#FFFFFF;exitX=1.0;exitY=0.9164086687306502;exitPerimeter=0;entryX=0.0;entryY=0.09871244635193133;entryPerimeter=0;" value="">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="revision-publish-jobs--0.47" parent="revision-publish-jobs" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.47" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="revision-publish-jobs-0.53" parent="revision-publish-jobs" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.53" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="SellerApplication" parent="1" value="SellerApplication" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="32" y="32" width="350" height="818" />
+                </mxCell>
+                <mxCell id="SellerApplication-divider" parent="SellerApplication" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="746" width="350" height="1" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-0" parent="SellerApplication" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-1" parent="SellerApplication" value="+ userId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-2" parent="SellerApplication" value="+ userEmail: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-3" parent="SellerApplication" value="+ status: SellerApplicationStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-4" parent="SellerApplication" value="+ shopName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-5" parent="SellerApplication" value="+ shopSlug: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-6" parent="SellerApplication" value="+ mainCategoryId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-7" parent="SellerApplication" value="+ businessModel: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-8" parent="SellerApplication" value="+ shopDescription: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-9" parent="SellerApplication" value="+ logoUrl: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-10" parent="SellerApplication" value="+ profileType: SellerProfileType" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-11" parent="SellerApplication" value="+ legalName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-12" parent="SellerApplication" value="+ citizenId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-13" parent="SellerApplication" value="+ taxCode: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-14" parent="SellerApplication" value="+ representativeName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-15" parent="SellerApplication" value="+ representativeRole: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-16" parent="SellerApplication" value="+ contactPhone: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-17" parent="SellerApplication" value="+ contactEmail: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-18" parent="SellerApplication" value="+ verificationDocuments: Record&lt;string,&#10;  unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="328" height="30" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-19" parent="SellerApplication" value="+ pickupContactName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="338" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-20" parent="SellerApplication" value="+ pickupPhone: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="353" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-21" parent="SellerApplication" value="+ pickupGhnProvinceId: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="368" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-22" parent="SellerApplication" value="+ pickupGhnProvinceName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="383" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-23" parent="SellerApplication" value="+ pickupGhnDistrictId: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="398" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-24" parent="SellerApplication" value="+ pickupGhnDistrictName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="413" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-25" parent="SellerApplication" value="+ pickupGhnWardCode: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="428" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-26" parent="SellerApplication" value="+ pickupGhnWardName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="443" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-27" parent="SellerApplication" value="+ pickupAddressLine: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="458" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-28" parent="SellerApplication" value="+ bankCode: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="473" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-29" parent="SellerApplication" value="+ bankName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="488" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-30" parent="SellerApplication" value="+ bankAccountNumber: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="503" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-31" parent="SellerApplication" value="+ bankAccountHolderName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="518" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-32" parent="SellerApplication" value="+ bankAccountType: PayoutAccountType" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="533" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-33" parent="SellerApplication" value="+ bankBranch: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="548" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-34" parent="SellerApplication" value="+ submittedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="563" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-35" parent="SellerApplication" value="+ reviewedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="578" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-36" parent="SellerApplication" value="+ reviewNote: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="593" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-37" parent="SellerApplication" value="+ correctionTargets:&#10;  SellerApplicationCorrectionTarget[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="608" width="328" height="30" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-38" parent="SellerApplication" value="+ correctionSnapshotHashes: Partial&lt;&#10;  Record&lt;SellerApplicationCorrectionTarget,&#10;  string&gt; &gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="638" width="328" height="45" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-39" parent="SellerApplication" value="+ submissionRevision: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="683" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-40" parent="SellerApplication" value="+ metadata: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="698" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-41" parent="SellerApplication" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="713" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-attr-42" parent="SellerApplication" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="728" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-method-0" parent="SellerApplication" value="+ saveDraft(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="751" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-method-1" parent="SellerApplication" value="+ submit(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="766" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-method-2" parent="SellerApplication" value="+ approve(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="781" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerApplication-method-3" parent="SellerApplication" value="+ reject(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="796" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop" parent="1" value="Shop" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="450" y="32" width="350" height="398" />
+                </mxCell>
+                <mxCell id="Shop-divider" parent="Shop" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="326" width="350" height="1" />
+                </mxCell>
+                <mxCell id="Shop-attr-0" parent="Shop" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-1" parent="Shop" value="+ ownerUserId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-2" parent="Shop" value="+ sellerApplicationId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-3" parent="Shop" value="+ sellerApplication: SellerApplication" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-4" parent="Shop" value="+ name: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-5" parent="Shop" value="+ slug: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-6" parent="Shop" value="+ logoUrl: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-7" parent="Shop" value="+ description: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-8" parent="Shop" value="+ mainCategoryId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-9" parent="Shop" value="+ businessModel: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-10" parent="Shop" value="+ contactEmail: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-11" parent="Shop" value="+ contactPhone: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-12" parent="Shop" value="+ status: ShopStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-13" parent="Shop" value="+ financeLocked: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-14" parent="Shop" value="+ followerCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-15" parent="Shop" value="+ followingCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-16" parent="Shop" value="+ verifiedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-17" parent="Shop" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-attr-18" parent="Shop" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-method-0" parent="Shop" value="+ updateProfile(dto: UpdateShopProfileDto):&#10;  void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="331" width="328" height="30" />
+                </mxCell>
+                <mxCell id="Shop-method-1" parent="Shop" value="+ suspendForFinance(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="361" width="328" height="15" />
+                </mxCell>
+                <mxCell id="Shop-method-2" parent="Shop" value="+ releaseFinanceLock(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="376" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile" parent="1" value="ShopComplianceProfile" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="868" y="32" width="350" height="428" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-divider" parent="ShopComplianceProfile" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="386" width="350" height="1" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-0" parent="ShopComplianceProfile" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-1" parent="ShopComplianceProfile" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-2" parent="ShopComplianceProfile" value="+ shop: Shop" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-3" parent="ShopComplianceProfile" value="+ profileType: SellerProfileType" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-4" parent="ShopComplianceProfile" value="+ legalName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-5" parent="ShopComplianceProfile" value="+ citizenId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-6" parent="ShopComplianceProfile" value="+ taxCode: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-7" parent="ShopComplianceProfile" value="+ representativeName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-8" parent="ShopComplianceProfile" value="+ representativeRole: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-9" parent="ShopComplianceProfile" value="+ legalContactEmail: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-10" parent="ShopComplianceProfile" value="+ legalContactPhone: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-11" parent="ShopComplianceProfile" value="+ verificationDocuments: Record&lt;string,&#10;  unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="328" height="30" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-12" parent="ShopComplianceProfile" value="+ bankCode: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-13" parent="ShopComplianceProfile" value="+ bankName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-14" parent="ShopComplianceProfile" value="+ bankAccountNumber: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-15" parent="ShopComplianceProfile" value="+ bankAccountHolderName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-16" parent="ShopComplianceProfile" value="+ bankAccountType: PayoutAccountType" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-17" parent="ShopComplianceProfile" value="+ bankBranch: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-18" parent="ShopComplianceProfile" value="+ version: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="323" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-19" parent="ShopComplianceProfile" value="+ verifiedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="338" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-20" parent="ShopComplianceProfile" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="353" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-attr-21" parent="ShopComplianceProfile" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="368" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-method-0" parent="ShopComplianceProfile" value="+ incrementVersion(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="391" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopComplianceProfile-method-1" parent="ShopComplianceProfile" value="+ markVerified(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="406" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress" parent="1" value="ShopPickupAddress" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1286" y="32" width="350" height="293" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-divider" parent="ShopPickupAddress" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="251" width="350" height="1" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-0" parent="ShopPickupAddress" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-1" parent="ShopPickupAddress" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-2" parent="ShopPickupAddress" value="+ contactName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-3" parent="ShopPickupAddress" value="+ phone: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-4" parent="ShopPickupAddress" value="+ ghnProvinceId: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-5" parent="ShopPickupAddress" value="+ ghnProvinceName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-6" parent="ShopPickupAddress" value="+ ghnDistrictId: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-7" parent="ShopPickupAddress" value="+ ghnDistrictName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-8" parent="ShopPickupAddress" value="+ ghnWardCode: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-9" parent="ShopPickupAddress" value="+ ghnWardName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-10" parent="ShopPickupAddress" value="+ addressLine: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-11" parent="ShopPickupAddress" value="+ isDefault: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-12" parent="ShopPickupAddress" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-attr-13" parent="ShopPickupAddress" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-method-0" parent="ShopPickupAddress" value="+ update(dto: SavePickupAddressDto): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="256" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopPickupAddress-method-1" parent="ShopPickupAddress" value="+ markDefault(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="271" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopShippingSettings" parent="1" value="ShopShippingSettings" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1704" y="32" width="350" height="233" />
+                </mxCell>
+                <mxCell id="ShopShippingSettings-divider" parent="ShopShippingSettings" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="161" width="350" height="1" />
+                </mxCell>
+                <mxCell id="ShopShippingSettings-attr-0" parent="ShopShippingSettings" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopShippingSettings-attr-1" parent="ShopShippingSettings" value="+ defaultPickupAddressId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopShippingSettings-attr-2" parent="ShopShippingSettings" value="+ onboardingAddressSynced: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopShippingSettings-attr-3" parent="ShopShippingSettings" value="+ preparationTimeHours: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopShippingSettings-attr-4" parent="ShopShippingSettings" value="+ pickupWindowStart: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopShippingSettings-attr-5" parent="ShopShippingSettings" value="+ pickupWindowEnd: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopShippingSettings-attr-6" parent="ShopShippingSettings" value="+ enabled: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopShippingSettings-attr-7" parent="ShopShippingSettings" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopShippingSettings-method-0" parent="ShopShippingSettings" value="+ update(dto: UpdateShopShippingSettingsDto):&#10;  void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="166" width="328" height="30" />
+                </mxCell>
+                <mxCell id="ShopShippingSettings-method-1" parent="ShopShippingSettings" value="+ setDefaultPickupAddress(addressId: string |&#10;  null): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="196" width="328" height="30" />
+                </mxCell>
+                <mxCell id="ShopFollow" parent="1" value="ShopFollow" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="450" y="495" width="350" height="143" />
+                </mxCell>
+                <mxCell id="ShopFollow-divider" parent="ShopFollow" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="116" width="350" height="1" />
+                </mxCell>
+                <mxCell id="ShopFollow-attr-0" parent="ShopFollow" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopFollow-attr-1" parent="ShopFollow" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopFollow-attr-2" parent="ShopFollow" value="+ followerUserId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopFollow-attr-3" parent="ShopFollow" value="+ shop: Shop" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopFollow-attr-4" parent="ShopFollow" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopFollow-method-0" parent="ShopFollow" value="+ matchesFollower(userId: string): boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="121" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest" parent="1" value="ShopProfileChangeRequest" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="868" y="525" width="350" height="323" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-divider" parent="ShopProfileChangeRequest" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="281" width="350" height="1" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-0" parent="ShopProfileChangeRequest" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-1" parent="ShopProfileChangeRequest" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-2" parent="ShopProfileChangeRequest" value="+ shop: Shop" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-3" parent="ShopProfileChangeRequest" value="+ requesterUserId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-4" parent="ShopProfileChangeRequest" value="+ sections: ShopProfileChangeSection[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-5" parent="ShopProfileChangeRequest" value="+ currentSnapshot: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-6" parent="ShopProfileChangeRequest" value="+ requestedChanges: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-7" parent="ShopProfileChangeRequest" value="+ baseComplianceVersion: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-8" parent="ShopProfileChangeRequest" value="+ requestNote: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-9" parent="ShopProfileChangeRequest" value="+ status: ShopProfileChangeRequestStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-10" parent="ShopProfileChangeRequest" value="+ reviewedBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-11" parent="ShopProfileChangeRequest" value="+ reviewNote: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-12" parent="ShopProfileChangeRequest" value="+ submittedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-13" parent="ShopProfileChangeRequest" value="+ reviewedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-14" parent="ShopProfileChangeRequest" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-attr-15" parent="ShopProfileChangeRequest" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-method-0" parent="ShopProfileChangeRequest" value="+ approve(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="286" width="328" height="15" />
+                </mxCell>
+                <mxCell id="ShopProfileChangeRequest-method-1" parent="ShopProfileChangeRequest" value="+ reject(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="301" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotConversation" parent="1" value="SellerCopilotConversation" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="1286" y="387" width="350" height="203" />
+                </mxCell>
+                <mxCell id="SellerCopilotConversation-divider" parent="SellerCopilotConversation" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="161" width="350" height="1" />
+                </mxCell>
+                <mxCell id="SellerCopilotConversation-attr-0" parent="SellerCopilotConversation" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotConversation-attr-1" parent="SellerCopilotConversation" value="+ ownerUserId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotConversation-attr-2" parent="SellerCopilotConversation" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotConversation-attr-3" parent="SellerCopilotConversation" value="+ title: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotConversation-attr-4" parent="SellerCopilotConversation" value="+ isPinned: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotConversation-attr-5" parent="SellerCopilotConversation" value="+ pinnedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotConversation-attr-6" parent="SellerCopilotConversation" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotConversation-attr-7" parent="SellerCopilotConversation" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotConversation-method-0" parent="SellerCopilotConversation" value="+ rename(title: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="166" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotConversation-method-1" parent="SellerCopilotConversation" value="+ setPinned(pinned: boolean): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="181" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotMessage" parent="1" value="SellerCopilotMessage" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1704" y="387" width="350" height="563" />
+                </mxCell>
+                <mxCell id="SellerCopilotMessage-divider" parent="SellerCopilotMessage" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="506" width="350" height="1" />
+                </mxCell>
+                <mxCell id="SellerCopilotMessage-attr-0" parent="SellerCopilotMessage" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotMessage-attr-1" parent="SellerCopilotMessage" value="+ conversationId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotMessage-attr-2" parent="SellerCopilotMessage" value="+ role: 'user' | 'assistant' | 'system'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotMessage-attr-3" parent="SellerCopilotMessage" value="+ content: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotMessage-attr-4" parent="SellerCopilotMessage" value="+ metadata: { citations?:&#10;  SellerKnowledgeCitation[]; incomplete?:&#10;  boolean; answerStatus?:&#10;  SellerCopilotAnswerStatus;&#10;  answerStatusReason?:&#10;  SellerCopilotAnswerStatusReason;&#10;  dataSources?: Array&lt;{ kind: 'shop_data' |&#10;  'live_data' | 'seller_profile'; label:&#10;  string; }&gt;; interactionMode?: 'chat' |&#10;  'shop_data' | 'knowledge' | 'agent';&#10;  modeSessionId?: string; timelineEvent?:&#10;  'mode_changed'; actionProposal?: {&#10;  proposalId: string; batchId?: string |&#10;  null; payload:&#10;  SellerCopilotActionProposalPayload;&#10;  expiresAt: string; status?: 'pending' |&#10;  'processing' | 'completed' | 'failed' |&#10;  'cancelled'; result?: Record&lt;string,&#10;  unknown&gt;; }; actionProposals?: Array&lt;{&#10;  proposalId: string; batchId: string;&#10;  payload:&#10;  SellerCopilotActionProposalPayload;&#10;  expiresAt: string; status?: 'pending' |&#10;  'processing' | 'completed' | 'failed' |&#10;  'cancelled'; result?: Record&lt;string,&#10;  unknown&gt;; }&gt;; } | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="390" />
+                </mxCell>
+                <mxCell id="SellerCopilotMessage-attr-5" parent="SellerCopilotMessage" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="488" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotMessage-method-0" parent="SellerCopilotMessage" value="+ updateProposalStatus(proposalId: string,&#10;  status: 'processing' | 'completed' |&#10;  'failed' | 'cancelled'): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="511" width="328" height="45" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal" parent="1" value="SellerCopilotActionProposal" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1286" y="646" width="350" height="293" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-divider" parent="SellerCopilotActionProposal" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="221" width="350" height="1" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-attr-0" parent="SellerCopilotActionProposal" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-attr-1" parent="SellerCopilotActionProposal" value="+ conversationId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-attr-2" parent="SellerCopilotActionProposal" value="+ ownerUserId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-attr-3" parent="SellerCopilotActionProposal" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-attr-4" parent="SellerCopilotActionProposal" value="+ batchId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-attr-5" parent="SellerCopilotActionProposal" value="+ status: 'pending' | 'processing' |&#10;  'completed' | 'failed' | 'cancelled'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="30" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-attr-6" parent="SellerCopilotActionProposal" value="+ payload: SellerCopilotActionProposalPayload" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-attr-7" parent="SellerCopilotActionProposal" value="+ expiresAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-attr-8" parent="SellerCopilotActionProposal" value="+ result: Record&lt;string, unknown&gt; | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-attr-9" parent="SellerCopilotActionProposal" value="+ completedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-attr-10" parent="SellerCopilotActionProposal" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-method-0" parent="SellerCopilotActionProposal" value="+ beginProcessing(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="226" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-method-1" parent="SellerCopilotActionProposal" value="+ cancel(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="241" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotActionProposal-method-2" parent="SellerCopilotActionProposal" value="+ complete(status: 'completed' | 'failed',&#10;  result: Record&lt;string, unknown&gt;): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="256" width="328" height="30" />
+                </mxCell>
+                <mxCell id="SellerCopilotFeedback" parent="1" value="SellerCopilotFeedback" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1286" y="984" width="350" height="188" />
+                </mxCell>
+                <mxCell id="SellerCopilotFeedback-divider" parent="SellerCopilotFeedback" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="146" width="350" height="1" />
+                </mxCell>
+                <mxCell id="SellerCopilotFeedback-attr-0" parent="SellerCopilotFeedback" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotFeedback-attr-1" parent="SellerCopilotFeedback" value="+ messageId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotFeedback-attr-2" parent="SellerCopilotFeedback" value="+ ownerUserId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotFeedback-attr-3" parent="SellerCopilotFeedback" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotFeedback-attr-4" parent="SellerCopilotFeedback" value="+ rating: 'up' | 'down'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotFeedback-attr-5" parent="SellerCopilotFeedback" value="+ reason: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotFeedback-attr-6" parent="SellerCopilotFeedback" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerCopilotFeedback-method-0" parent="SellerCopilotFeedback" value="+ record(rating: 'up' | 'down', reason:&#10;  string | null): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="151" width="328" height="30" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain" parent="1" value="SellerKnowledgeDomain" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="32" y="948" width="350" height="248" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-divider" parent="SellerKnowledgeDomain" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="206" width="350" height="1" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-attr-0" parent="SellerKnowledgeDomain" value="+ code: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-attr-1" parent="SellerKnowledgeDomain" value="+ label: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-attr-2" parent="SellerKnowledgeDomain" value="+ description: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-attr-3" parent="SellerKnowledgeDomain" value="+ examples: string[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-attr-4" parent="SellerKnowledgeDomain" value="+ kind: 'knowledge' | 'live-data' | 'profile'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-attr-5" parent="SellerKnowledgeDomain" value="+ implementationKey: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-attr-6" parent="SellerKnowledgeDomain" value="+ status: SellerKnowledgeDomainStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-attr-7" parent="SellerKnowledgeDomain" value="+ createdBy: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-attr-8" parent="SellerKnowledgeDomain" value="+ updatedBy: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-attr-9" parent="SellerKnowledgeDomain" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-attr-10" parent="SellerKnowledgeDomain" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDomain-method-0" parent="SellerKnowledgeDomain" value="+ setStatus(status: 'ACTIVE' | 'ARCHIVED'):&#10;  void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="211" width="328" height="30" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument" parent="1" value="SellerKnowledgeDocument" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="450" y="948" width="350" height="293" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-divider" parent="SellerKnowledgeDocument" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="236" width="350" height="1" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-0" parent="SellerKnowledgeDocument" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-1" parent="SellerKnowledgeDocument" value="+ slug: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-2" parent="SellerKnowledgeDocument" value="+ title: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-3" parent="SellerKnowledgeDocument" value="+ domainCode: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-4" parent="SellerKnowledgeDocument" value="+ language: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-5" parent="SellerKnowledgeDocument" value="+ status: SellerKnowledgeDocumentStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-6" parent="SellerKnowledgeDocument" value="+ effectiveFrom: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-7" parent="SellerKnowledgeDocument" value="+ effectiveTo: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-8" parent="SellerKnowledgeDocument" value="+ publishedRevisionId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-9" parent="SellerKnowledgeDocument" value="+ createdBy: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-10" parent="SellerKnowledgeDocument" value="+ updatedBy: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-11" parent="SellerKnowledgeDocument" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-attr-12" parent="SellerKnowledgeDocument" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-method-0" parent="SellerKnowledgeDocument" value="+ archive(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="241" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-method-1" parent="SellerKnowledgeDocument" value="+ restore(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="256" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeDocument-method-2" parent="SellerKnowledgeDocument" value="+ publishRevision(revisionId: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="271" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision" parent="1" value="SellerKnowledgeRevision" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="868" y="948" width="350" height="323" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-divider" parent="SellerKnowledgeRevision" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="266" width="350" height="1" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-attr-0" parent="SellerKnowledgeRevision" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-attr-1" parent="SellerKnowledgeRevision" value="+ documentId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-attr-2" parent="SellerKnowledgeRevision" value="+ revisionNumber: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-attr-3" parent="SellerKnowledgeRevision" value="+ sourceObjectKey: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-attr-4" parent="SellerKnowledgeRevision" value="+ contentHash: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-attr-5" parent="SellerKnowledgeRevision" value="+ contentSize: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-attr-6" parent="SellerKnowledgeRevision" value="+ documentMetadata: { slug: string; title:&#10;  string; domainCode: string; language:&#10;  string; effectiveFrom: string | null;&#10;  effectiveTo: string | null; }" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="60" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-attr-7" parent="SellerKnowledgeRevision" value="+ status: SellerKnowledgeRevisionStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-attr-8" parent="SellerKnowledgeRevision" value="+ validationReport: Record&lt;string, unknown&gt; |&#10;  null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="328" height="30" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-attr-9" parent="SellerKnowledgeRevision" value="+ createdBy: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-attr-10" parent="SellerKnowledgeRevision" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-method-0" parent="SellerKnowledgeRevision" value="+ markValidated(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="271" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-method-1" parent="SellerKnowledgeRevision" value="+ markPublished(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="286" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeRevision-method-2" parent="SellerKnowledgeRevision" value="+ markSuperseded(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="301" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob" parent="1" value="SellerKnowledgePublishJob" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1286" y="1221" width="350" height="233" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-divider" parent="SellerKnowledgePublishJob" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="176" width="350" height="1" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-attr-0" parent="SellerKnowledgePublishJob" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-attr-1" parent="SellerKnowledgePublishJob" value="+ revisionId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-attr-2" parent="SellerKnowledgePublishJob" value="+ status: SellerKnowledgePublishJobStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-attr-3" parent="SellerKnowledgePublishJob" value="+ attempts: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-attr-4" parent="SellerKnowledgePublishJob" value="+ lastError: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-attr-5" parent="SellerKnowledgePublishJob" value="+ requestedBy: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-attr-6" parent="SellerKnowledgePublishJob" value="+ leaseUntil: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-attr-7" parent="SellerKnowledgePublishJob" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-attr-8" parent="SellerKnowledgePublishJob" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-method-0" parent="SellerKnowledgePublishJob" value="+ start(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="181" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-method-1" parent="SellerKnowledgePublishJob" value="+ succeed(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="196" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgePublishJob-method-2" parent="SellerKnowledgePublishJob" value="+ fail(error: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="211" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeAuditEvent" parent="1" value="SellerKnowledgeAuditEvent" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1704" y="1221" width="350" height="203" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeAuditEvent-divider" parent="SellerKnowledgeAuditEvent" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="161" width="350" height="1" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeAuditEvent-attr-0" parent="SellerKnowledgeAuditEvent" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeAuditEvent-attr-1" parent="SellerKnowledgeAuditEvent" value="+ actorId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeAuditEvent-attr-2" parent="SellerKnowledgeAuditEvent" value="+ action: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeAuditEvent-attr-3" parent="SellerKnowledgeAuditEvent" value="+ entityType: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeAuditEvent-attr-4" parent="SellerKnowledgeAuditEvent" value="+ entityId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeAuditEvent-attr-5" parent="SellerKnowledgeAuditEvent" value="+ revisionId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeAuditEvent-attr-6" parent="SellerKnowledgeAuditEvent" value="+ details: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeAuditEvent-attr-7" parent="SellerKnowledgeAuditEvent" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="328" height="15" />
+                </mxCell>
+                <mxCell id="SellerKnowledgeAuditEvent-method-0" parent="SellerKnowledgeAuditEvent" value="+ record(action: string, entityId: string):&#10;  void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="166" width="328" height="30" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

@@ -1,0 +1,277 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+    <diagram id="ai-uml" name="AI">
+        <mxGraphModel grid="0" page="0" pageScale="1" pageWidth="1584" pageHeight="935" background="#FFFFFF" guides="1" connect="1">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="ImageOptimizationJobRecord-batch_id" parent="1" edge="1" source="ImageOptimizationBatchRecord" target="ImageOptimizationJobRecord" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;endArrow=none;startArrow=diamond;startFill=1;startSize=13;exitX=1;exitY=0.14556962025316456;exitPerimeter=0;entryX=0;entryY=0.026651216685979143;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-batch_id--0.48" parent="ImageOptimizationJobRecord-batch_id" value="0..1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.48" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-batch_id-0.56" parent="ImageOptimizationJobRecord-batch_id" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.56" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-job_id" parent="1" edge="1" source="ImageOptimizationJobRecord" target="ImageOptimizationOutputRecord" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;endArrow=none;startArrow=diamond;startFill=1;startSize=13;exitX=1;exitY=0.026651216685979143;exitPerimeter=0;entryX=0;entryY=0.11330049261083744;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-job_id--0.48" parent="ImageOptimizationOutputRecord-job_id" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.48" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-job_id-0.56" parent="ImageOptimizationOutputRecord-job_id" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.56" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="ImageOptimizationBatchRecord" parent="1" value="ImageOptimizationBatchRecord" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="32" y="34" width="363" height="158" />
+                </mxCell>
+                <mxCell id="ImageOptimizationBatchRecord-divider" parent="ImageOptimizationBatchRecord" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="116" width="363" height="1" />
+                </mxCell>
+                <mxCell id="ImageOptimizationBatchRecord-attr-0" parent="ImageOptimizationBatchRecord" value="+ batch_id: UUID" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="37" width="341" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationBatchRecord-attr-1" parent="ImageOptimizationBatchRecord" value="+ seller_owner_id: UUID" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="52" width="341" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationBatchRecord-attr-2" parent="ImageOptimizationBatchRecord" value="+ idempotency_key: str" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="67" width="341" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationBatchRecord-attr-3" parent="ImageOptimizationBatchRecord" value="+ request_hash: str" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="82" width="341" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationBatchRecord-attr-4" parent="ImageOptimizationBatchRecord" value="+ created_at: datetime" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="97" width="341" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationBatchRecord-method-0" parent="ImageOptimizationBatchRecord" value="+ create(seller_owner_id: UUID, idempotency_key:&#10;  str, request_hash: str): ImageOptimizationBatch" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="121" width="341" height="30" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord" parent="1" value="ImageOptimizationJobRecord" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="502" y="34" width="526" height="863" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-divider" parent="ImageOptimizationJobRecord" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="506" width="526" height="1" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-0" parent="ImageOptimizationJobRecord" value="+ job_id: UUID" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="37" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-1" parent="ImageOptimizationJobRecord" value="+ batch_id: UUID | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="52" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-2" parent="ImageOptimizationJobRecord" value="+ seller_owner_id: UUID" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="67" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-3" parent="ImageOptimizationJobRecord" value="+ product_id: UUID" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="82" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-4" parent="ImageOptimizationJobRecord" value="+ source_asset_ids: list[str]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="97" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-5" parent="ImageOptimizationJobRecord" value="+ requested_modes: list[str]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="112" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-6" parent="ImageOptimizationJobRecord" value="+ generation_profile: str" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="127" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-7" parent="ImageOptimizationJobRecord" value="+ starts_impact_session: bool" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="142" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-8" parent="ImageOptimizationJobRecord" value="+ selected_output_asset_ids: list[str]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="157" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-9" parent="ImageOptimizationJobRecord" value="+ generated_asset_ids: list[str]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="172" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-10" parent="ImageOptimizationJobRecord" value="+ generated_assets: list[dict[str, str | None]]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="187" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-11" parent="ImageOptimizationJobRecord" value="+ status: str" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="202" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-12" parent="ImageOptimizationJobRecord" value="+ idempotency_key: str" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="217" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-13" parent="ImageOptimizationJobRecord" value="+ request_hash: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="232" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-14" parent="ImageOptimizationJobRecord" value="+ provider: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="247" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-15" parent="ImageOptimizationJobRecord" value="+ model: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="262" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-16" parent="ImageOptimizationJobRecord" value="+ prompt_version: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="277" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-17" parent="ImageOptimizationJobRecord" value="+ attempt: int" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="292" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-18" parent="ImageOptimizationJobRecord" value="+ version: int" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="307" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-19" parent="ImageOptimizationJobRecord" value="+ lease_owner: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="322" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-20" parent="ImageOptimizationJobRecord" value="+ lease_expires_at: datetime | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="337" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-21" parent="ImageOptimizationJobRecord" value="+ failure_code: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="352" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-22" parent="ImageOptimizationJobRecord" value="+ expected_product_updated_at: datetime | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="367" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-23" parent="ImageOptimizationJobRecord" value="+ background_preset: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="382" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-24" parent="ImageOptimizationJobRecord" value="+ background_description_ciphertext: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="397" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-25" parent="ImageOptimizationJobRecord" value="+ background_description_hash: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="412" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-26" parent="ImageOptimizationJobRecord" value="+ processing_stage: str" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="427" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-27" parent="ImageOptimizationJobRecord" value="+ created_at: datetime" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="442" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-28" parent="ImageOptimizationJobRecord" value="+ started_at: datetime | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="457" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-29" parent="ImageOptimizationJobRecord" value="+ completed_at: datetime | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="472" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-attr-30" parent="ImageOptimizationJobRecord" value="+ retention_expires_at: datetime | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="487" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-method-0" parent="ImageOptimizationJobRecord" value="+ create(seller_owner_id: UUID, product_id: UUID, source_asset_ids:&#10;  tuple[UUID, ...], requested_modes: tuple[ImageOptimizationMode, ...],&#10;  idempotency_key: str, expected_product_updated_at: datetime | None,&#10;  batch_id: UUID | None = None, request_hash: str | None = None,&#10;  background_preset: LifestyleBackgroundPreset | None = None,&#10;  background_description_ciphertext: str | None = None,&#10;  background_description_hash: str | None = None, generation_profile:&#10;  ImageGenerationProfile = ImageGenerationProfile.PREVIEW):&#10;  ImageOptimizationJob" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="511" width="504" height="135" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-method-1" parent="ImageOptimizationJobRecord" value="+ request_finalization(asset_ids: tuple[UUID, ...]): ImageOptimizationJob" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="646" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-method-2" parent="ImageOptimizationJobRecord" value="+ mark_impact_session_boundary(starts_impact_session: bool):&#10;  ImageOptimizationJob" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="661" width="504" height="30" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-method-3" parent="ImageOptimizationJobRecord" value="+ with_processing_stage(processing_stage:&#10;  ImageOptimizationProcessingStage): ImageOptimizationJob" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="691" width="504" height="30" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-method-4" parent="ImageOptimizationJobRecord" value="+ transition(next_status: ImageOptimizationStatus): ImageOptimizationJob" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="721" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-method-5" parent="ImageOptimizationJobRecord" value="+ claim(worker_id: str, lease_seconds: int, now: datetime | None = None):&#10;  ImageOptimizationJob" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="736" width="504" height="30" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-method-6" parent="ImageOptimizationJobRecord" value="+ with_outputs(assets: tuple[GeneratedAsset, ...], provider: str, model:&#10;  str | None, prompt_version: str | None, retention_days: int):&#10;  ImageOptimizationJob" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="766" width="504" height="45" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-method-7" parent="ImageOptimizationJobRecord" value="+ select_outputs(asset_ids: tuple[UUID, ...]): tuple[GeneratedAsset, ...]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="811" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-method-8" parent="ImageOptimizationJobRecord" value="+ with_failure(failure_code: str): ImageOptimizationJob" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="826" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationJobRecord-method-9" parent="ImageOptimizationJobRecord" value="+ release_lease(): ImageOptimizationJob" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="841" width="504" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord" parent="1" value="ImageOptimizationOutputRecord" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1135" y="34" width="417" height="203" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-divider" parent="ImageOptimizationOutputRecord" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="176" width="417" height="1" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-attr-0" parent="ImageOptimizationOutputRecord" value="+ output_id: UUID" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="37" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-attr-1" parent="ImageOptimizationOutputRecord" value="+ job_id: UUID" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="52" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-attr-2" parent="ImageOptimizationOutputRecord" value="+ source_asset_id: UUID" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="67" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-attr-3" parent="ImageOptimizationOutputRecord" value="+ asset_id: UUID" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="82" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-attr-4" parent="ImageOptimizationOutputRecord" value="+ mode: str" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="97" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-attr-5" parent="ImageOptimizationOutputRecord" value="+ provider: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="112" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-attr-6" parent="ImageOptimizationOutputRecord" value="+ model: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="127" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-attr-7" parent="ImageOptimizationOutputRecord" value="+ prompt_version: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="142" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-attr-8" parent="ImageOptimizationOutputRecord" value="+ created_at: datetime" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="157" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutputRecord-method-0" parent="ImageOptimizationOutputRecord" value="+ to_generated_asset(): GeneratedAsset" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="181" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord" parent="1" value="ImageOptimizationOutboxRecord" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1135" y="301" width="417" height="278" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-divider" parent="ImageOptimizationOutboxRecord" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="206" width="417" height="1" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-attr-0" parent="ImageOptimizationOutboxRecord" value="+ event_id: UUID" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="37" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-attr-1" parent="ImageOptimizationOutboxRecord" value="+ aggregate_id: UUID" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="52" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-attr-2" parent="ImageOptimizationOutboxRecord" value="+ event_type: str" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="67" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-attr-3" parent="ImageOptimizationOutboxRecord" value="+ payload: dict[str, object]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="82" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-attr-4" parent="ImageOptimizationOutboxRecord" value="+ published_at: datetime | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="97" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-attr-5" parent="ImageOptimizationOutboxRecord" value="+ next_attempt_at: datetime | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="112" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-attr-6" parent="ImageOptimizationOutboxRecord" value="+ locked_by: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="127" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-attr-7" parent="ImageOptimizationOutboxRecord" value="+ locked_at: datetime | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="142" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-attr-8" parent="ImageOptimizationOutboxRecord" value="+ dead_lettered_at: datetime | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="157" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-attr-9" parent="ImageOptimizationOutboxRecord" value="+ attempts: int" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="172" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-attr-10" parent="ImageOptimizationOutboxRecord" value="+ last_error: str | None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="187" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-method-0" parent="ImageOptimizationOutboxRecord" value="+ claim(relay_id: str, at: datetime): None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="211" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-method-1" parent="ImageOptimizationOutboxRecord" value="+ mark_published(at: datetime): None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="226" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-method-2" parent="ImageOptimizationOutboxRecord" value="+ schedule_retry(next_attempt_at: datetime): None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="241" width="395" height="15" />
+                </mxCell>
+                <mxCell id="ImageOptimizationOutboxRecord-method-3" parent="ImageOptimizationOutboxRecord" value="+ mark_dead_lettered(at: datetime): None" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="256" width="395" height="15" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

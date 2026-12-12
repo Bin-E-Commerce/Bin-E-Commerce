@@ -1,0 +1,1050 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net" compressed="false">
+    <diagram id="order-uml" name="Order">
+        <mxGraphModel grid="0" page="0" pageScale="1" pageWidth="2086" pageHeight="1442" background="#FFFFFF" guides="1" connect="1">
+            <root>
+                <mxCell id="0" />
+                <mxCell id="1" parent="0" />
+                <mxCell id="order-items" parent="1" edge="1" source="Order" target="OrderItem" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;endArrow=none;startSize=13;exitX=0;exitY=0.03367496339677892;exitPerimeter=0;entryX=1;entryY=0.0625;entryPerimeter=0;startArrow=diamond;startFill=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="order-items--0.52" parent="order-items" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.52" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="order-items-0.56" parent="order-items" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.56" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="order-history" parent="1" edge="1" source="Order" target="OrderStatusHistory" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;endArrow=none;startSize=13;exitX=0;exitY=0.6339677891654466;exitPerimeter=0;entryX=1;entryY=0.11330049261083744;entryPerimeter=0;startArrow=diamond;startFill=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="order-history--0.52" parent="order-history" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.52" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="order-history-0.56" parent="order-history" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.56" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="order-payments" parent="1" edge="1" source="Order" target="PaymentAttempt" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;endArrow=none;startSize=13;exitX=1;exitY=0.03367496339677892;exitPerimeter=0;entryX=0;entryY=0.03522205206738132;entryPerimeter=0;startArrow=diamond;startFill=1;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="order-payments--0.52" parent="order-payments" value="1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.52" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="order-payments-0.56" parent="order-payments" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.56" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="settlement-entries" parent="1" edge="1" source="FinanceSettlementBatch" target="PlatformFinanceLedger" style="edgeStyle=segmentEdgeStyle;rounded=0;html=0;strokeWidth=1.45;strokeColor=#415971;endArrow=none;startSize=13;exitX=0;exitY=0.1329479768786127;exitPerimeter=0;entryX=1;entryY=0.07120743034055728;entryPerimeter=0;">
+                    <mxGeometry relative="1" as="geometry" />
+                </mxCell>
+                <mxCell id="settlement-entries--0.52" parent="settlement-entries" value="0..1" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="-0.52" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="settlement-entries-0.56" parent="settlement-entries" value="0..*" style="edgeLabel;html=0;align=center;verticalAlign=middle;labelBackgroundColor=#FFFFFF;fontFamily=Segoe UI;fontSize=13;fontColor=#29445B;" vertex="1" connectable="0">
+                    <mxGeometry x="0.56" relative="1" as="geometry">
+                        <mxPoint x="0" y="-11" as="offset" />
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="OrderItem" parent="1" value="OrderItem" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="32" y="34" width="358" height="368" />
+                </mxCell>
+                <mxCell id="OrderItem-divider" parent="OrderItem" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="341" width="358" height="1" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-0" parent="OrderItem" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-1" parent="OrderItem" value="+ orderId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-2" parent="OrderItem" value="+ order: Order" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-3" parent="OrderItem" value="+ productId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-4" parent="OrderItem" value="+ variantId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-5" parent="OrderItem" value="+ categoryId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-6" parent="OrderItem" value="+ brandId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-7" parent="OrderItem" value="+ sellerShopId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-8" parent="OrderItem" value="+ sellerOwnerId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-9" parent="OrderItem" value="+ sku: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-10" parent="OrderItem" value="+ productName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-11" parent="OrderItem" value="+ variantName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-12" parent="OrderItem" value="+ imageUrl: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-13" parent="OrderItem" value="+ unitPrice: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-14" parent="OrderItem" value="+ quantity: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-15" parent="OrderItem" value="+ lineTotal: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-16" parent="OrderItem" value="+ packageWeightGrams: number | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-17" parent="OrderItem" value="+ packageLengthCm: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-18" parent="OrderItem" value="+ packageWidthCm: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-attr-19" parent="OrderItem" value="+ packageHeightCm: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="323" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderItem-method-0" parent="OrderItem" value="+ calculateLineTotal(): string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="346" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderStatusHistory" parent="1" value="OrderStatusHistory" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="32" y="444" width="358" height="203" />
+                </mxCell>
+                <mxCell id="OrderStatusHistory-divider" parent="OrderStatusHistory" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="146" width="358" height="1" />
+                </mxCell>
+                <mxCell id="OrderStatusHistory-attr-0" parent="OrderStatusHistory" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderStatusHistory-attr-1" parent="OrderStatusHistory" value="+ orderId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderStatusHistory-attr-2" parent="OrderStatusHistory" value="+ order: Order" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderStatusHistory-attr-3" parent="OrderStatusHistory" value="+ fromStatus: OrderStatus | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderStatusHistory-attr-4" parent="OrderStatusHistory" value="+ toStatus: OrderStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderStatusHistory-attr-5" parent="OrderStatusHistory" value="+ reason: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderStatusHistory-attr-6" parent="OrderStatusHistory" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderStatusHistory-method-0" parent="OrderStatusHistory" value="+ recordTransition(fromStatus: OrderStatus |&#10;  null, toStatus: OrderStatus, reason:&#10;  string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="151" width="336" height="45" />
+                </mxCell>
+                <mxCell id="WalletDeposit" parent="1" value="WalletDeposit" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="32" y="689" width="358" height="308" />
+                </mxCell>
+                <mxCell id="WalletDeposit-divider" parent="WalletDeposit" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="281" width="358" height="1" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-0" parent="WalletDeposit" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-1" parent="WalletDeposit" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-2" parent="WalletDeposit" value="+ sellerUserId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-3" parent="WalletDeposit" value="+ merchantReference: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-4" parent="WalletDeposit" value="+ providerTransactionId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-5" parent="WalletDeposit" value="+ providerRequestId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-6" parent="WalletDeposit" value="+ providerOrderInfo: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-7" parent="WalletDeposit" value="+ status: 'PENDING' | 'PAID' | 'FAILED' |&#10;  'EXPIRED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="336" height="30" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-8" parent="WalletDeposit" value="+ environment: 'SANDBOX' | 'LIVE'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-9" parent="WalletDeposit" value="+ amount: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-10" parent="WalletDeposit" value="+ expiresAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-11" parent="WalletDeposit" value="+ providerResponse: Record&lt;string, unknown&gt; |&#10;  null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="336" height="30" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-12" parent="WalletDeposit" value="+ confirmedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletDeposit-attr-13" parent="WalletDeposit" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletDeposit-method-0" parent="WalletDeposit" value="+ markPaid(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="286" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity" parent="1" value="WalletFinanceNotificationOutboxEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="32" y="1039" width="358" height="248" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-divider" parent="WalletFinanceNotificationOutboxEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="206" width="358" height="1" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-attr-0" parent="WalletFinanceNotificationOutboxEntity" value="+ eventId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-attr-1" parent="WalletFinanceNotificationOutboxEntity" value="+ topic: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-attr-2" parent="WalletFinanceNotificationOutboxEntity" value="+ aggregateId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-attr-3" parent="WalletFinanceNotificationOutboxEntity" value="+ payload: WalletFinanceChangedEvent" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-attr-4" parent="WalletFinanceNotificationOutboxEntity" value="+ status: 'PENDING' | 'PROCESSING' |&#10;  'PUBLISHED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="336" height="30" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-attr-5" parent="WalletFinanceNotificationOutboxEntity" value="+ attemptCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-attr-6" parent="WalletFinanceNotificationOutboxEntity" value="+ availableAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-attr-7" parent="WalletFinanceNotificationOutboxEntity" value="+ publishedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-attr-8" parent="WalletFinanceNotificationOutboxEntity" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-attr-9" parent="WalletFinanceNotificationOutboxEntity" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-method-0" parent="WalletFinanceNotificationOutboxEntity" value="+ markPublished(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="211" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletFinanceNotificationOutboxEntity-method-1" parent="WalletFinanceNotificationOutboxEntity" value="+ scheduleRetry(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="226" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order" parent="1" value="Order" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#29445F;swimlaneFillColor=#FFFFFF;strokeColor=#405970;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#FFFFFF;" vertex="1">
+                    <mxGeometry as="geometry" x="448" y="34" width="358" height="683" />
+                </mxCell>
+                <mxCell id="Order-divider" parent="Order" value="" style="shape=line;strokeColor=#405970;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="626" width="358" height="1" />
+                </mxCell>
+                <mxCell id="Order-attr-0" parent="Order" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-1" parent="Order" value="+ orderNumber: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-2" parent="Order" value="+ ownerId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-3" parent="Order" value="+ status: OrderStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-4" parent="Order" value="+ fulfillmentStatus: OrderFulfillmentStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-5" parent="Order" value="+ deliveryConfirmationStatus:&#10;  OrderDeliveryConfirmationStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="336" height="30" />
+                </mxCell>
+                <mxCell id="Order-attr-6" parent="Order" value="+ deliveryConfirmationMethod:&#10;  OrderDeliveryConfirmationMethod | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="336" height="30" />
+                </mxCell>
+                <mxCell id="Order-attr-7" parent="Order" value="+ deliveredAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-8" parent="Order" value="+ deliveryConfirmationDeadline: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-9" parent="Order" value="+ deliveryConfirmedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-10" parent="Order" value="+ paymentStatus: PaymentStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-11" parent="Order" value="+ paymentMethod: PaymentMethod" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-12" parent="Order" value="+ paymentExpiresAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-13" parent="Order" value="+ isSandbox: boolean" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-14" parent="Order" value="+ codRemittedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-15" parent="Order" value="+ codRemittanceReference: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-16" parent="Order" value="+ codRemittanceConfirmedBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-17" parent="Order" value="+ checkoutCartItemId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="323" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-18" parent="Order" value="+ checkoutCartItemIds: string[] | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="338" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-19" parent="Order" value="+ shippingAddressId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="353" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-20" parent="Order" value="+ shippingAddress: Record&lt;string, unknown&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="368" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-21" parent="Order" value="+ subtotal: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="383" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-22" parent="Order" value="+ shippingFee: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="398" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-23" parent="Order" value="+ shippingFeeBreakdown: Array&lt;Record&lt;string,&#10;  unknown&gt;&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="413" width="336" height="30" />
+                </mxCell>
+                <mxCell id="Order-attr-24" parent="Order" value="+ completedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="443" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-25" parent="Order" value="+ returnWindowUntil: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="458" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-26" parent="Order" value="+ totalAmount: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="473" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-27" parent="Order" value="+ note: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="488" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-28" parent="Order" value="+ cancelReason: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="503" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-29" parent="Order" value="+ cancelledAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="518" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-30" parent="Order" value="+ idempotencyKey: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="533" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-31" parent="Order" value="+ requestFingerprint: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="548" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-32" parent="Order" value="+ items: OrderItem[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="563" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-33" parent="Order" value="+ statusHistory: OrderStatusHistory[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="578" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-34" parent="Order" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="593" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-attr-35" parent="Order" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="608" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-method-0" parent="Order" value="+ cancel(reason: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="631" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-method-1" parent="Order" value="+ markDelivered(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="646" width="336" height="15" />
+                </mxCell>
+                <mxCell id="Order-method-2" parent="Order" value="+ confirmDelivery(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="661" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWallet" parent="1" value="SellerWallet" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="448" y="759" width="358" height="218" />
+                </mxCell>
+                <mxCell id="SellerWallet-divider" parent="SellerWallet" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="176" width="358" height="1" />
+                </mxCell>
+                <mxCell id="SellerWallet-attr-0" parent="SellerWallet" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWallet-attr-1" parent="SellerWallet" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWallet-attr-2" parent="SellerWallet" value="+ pendingBalance: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWallet-attr-3" parent="SellerWallet" value="+ availableBalance: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWallet-attr-4" parent="SellerWallet" value="+ debtDueAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWallet-attr-5" parent="SellerWallet" value="+ financeLockedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWallet-attr-6" parent="SellerWallet" value="+ reservedBalance: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWallet-attr-7" parent="SellerWallet" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWallet-attr-8" parent="SellerWallet" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWallet-method-0" parent="SellerWallet" value="+ reserve(amount: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="181" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWallet-method-1" parent="SellerWallet" value="+ releaseReserved(amount: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="196" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity" parent="1" value="OrderCartCleanupOutboxEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="448" y="1019" width="358" height="278" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-divider" parent="OrderCartCleanupOutboxEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="236" width="358" height="1" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-attr-0" parent="OrderCartCleanupOutboxEntity" value="+ orderId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-attr-1" parent="OrderCartCleanupOutboxEntity" value="+ ownerId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-attr-2" parent="OrderCartCleanupOutboxEntity" value="+ items: CartCheckoutItemSelection[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-attr-3" parent="OrderCartCleanupOutboxEntity" value="+ cleanupMode: 'SNAPSHOT' | 'LEGACY_ITEM_IDS'&#10;  | 'LEGACY_FULL_CART'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="30" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-attr-4" parent="OrderCartCleanupOutboxEntity" value="+ cleanupBefore: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-attr-5" parent="OrderCartCleanupOutboxEntity" value="+ status: 'PENDING' | 'PROCESSING' |&#10;  'COMPLETED' | 'ABANDONED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="336" height="30" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-attr-6" parent="OrderCartCleanupOutboxEntity" value="+ attemptCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-attr-7" parent="OrderCartCleanupOutboxEntity" value="+ availableAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-attr-8" parent="OrderCartCleanupOutboxEntity" value="+ lastError: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-attr-9" parent="OrderCartCleanupOutboxEntity" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-attr-10" parent="OrderCartCleanupOutboxEntity" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-method-0" parent="OrderCartCleanupOutboxEntity" value="+ markCompleted(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="241" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderCartCleanupOutboxEntity-method-1" parent="OrderCartCleanupOutboxEntity" value="+ scheduleRetry(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="256" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt" parent="1" value="PaymentAttempt" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="864" y="34" width="358" height="653" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-divider" parent="PaymentAttempt" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="596" width="358" height="1" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-0" parent="PaymentAttempt" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-1" parent="PaymentAttempt" value="+ orderId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-2" parent="PaymentAttempt" value="+ merchantReference: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-3" parent="PaymentAttempt" value="+ providerRequestId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-4" parent="PaymentAttempt" value="+ providerOrderInfo: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-5" parent="PaymentAttempt" value="+ providerTransactionId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-6" parent="PaymentAttempt" value="+ pay2sHistoryId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-7" parent="PaymentAttempt" value="+ pay2sBankTransactionId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-8" parent="PaymentAttempt" value="+ pay2sHistoryChecksum: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-9" parent="PaymentAttempt" value="+ refundRequestId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-10" parent="PaymentAttempt" value="+ status: | 'PENDING' | 'PAID' | 'FAILED' |&#10;  'EXPIRED' | 'REFUND_PENDING' |&#10;  'REFUND_FAILED' | 'REFUNDED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="336" height="45" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-11" parent="PaymentAttempt" value="+ environment: 'LIVE' | 'SANDBOX'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-12" parent="PaymentAttempt" value="+ amount: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-13" parent="PaymentAttempt" value="+ currency: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-14" parent="PaymentAttempt" value="+ expiresAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-15" parent="PaymentAttempt" value="+ providerCreateDate: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-16" parent="PaymentAttempt" value="+ confirmedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-17" parent="PaymentAttempt" value="+ refundTransactionReference: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="323" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-18" parent="PaymentAttempt" value="+ refundOutTransactionId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="338" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-19" parent="PaymentAttempt" value="+ refundOutTransactionNumber: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="353" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-20" parent="PaymentAttempt" value="+ refundOutAmount: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="368" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-21" parent="PaymentAttempt" value="+ refundOutDetectedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="383" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-22" parent="PaymentAttempt" value="+ refundProof: Record&lt;string, unknown&gt; | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="398" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-23" parent="PaymentAttempt" value="+ refundProcessedBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="413" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-24" parent="PaymentAttempt" value="+ refundProcessedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="428" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-25" parent="PaymentAttempt" value="+ refundFailureNote: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="443" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-26" parent="PaymentAttempt" value="+ refundFailureBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="458" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-27" parent="PaymentAttempt" value="+ refundBankCode: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="473" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-28" parent="PaymentAttempt" value="+ refundBankName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="488" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-29" parent="PaymentAttempt" value="+ refundAccountHolder: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="503" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-30" parent="PaymentAttempt" value="+ refundAccountNumber: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="518" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-31" parent="PaymentAttempt" value="+ refundBankAccountId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="533" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-32" parent="PaymentAttempt" value="+ providerResponse: Record&lt;string, unknown&gt; |&#10;  null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="548" width="336" height="30" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-attr-33" parent="PaymentAttempt" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="578" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-method-0" parent="PaymentAttempt" value="+ markPaid(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="601" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-method-1" parent="PaymentAttempt" value="+ markRefunded(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="616" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PaymentAttempt-method-2" parent="PaymentAttempt" value="+ markRefundFailed(note: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="631" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWalletLedger" parent="1" value="SellerWalletLedger" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="864" y="729" width="358" height="293" />
+                </mxCell>
+                <mxCell id="SellerWalletLedger-divider" parent="SellerWalletLedger" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="266" width="358" height="1" />
+                </mxCell>
+                <mxCell id="SellerWalletLedger-attr-0" parent="SellerWalletLedger" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWalletLedger-attr-1" parent="SellerWalletLedger" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWalletLedger-attr-2" parent="SellerWalletLedger" value="+ orderId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWalletLedger-attr-3" parent="SellerWalletLedger" value="+ returnRequestId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWalletLedger-attr-4" parent="SellerWalletLedger" value="+ kind: | 'SALE_PENDING' |&#10;  'RELEASE_AVAILABLE' |&#10;  'REFUND_PENDING_REVERSAL' |&#10;  'REFUND_AVAILABLE_REVERSAL' |&#10;  'WALLET_DEPOSIT' | 'WITHDRAWAL_RESERVED' |&#10;  'WITHDRAWAL_PAID' | 'WITHDRAWAL_RELEASED' |&#10;  'RETURN_SHIPPING_DEBIT'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="336" height="105" />
+                </mxCell>
+                <mxCell id="SellerWalletLedger-attr-5" parent="SellerWalletLedger" value="+ amount: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWalletLedger-attr-6" parent="SellerWalletLedger" value="+ sourceKey: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWalletLedger-attr-7" parent="SellerWalletLedger" value="+ availableAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWalletLedger-attr-8" parent="SellerWalletLedger" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="336" height="15" />
+                </mxCell>
+                <mxCell id="SellerWalletLedger-method-0" parent="SellerWalletLedger" value="+ recordAmount(amount: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="271" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity" parent="1" value="OrderPurchaseEventOutboxEntity" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="864" y="1064" width="358" height="263" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-divider" parent="OrderPurchaseEventOutboxEntity" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="221" width="358" height="1" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-attr-0" parent="OrderPurchaseEventOutboxEntity" value="+ eventId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-attr-1" parent="OrderPurchaseEventOutboxEntity" value="+ topic: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-attr-2" parent="OrderPurchaseEventOutboxEntity" value="+ aggregateId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-attr-3" parent="OrderPurchaseEventOutboxEntity" value="+ payload: OrderCreatedEvent |&#10;  OrderPurchaseEvent | ReturnChangedEvent" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="30" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-attr-4" parent="OrderPurchaseEventOutboxEntity" value="+ status: 'PENDING' | 'PROCESSING' |&#10;  'PUBLISHED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="336" height="30" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-attr-5" parent="OrderPurchaseEventOutboxEntity" value="+ attemptCount: number" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-attr-6" parent="OrderPurchaseEventOutboxEntity" value="+ availableAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-attr-7" parent="OrderPurchaseEventOutboxEntity" value="+ publishedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-attr-8" parent="OrderPurchaseEventOutboxEntity" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-attr-9" parent="OrderPurchaseEventOutboxEntity" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-method-0" parent="OrderPurchaseEventOutboxEntity" value="+ markPublished(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="226" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderPurchaseEventOutboxEntity-method-1" parent="OrderPurchaseEventOutboxEntity" value="+ scheduleRetry(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="241" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest" parent="1" value="OrderReturnRequest" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1280" y="34" width="358" height="863" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-divider" parent="OrderReturnRequest" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="791" width="358" height="1" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-0" parent="OrderReturnRequest" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-1" parent="OrderReturnRequest" value="+ orderId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-2" parent="OrderReturnRequest" value="+ ownerId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-3" parent="OrderReturnRequest" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-4" parent="OrderReturnRequest" value="+ itemIds: string[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-5" parent="OrderReturnRequest" value="+ status: OrderReturnStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-6" parent="OrderReturnRequest" value="+ reason: OrderReturnReason" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-7" parent="OrderReturnRequest" value="+ description: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-8" parent="OrderReturnRequest" value="+ reviewNote: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-9" parent="OrderReturnRequest" value="+ shipmentFailureNote: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-10" parent="OrderReturnRequest" value="+ evidence: Array&lt;{ assetId: string; url:&#10;  string; type: 'image' | 'video' }&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="336" height="30" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-11" parent="OrderReturnRequest" value="+ refundAmount: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-12" parent="OrderReturnRequest" value="+ estimatedRefundAmount: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-13" parent="OrderReturnRequest" value="+ refundItemAmount: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-14" parent="OrderReturnRequest" value="+ refundShippingAmount: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-15" parent="OrderReturnRequest" value="+ returnShippingFee: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-16" parent="OrderReturnRequest" value="+ returnShippingEstimatedCost: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-17" parent="OrderReturnRequest" value="+ returnShippingCost: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-18" parent="OrderReturnRequest" value="+ returnShippingPayer: 'CUSTOMER' | 'SELLER'&#10;  | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="323" width="336" height="30" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-19" parent="OrderReturnRequest" value="+ returnShippingFinalizedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="353" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-20" parent="OrderReturnRequest" value="+ customerReturnShippingReceivableAmount:&#10;  string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="368" width="336" height="30" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-21" parent="OrderReturnRequest" value="+ sellerUserId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="398" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-22" parent="OrderReturnRequest" value="+ refundBankAccountId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="413" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-23" parent="OrderReturnRequest" value="+ refundBankCode: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="428" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-24" parent="OrderReturnRequest" value="+ refundBankName: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="443" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-25" parent="OrderReturnRequest" value="+ refundAccountHolder: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="458" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-26" parent="OrderReturnRequest" value="+ refundAccountNumber: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="473" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-27" parent="OrderReturnRequest" value="+ inspectionPassed: boolean | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="488" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-28" parent="OrderReturnRequest" value="+ inspectionNote: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="503" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-29" parent="OrderReturnRequest" value="+ inspectedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="518" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-30" parent="OrderReturnRequest" value="+ refundMethod: 'PAY2S_MANUAL' | 'COD_MANUAL'&#10;  | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="533" width="336" height="30" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-31" parent="OrderReturnRequest" value="+ refundRequestId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="563" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-32" parent="OrderReturnRequest" value="+ refundTransactionReference: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="578" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-33" parent="OrderReturnRequest" value="+ refundOutTransactionId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="593" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-34" parent="OrderReturnRequest" value="+ refundOutTransactionNumber: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="608" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-35" parent="OrderReturnRequest" value="+ refundOutAmount: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="623" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-36" parent="OrderReturnRequest" value="+ refundOutDetectedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="638" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-37" parent="OrderReturnRequest" value="+ refundProof: Record&lt;string, unknown&gt; | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="653" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-38" parent="OrderReturnRequest" value="+ refundProcessedBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="668" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-39" parent="OrderReturnRequest" value="+ refundProcessedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="683" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-40" parent="OrderReturnRequest" value="+ refundFailureNote: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="698" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-41" parent="OrderReturnRequest" value="+ refundFailureBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="713" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-42" parent="OrderReturnRequest" value="+ requestedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="728" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-43" parent="OrderReturnRequest" value="+ reviewedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="743" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-44" parent="OrderReturnRequest" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="758" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-attr-45" parent="OrderReturnRequest" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="773" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-method-0" parent="OrderReturnRequest" value="+ approve(note: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="796" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-method-1" parent="OrderReturnRequest" value="+ reject(note: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="811" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-method-2" parent="OrderReturnRequest" value="+ markReceived(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="826" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderReturnRequest-method-3" parent="OrderReturnRequest" value="+ finalizeShippingCost(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="841" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue" parent="1" value="OrderDeliveryIssue" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1696" y="34" width="358" height="488" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-divider" parent="OrderDeliveryIssue" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="431" width="358" height="1" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-0" parent="OrderDeliveryIssue" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-1" parent="OrderDeliveryIssue" value="+ orderId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-2" parent="OrderDeliveryIssue" value="+ ownerId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-3" parent="OrderDeliveryIssue" value="+ reason: OrderDeliveryIssueReason" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-4" parent="OrderDeliveryIssue" value="+ itemIds: string[]" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-5" parent="OrderDeliveryIssue" value="+ evidence: Array&lt;{ assetId: string; url:&#10;  string; type: 'image' | 'video' }&gt;" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="336" height="30" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-6" parent="OrderDeliveryIssue" value="+ note: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-7" parent="OrderDeliveryIssue" value="+ status: OrderDeliveryIssueStatus" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-8" parent="OrderDeliveryIssue" value="+ returnRequestId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-9" parent="OrderDeliveryIssue" value="+ resolvedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-10" parent="OrderDeliveryIssue" value="+ resolvedBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-11" parent="OrderDeliveryIssue" value="+ resolutionNote: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-12" parent="OrderDeliveryIssue" value="+ refundStatus: 'REFUND_PENDING' |&#10;  'REFUND_FAILED' | 'REFUNDED' | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="336" height="30" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-13" parent="OrderDeliveryIssue" value="+ refundAmount: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-14" parent="OrderDeliveryIssue" value="+ refundMethod: 'PAY2S_MANUAL' | 'COD_MANUAL'&#10;  | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="336" height="30" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-15" parent="OrderDeliveryIssue" value="+ refundTransactionReference: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-16" parent="OrderDeliveryIssue" value="+ refundProof: Record&lt;string, unknown&gt; | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="323" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-17" parent="OrderDeliveryIssue" value="+ refundProcessedBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="338" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-18" parent="OrderDeliveryIssue" value="+ refundProcessedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="353" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-19" parent="OrderDeliveryIssue" value="+ refundFailureNote: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="368" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-20" parent="OrderDeliveryIssue" value="+ refundFailureBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="383" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-21" parent="OrderDeliveryIssue" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="398" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-attr-22" parent="OrderDeliveryIssue" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="413" width="336" height="15" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-method-0" parent="OrderDeliveryIssue" value="+ resolve(decision: 'REFUND' | 'REJECT',&#10;  note: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="436" width="336" height="30" />
+                </mxCell>
+                <mxCell id="OrderDeliveryIssue-method-1" parent="OrderDeliveryIssue" value="+ markRefunded(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="466" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest" parent="1" value="WalletWithdrawalRequest" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1696" y="564" width="358" height="473" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-divider" parent="WalletWithdrawalRequest" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="401" width="358" height="1" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-0" parent="WalletWithdrawalRequest" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-1" parent="WalletWithdrawalRequest" value="+ shopId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-2" parent="WalletWithdrawalRequest" value="+ sellerUserId: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-3" parent="WalletWithdrawalRequest" value="+ amount: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-4" parent="WalletWithdrawalRequest" value="+ bankCode: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-5" parent="WalletWithdrawalRequest" value="+ bankName: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-6" parent="WalletWithdrawalRequest" value="+ accountHolder: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-7" parent="WalletWithdrawalRequest" value="+ accountNumber: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="143" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-8" parent="WalletWithdrawalRequest" value="+ accountNumberMasked: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-9" parent="WalletWithdrawalRequest" value="+ transferMemoCode: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-10" parent="WalletWithdrawalRequest" value="+ status: 'REQUESTED' | 'PROCESSING' | 'PAID'&#10;  | 'REJECTED' | 'FAILED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="336" height="30" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-11" parent="WalletWithdrawalRequest" value="+ transferReference: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-12" parent="WalletWithdrawalRequest" value="+ pay2sTransactionId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-13" parent="WalletWithdrawalRequest" value="+ pay2sTransactionNumber: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-14" parent="WalletWithdrawalRequest" value="+ pay2sTransferAmount: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-15" parent="WalletWithdrawalRequest" value="+ pay2sTransferDetectedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-16" parent="WalletWithdrawalRequest" value="+ recipientConfirmedBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="293" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-17" parent="WalletWithdrawalRequest" value="+ recipientConfirmedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="308" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-18" parent="WalletWithdrawalRequest" value="+ adminNote: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="323" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-19" parent="WalletWithdrawalRequest" value="+ processedBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="338" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-20" parent="WalletWithdrawalRequest" value="+ processedAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="353" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-21" parent="WalletWithdrawalRequest" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="368" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-attr-22" parent="WalletWithdrawalRequest" value="+ updatedAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="383" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-method-0" parent="WalletWithdrawalRequest" value="+ markProcessing(): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="406" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-method-1" parent="WalletWithdrawalRequest" value="+ markPaid(at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="421" width="336" height="15" />
+                </mxCell>
+                <mxCell id="WalletWithdrawalRequest-method-2" parent="WalletWithdrawalRequest" value="+ closeAsUnpaid(status: 'REJECTED' |&#10;  'FAILED'): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="436" width="336" height="30" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger" parent="1" value="PlatformFinanceLedger" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1280" y="1079" width="358" height="323" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-divider" parent="PlatformFinanceLedger" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="296" width="358" height="1" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-attr-0" parent="PlatformFinanceLedger" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-attr-1" parent="PlatformFinanceLedger" value="+ kind: | 'ORDER_PAYMENT' | 'WALLET_DEPOSIT'&#10;  | 'COD_REMITTANCE' | 'PAY2S_REFUND_MANUAL'&#10;  | 'COD_REFUND' | 'SELLER_PAYOUT' |&#10;  'RETURN_SHIPPING_FEE' |&#10;  'CUSTOMER_RETURN_SHIPPING_RECEIVABLE' |&#10;  'SHIPPING_FUND_ALLOCATION' |&#10;  'SHIPPING_FUND_REFUND'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="105" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-attr-2" parent="PlatformFinanceLedger" value="+ amount: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="158" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-attr-3" parent="PlatformFinanceLedger" value="+ sourceKey: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="173" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-attr-4" parent="PlatformFinanceLedger" value="+ shopId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="188" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-attr-5" parent="PlatformFinanceLedger" value="+ orderId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="203" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-attr-6" parent="PlatformFinanceLedger" value="+ returnRequestId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="218" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-attr-7" parent="PlatformFinanceLedger" value="+ reference: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="233" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-attr-8" parent="PlatformFinanceLedger" value="+ settlementBatchId: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="248" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-attr-9" parent="PlatformFinanceLedger" value="+ createdBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="263" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-attr-10" parent="PlatformFinanceLedger" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="278" width="336" height="15" />
+                </mxCell>
+                <mxCell id="PlatformFinanceLedger-method-0" parent="PlatformFinanceLedger" value="+ assignToBatch(batchId: string): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="301" width="336" height="15" />
+                </mxCell>
+                <mxCell id="FinanceSettlementBatch" parent="1" value="FinanceSettlementBatch" style="swimlane;horizontal=1;rounded=0;collapsible=0;container=1;recursiveResize=0;html=0;startSize=34;fillColor=#EDF3F8;swimlaneFillColor=#FFFFFF;strokeColor=#8296AA;strokeWidth=1.2;align=center;verticalAlign=middle;fontFamily=Segoe UI;fontSize=17;fontStyle=1;fontColor=#233C54;" vertex="1">
+                    <mxGeometry as="geometry" x="1696" y="1079" width="358" height="173" />
+                </mxCell>
+                <mxCell id="FinanceSettlementBatch-divider" parent="FinanceSettlementBatch" value="" style="shape=line;strokeColor=#8296AA;strokeWidth=0.9;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="0" y="146" width="358" height="1" />
+                </mxCell>
+                <mxCell id="FinanceSettlementBatch-attr-0" parent="FinanceSettlementBatch" value="+ id: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="38" width="336" height="15" />
+                </mxCell>
+                <mxCell id="FinanceSettlementBatch-attr-1" parent="FinanceSettlementBatch" value="+ status: 'OPEN' | 'RECONCILED'" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="53" width="336" height="15" />
+                </mxCell>
+                <mxCell id="FinanceSettlementBatch-attr-2" parent="FinanceSettlementBatch" value="+ note: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="68" width="336" height="15" />
+                </mxCell>
+                <mxCell id="FinanceSettlementBatch-attr-3" parent="FinanceSettlementBatch" value="+ createdBy: string" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="83" width="336" height="15" />
+                </mxCell>
+                <mxCell id="FinanceSettlementBatch-attr-4" parent="FinanceSettlementBatch" value="+ reconciledBy: string | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="98" width="336" height="15" />
+                </mxCell>
+                <mxCell id="FinanceSettlementBatch-attr-5" parent="FinanceSettlementBatch" value="+ reconciledAt: Date | null" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="113" width="336" height="15" />
+                </mxCell>
+                <mxCell id="FinanceSettlementBatch-attr-6" parent="FinanceSettlementBatch" value="+ createdAt: Date" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="128" width="336" height="15" />
+                </mxCell>
+                <mxCell id="FinanceSettlementBatch-method-0" parent="FinanceSettlementBatch" value="+ reconcile(adminId: string, at: Date): void" style="shape=text;strokeColor=none;fillColor=none;html=0;whiteSpace=none;spacing=0;verticalAlign=middle;align=left;fontFamily=Consolas;fontSize=12;fontColor=#20384D;" vertex="1" connectable="0">
+                    <mxGeometry as="geometry" x="11" y="151" width="336" height="15" />
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
