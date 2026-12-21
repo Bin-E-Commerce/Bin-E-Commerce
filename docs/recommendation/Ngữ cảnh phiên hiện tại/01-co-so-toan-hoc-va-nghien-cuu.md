@@ -2,6 +2,15 @@
 
 > **Mục tiêu:** đo độ khớp giữa danh mục, thương hiệu của một sản phẩm ứng viên và những thuộc tính người dùng vừa chủ động tương tác trong phiên. Đây là **một feature đầu vào** của LambdaRank, không phải xác suất mua hay điểm xếp hạng cuối.
 
+## Công thức tóm tắt
+
+$$
+w(r, n) = \frac{n - r}{n}\ \ (\text{với } r \text{ tính từ } 0;\ \text{vắng mặt} = 0), \qquad
+\text{sessionContext} = \frac{w_{\text{danh mục}} + w_{\text{thương hiệu}}}{2}
+$$
+
+- Danh sách danh mục và thương hiệu đã bỏ trùng, xếp mục vừa tương tác gần nhất lên vị trí $r = 0$. Ký hiệu chi tiết theo $w_L(x)$ được trình bày ở Mục 2 bên dưới.
+
 ## 1. Vì sao thay công thức cũ?
 
 Công thức cũ cộng `0,60` khi danh mục có mặt trong phiên, `0,25` khi thương hiệu có mặt và `0,15` khi ứng viên được tìm từ sản phẩm hiện tại. Nó không phân biệt thuộc tính vừa tương tác với thuộc tính cũ hơn; ba hệ số là quy ước dự án, không suy ra từ nghiên cứu. Phần `0,15` còn trộn **nguồn tạo ứng viên** với **mức khớp ngữ cảnh**: cùng một anchor không chứng minh ứng viên có danh mục hay thương hiệu phù hợp.

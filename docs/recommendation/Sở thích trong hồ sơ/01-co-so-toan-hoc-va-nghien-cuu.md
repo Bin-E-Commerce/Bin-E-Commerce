@@ -2,6 +2,15 @@
 
 > **Mục tiêu:** đo mức một sản phẩm phù hợp với sở thích dài hạn suy ra từ lịch sử tương tác của người dùng. Tài liệu này chỉ trình bày tiêu chí **profileAffinity**, không gộp bảy tiêu chí còn lại.
 
+## Công thức tóm tắt
+
+$$
+p_d = \operatorname{clip}\!\left(\frac{S_d \times 2^{-t/7}}{M_d}\right), \qquad
+\text{profileAffinity} = 0{,}5\,p_{\text{SP}} + 0{,}3\,p_{\text{DM}} + 0{,}2\,p_{\text{TH}}
+$$
+
+- Với $S_d$ là tổng điểm dương đã cộng dồn của chiều $d \in \{\text{SP, DM, TH}\}$ tại lần cập nhật gần nhất, $t$ là số ngày từ mốc đó, $H = 7$ ngày, và ngưỡng mặc định $M = (8,\; 16,\; 8)$. Dạng tổng quát theo từng sự kiện được triển khai đầy đủ ở Mục 2 bên dưới.
+
 ## 1. Phạm vi và ý nghĩa
 
 Với một sản phẩm ứng viên, hệ thống đối chiếu ba khóa trong hồ sơ người dùng:

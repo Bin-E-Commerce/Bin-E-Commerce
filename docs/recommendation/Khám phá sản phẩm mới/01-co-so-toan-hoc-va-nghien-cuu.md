@@ -2,6 +2,18 @@
 
 > **Mục tiêu:** phân biệt công thức đang chạy với thuật toán exploration–exploitation được nghiên cứu. Tài liệu không gọi feature hiện tại là bandit, cũng không tuyên bố ngưỡng `0,4` đã tối ưu.
 
+## Công thức tóm tắt
+
+$$
+\text{exploration} =
+\begin{cases}
+1, & \text{nếu } (\text{profileAffinity} \le 0{,}40) \land (\text{nguồn} \in \{\text{NEWEST}, \text{EXPLORE}\}), \\
+0, & \text{ngược lại.}
+\end{cases}
+$$
+
+- Cờ nhị phân chỉ bật khi đồng thời thỏa cả hai điều kiện. Dạng hàm chỉ thị được trình bày đầy đủ ở Mục 1 bên dưới.
+
 ## 1. Công thức hiện tại trong dự án
 
 Với candidate `i`, ký hiệu:
