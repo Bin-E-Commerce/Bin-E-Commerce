@@ -2,6 +2,14 @@
 
 > **Mục tiêu:** đưa tuổi sản phẩm trong catalog thành một feature để LambdaRank cân nhắc khi xếp hạng. `freshness` đo thời gian từ lúc sản phẩm được tạo; nó không phải độ mới của tương tác, độ phổ biến gần đây, xác suất mua hay điểm cuối cùng.
 
+## Công thức tóm tắt
+
+$$
+\text{tuổi} = \max\!\left(0,\ \frac{t_{\text{hiện tại}} - t_{\text{tạo}}}{86.400.000}\right)
+$$
+
+- Ánh xạ sang 5 bậc cố định: $\le 1\text{ ngày} \to 1{,}00$ · $\le 7\text{ ngày} \to 0{,}80$ · $\le 30\text{ ngày} \to 0{,}55$ · $\le 90\text{ ngày} \to 0{,}30$ · $> 90\text{ ngày} \to 0{,}10$. Chi tiết được trình bày ở Mục 1 bên dưới.
+
 ## 1. Công thức hiện tại
 
 Với sản phẩm `i`, thời điểm cần chấm `t`, ngày tạo `createdAtᵢ` và `D = 86.400.000` mili giây mỗi ngày, code tính tuổi:

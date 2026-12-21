@@ -2,6 +2,15 @@
 
 > **Mục tiêu:** tìm sản phẩm có nội dung gần với sản phẩm người dùng đang xem hoặc đã quan tâm, rồi đưa độ tương đồng vào feature vector của LambdaRank. Đây là phép truy hồi nội dung và một feature đầu vào; điểm này không phải xác suất mua, không phải điểm cuối, và không phải một mô hình embedding do dự án tự huấn luyện.
 
+## Công thức tóm tắt
+
+$$
+\cos(q, v) = \frac{q \cdot v}{\|q\|\,\|v\|}, \qquad
+\text{semanticSimilarity} = \max_{\text{nguồn ngữ nghĩa}} \operatorname{clip}\!\bigl(\cos(q, v)\bigr)
+$$
+
+- Với $q$ là vector truy vấn (trung bình có trọng số của các sản phẩm mốc hợp lệ) và $v$ là vector ứng viên trên Qdrant; nếu ứng viên không đến từ nguồn `SEMANTIC_SIMILARITY` thì nhận $0$. Chi tiết được trình bày ở Mục 2 bên dưới.
+
 ## 1. Phạm vi và đường đi dữ liệu
 
 Hệ thống chuẩn hóa nội dung sản phẩm thành văn bản gồm tiêu đề, thương hiệu, đường dẫn danh mục, mô tả ngắn, mô tả và tối đa 50 thuộc tính. AI service dùng embedding model được cấu hình — mặc định `text-embedding-3-small` — để biến văn bản thành vector. Recommendation service lưu vector cùng `modelVersion` và `contentHash` trong Qdrant.

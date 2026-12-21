@@ -2,6 +2,20 @@
 
 > **Mục tiêu:** đưa tín hiệu đánh giá sản phẩm vào vector đầu vào của LambdaRank. `quality` không phải xác suất mua, không phải điểm cuối cùng của sản phẩm, và cũng không phải một bộ phân loại nội dung đánh giá.
 
+## Công thức tóm tắt
+
+$$
+R = \operatorname{clip}\!\left(\frac{\text{sao}}{5}\right),\qquad
+N = \operatorname{clip}\!\left(\frac{\ln(1 + \text{lượt})}{\ln(101)}\right),\qquad
+S \in \{0, 1\}
+$$
+
+$$
+\text{quality} = \operatorname{clip}\!\bigl(0{,}55\,R + 0{,}25\,N + 0{,}20\,S\bigr)
+$$
+
+- Với $S = 1$ khi còn hàng và $0$ khi hết hàng; thành phần lượt đánh giá $N$ bão hòa ở $1$ từ mốc $100$ lượt trở lên. Ký hiệu đầy đủ theo sản phẩm $i$ được trình bày ở Mục 1 bên dưới.
+
 ## 1. Công thức hiện tại
 
 Với sản phẩm `i`, đặt:

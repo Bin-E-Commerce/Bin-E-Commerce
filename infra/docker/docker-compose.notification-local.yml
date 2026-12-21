@@ -1,0 +1,58 @@
+# Chạy từ thư mục gốc sau khi stack infra đã khởi động:
+# docker compose -f docker-compose.yml -f infra/docker/docker-compose.notification-local.yml up -d notification-service
+# Dừng riêng phần local bằng cùng hai tham số -f và lệnh stop notification-service notification-mongo.
+# Notification Service giữ cổng nội bộ 3005. MongoDB dùng cổng nội bộ 27017.
+# Lớp cấu hình này dùng cho Docker local và không đưa dữ liệu từ Atlas về máy.
+services:
+    # Service: Notification Service
+    # Port: container 3005 | host không publish
+    # Vai trò: chạy luồng thông báo với kho dữ liệu local.
+    # Kết nối chính: MongoDB riêng, Kafka và các API nội bộ đang chạy.
+    notification-service:
+        environment:
+            MONGODB_URI: mongodb://notification-mongo:27017/bin_notification
+            # Giữ offset của consumer local riêng để không ghi vào group dùng Atlas.
+            KAFKA_GROUP_ID: notification-service-local
+            # Chặn gửi email thật khi chạy chế độ local.
+            SMTP_HOST: 127.0.0.1
+            SMTP_USER: ''
+            SMTP_PASSWORD: ''
+        networks:
+            - bin_notification_db_net
+        depends_on:
+            notification-mongo:
+                condition: service_healthy
+
+    # Service: MongoDB cho Notification Service
+    # Port: container 27017 | host không publish
+    # Vai trò: lưu thông báo và trạng thái đã đọc trên một volume local.
+    # Kết nối chính: chỉ dùng mạng nội bộ riêng với Notification Service.
+    notification-mongo:
+        image: mongo:8.0@sha256:409c6c0c62512e19f2b24460e17d5114ed147d555ef4b782d72c902cb816c81c
+        restart: unless-stopped
+        command: ['mongod', '--wiredTigerCacheSizeGB', '0.25']
+        networks:
+            - bin_notification_db_net
+        volumes:
+            - bin_ecommerce_notification_mongo_data:/data/db
+        mem_limit: 512m
+        healthcheck:
+            test:
+                [
+                    'CMD',
+                    'mongosh',
+                    '--quiet',
+                    '--eval',
+                    'quit(db.adminCommand({ ping: 1 }).ok === 1 ? 0 : 1)',
+                ]
+            interval: 5s
+            timeout: 5s
+            start_period: 15s
+            retries: 6
+
+networks:
+    bin_notification_db_net:
+        internal: true
+
+volumes:
+    bin_ecommerce_notification_mongo_data:

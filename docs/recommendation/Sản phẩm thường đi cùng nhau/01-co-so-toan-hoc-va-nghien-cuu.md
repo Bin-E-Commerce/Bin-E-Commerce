@@ -2,6 +2,15 @@
 
 > **Mục tiêu:** tạo một feature biểu diễn mức liên hệ hành vi giữa sản phẩm ứng viên và các sản phẩm mốc của request, dựa trên lượt xem, thêm giỏ, mua chung và hoàn trả. `coBehavior` là một trong các đầu vào của LambdaRank; nó không phải xác suất mua hay điểm xếp hạng cuối.
 
+## Công thức tóm tắt
+
+$$
+f(s, k) = \frac{s}{s + k} = 1 - \frac{k}{s + k}, \qquad
+\text{coBehavior} = \max_{\text{CO\_BEHAVIOR}} f(s, k)
+$$
+
+- Với $s \ge 0$ là điểm quan hệ sau suy giảm và hệ số bão hòa mặc định $k = 1$ (`CO_VIEW`), $k = 3$ (`CO_CART`), $k = 6$ (`CO_PURCHASE`). Chi tiết cài đặt được trình bày ở Mục 1 bên dưới.
+
 ## 1. Dữ liệu và ý nghĩa của công thức hiện tại
 
 Hệ thống dựng quan hệ từ các cặp sản phẩm cùng xuất hiện trong một phạm vi hành vi:

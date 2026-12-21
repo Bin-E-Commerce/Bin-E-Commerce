@@ -8,9 +8,9 @@ Các đường dẫn dưới đây tính từ gốc repository. Dùng chúng nh�
 
 | Tệp tham chiếu | Phần nên đọc | Giá trị tái sử dụng |
 | --- | --- | --- |
-| `template/Kinshield - Presentation HTML.html` | `.workspace-shell`, `.model-card`, `goToPage`, `initPackets`, `renderPackets` | Nhịp trình bày, phân nhóm mục lục, màu theo vai trò, phối hợp thẻ mô hình với luồng dữ liệu |
-| `template/Recommendation - Presentation HTML.html` | `[data-choice]`, `[data-view]`, `template[id^="scene-"]`, `findPacketRoute`, `packetTravelDuration`, `renderView`, `togglePresentation` | Cảnh chính/phụ, sơ đồ SVG, nhãn theo chấm, mô phỏng đầu vào, biểu đồ và kiểm soát trên màn chiếu |
-| `template/Image Search - Presentation HTML.html` | `showPage`, `animateFlow`, `setPresentation`, các trang ảnh minh họa và kết quả thử | Cặp ảnh đầu vào/kết quả, dẫn dắt bằng tình huống, bảng phép thử và phần kết luận |
+| `template/04 - Mau trinh chieu/Kinshield - Presentation HTML.html` | `.workspace-shell`, `.model-card`, `goToPage`, `initPackets`, `renderPackets` | Nhịp trình bày, phân nhóm mục lục, màu theo vai trò, phối hợp thẻ mô hình với luồng dữ liệu |
+| `template/03 - Trinh chieu va demo/Chuc nang/Recommendation Flow - Presentation HTML.html` | `[data-choice]`, `[data-view]`, `template[id^="scene-"]`, `findPacketRoute`, `packetTravelDuration`, `renderView`, `togglePresentation` | Cảnh chính/phụ, sơ đồ SVG, nhãn theo chấm, mô phỏng đầu vào, biểu đồ và kiểm soát trên màn chiếu |
+| `template/03 - Trinh chieu va demo/Chuc nang/Image Search - Presentation HTML.html` | `showPage`, `animateFlow`, `setPresentation`, các trang ảnh minh họa và kết quả thử | Cặp ảnh đầu vào/kết quả, dẫn dắt bằng tình huống, bảng phép thử và phần kết luận |
 
 Ưu tiên tái dùng thành phần đã chạy tốt. Khi dùng một file làm nền, sao chép sang file đích rồi thay nội dung và tài nguyên theo đề tài. Chỉ lấy CSS, hàm và đoạn dữ liệu cần thiết nếu chủ đề có cấu trúc khác đáng kể. Thử mở file khi ngắt mạng nếu mục tiêu là trình chiếu tại chỗ, đặc biệt khi mẫu cũ có phông chữ từ CDN.
 

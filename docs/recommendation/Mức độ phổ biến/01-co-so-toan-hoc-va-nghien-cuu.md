@@ -2,6 +2,14 @@
 
 > **Mục tiêu:** đưa mức phổ biến của sản phẩm vào vector đặc trưng để LambdaRank học cách sử dụng khi xếp hạng. `popularity` là feature trong `[0,1]`, không phải xác suất mua, điểm cuối cùng, hay thuật toán gợi ý độc lập.
 
+## Công thức tóm tắt
+
+$$
+\text{popularity} = \operatorname{clip}\!\left(\max\!\left(\frac{\ln(1 + \text{lượt bán})}{12},\ \frac{n - r}{n - 1}\right)\right)
+$$
+
+- Với hạng $r$ tính từ $1$ trong nguồn `TRENDING` hoặc `BEST_SELLING` có $n > 1$ mục ($n = 1, r = 1$ nhận $1$; thiếu/sai hạng nhận $0$). Dạng tách hai thành phần $g(s_i)$ và $h(r, n)$ được trình bày ở Mục 1 bên dưới.
+
 ## 1. Công thức đang có trong code
 
 Với sản phẩm `i`, đặt `sᵢ = totalSoldᵢ`. Code chuẩn hóa riêng dữ liệu doanh số lỗi: đặt `xᵢ=max(0,sᵢ)` nếu `sᵢ` hữu hạn, còn nếu không thì `xᵢ=0`. Thành phần doanh số là:
